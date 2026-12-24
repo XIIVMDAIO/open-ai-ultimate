@@ -215,6 +215,7 @@
               <option value="calculator">calculator</option>
               <option value="datediff">datediff</option>
               <option value="ratio">ratio</option>
+              <option value="length">length</option>
             </select>
           </div>
         </div>
@@ -656,6 +657,46 @@ function runRatio(task) {
   return { ok: true, content: `${a}:${b}` };
 }
 
+const LENGTH_UNITS = new Map([
+  ["mm", 10n],
+  ["cm", 100n],
+  ["m", 10000n],
+  ["km", 10000000n],
+  ["in", 254n],
+  ["ft", 3048n],
+  ["yd", 9144n],
+  ["mi", 16093440n],
+]);
+
+function runLength(task) {
+  const parts = String(task).trim().split(/\s+/).filter(Boolean);
+  if (parts.length !== 3) {
+    return { ok: false, error: "the task is not a number followed by two length units" };
+  }
+  const match = /^(\d+)(?:\.(\d+))?$/.exec(parts[0]);
+  if (!match) {
+    return { ok: false, error: "the number is not a plain decimal number" };
+  }
+  const from = LENGTH_UNITS.get(parts[1]);
+  const to = LENGTH_UNITS.get(parts[2]);
+  if (!from || !to) {
+    return { ok: false, error: "the unit is not one of mm, cm, m, km, in, ft, yd, mi" };
+  }
+  const whole = match[1].replace(/^0+(?=\d)/, "");
+  const frac = match[2] || "";
+  if (whole.length > 15 || frac.length > 15) {
+    return { ok: false, error: "the number has too many digits" };
+  }
+  const value = BigInt(whole + frac);
+  const scale = 10000000000n;
+  const den = to * 10n ** BigInt(frac.length);
+  const num = value * from * scale;
+  const scaled = (2n * num + den) / (2n * den);
+  const intPart = scaled / scale;
+  const fracPart = (scaled % scale).toString().padStart(10, "0").replace(/0+$/, "");
+  return { ok: true, content: fracPart ? `${intPart}.${fracPart}` : `${intPart}` };
+}
+
 // Tools the engine can run itself. Only named tools run, and a draft can
 // never call one.
 const TOOLS = {
@@ -689,6 +730,15 @@ const TOOLS = {
     limits: ["Exact for the two given whole numbers only."],
     evidenceDetail: "Exact ratio in lowest terms for the two given whole numbers.",
     run: runRatio,
+  },
+  length: {
+    exact: true,
+    description:
+      "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, separated by spaces. The result is rounded to at most 10 decimals.",
+    nextStep: "Give length a number and two units, such as 12 km mi.",
+    limits: ["Exact for the given number and units; rounded to at most 10 decimals."],
+    evidenceDetail: "Exact length conversion for the given number and units.",
+    run: runLength,
   },
 };
 

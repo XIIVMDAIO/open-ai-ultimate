@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds tests/shared/cases.json: the 60 shared behavior cases with their
+// Builds tests/shared/cases.json: the 69 shared behavior cases with their
 // expectations. Both engines are checked against these cases and against the
 // golden answers that make-golden.mjs writes from the JavaScript engine.
 // SPDX-License-Identifier: Apache-2.0
@@ -54,6 +54,7 @@ function held(reason, gate, next, extra = {}) {
 const CALC_NEXT = "Give the calculator a plain arithmetic expression, such as (1250 * 12) / 4.";
 const DATEDIFF_NEXT = "Give datediff two dates in YYYY-MM-DD form, such as 2026-12-24 2027-01-01.";
 const RATIO_NEXT = "Give ratio two whole numbers, such as 1920 1080.";
+const LENGTH_NEXT = "Give length a number and two units, such as 12 km mi.";
 const COMPOSURE_NEXT = "Run again, or review with another model.";
 
 const cases = [
@@ -442,6 +443,51 @@ const cases = [
     expect: held("adapter_failure", 5, RATIO_NEXT),
   },
   {
+    name: "g5_length_in_to_cm",
+    request: { task: "1 in cm", requiredTools: ["length"], precision: "exact" },
+    expect: released("2.54", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_mi_to_km",
+    request: { task: "1 mi km", requiredTools: ["length"], precision: "exact" },
+    expect: released("1.609344", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_cm_to_m",
+    request: { task: "100 cm m", requiredTools: ["length"], precision: "exact" },
+    expect: released("1", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_decimal_input",
+    request: { task: "2.5 m cm", requiredTools: ["length"], precision: "exact" },
+    expect: released("250", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_rounded",
+    request: { task: "12 km mi", requiredTools: ["length"], precision: "exact" },
+    expect: released("7.4564543068", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_zero",
+    request: { task: "0 km mi", requiredTools: ["length"], precision: "exact" },
+    expect: released("0", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_unknown_unit",
+    request: { task: "12 km parsec", requiredTools: ["length"] },
+    expect: held("adapter_failure", 5, LENGTH_NEXT),
+  },
+  {
+    name: "g5_length_bad_number",
+    request: { task: "twelve km mi", requiredTools: ["length"] },
+    expect: held("adapter_failure", 5, LENGTH_NEXT),
+  },
+  {
+    name: "g5_length_not_three_parts",
+    request: { task: "12 km", requiredTools: ["length"] },
+    expect: held("adapter_failure", 5, LENGTH_NEXT),
+  },
+  {
     name: "g5_no_model_connected",
     request: { task: "Write a short greeting." },
     expect: held(
@@ -513,8 +559,8 @@ const cases = [
   },
 ];
 
-if (cases.length !== 60) {
-  console.error(`Expected 60 cases, got ${cases.length}`);
+if (cases.length !== 69) {
+  console.error(`Expected 69 cases, got ${cases.length}`);
   process.exit(1);
 }
 const names = new Set();

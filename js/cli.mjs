@@ -12,7 +12,7 @@ Usage:
   node js/cli.mjs [options] <task>
 
 Options:
-  --tool <name>        Require a tool (for example: calculator, datediff or ratio)
+  --tool <name>        Require a tool (for example: calculator, datediff, ratio or length)
   --precision <p>      any | approximate | exact
   --resonance <r>      parallel_100_100 | parallel_50_50
   --material <file>    Attach a UTF-8 text file as material
@@ -24,12 +24,13 @@ Options:
   --help               Show this help
 
 Model: set PUREWHOLE_BASE_URL and PUREWHOLE_MODEL to reach a model server.
-Without a model, only exact tools such as calculator, datediff and ratio can produce a draft.
+Without a model, only exact tools such as calculator, datediff, ratio and length can produce a draft.
 
 Examples:
   node js/cli.mjs --tool calculator "(1250 * 12) / 4"
   node js/cli.mjs --tool datediff "2026-12-24 2027-01-01"
   node js/cli.mjs --tool ratio "1920 1080"
+  node js/cli.mjs --tool length "12 km mi"
   node js/cli.mjs --material page.txt --permission open_license "Summarize this page."
 `;
 

@@ -1,6 +1,6 @@
-# Python tests for the Open Ai Ultimate engine. 22 tests.
-# One test loops over all 60 shared behavior cases and compares the full
-# answer with tests/shared/golden.json; 20 are unit tests; one checks the
+# Python tests for the Open Ai Ultimate engine. 23 tests.
+# One test loops over all 69 shared behavior cases and compares the full
+# answer with tests/shared/golden.json; 21 are unit tests; one checks the
 # published answer schema and is skipped when jsonschema is not installed.
 # SPDX-License-Identifier: Apache-2.0
 
@@ -86,11 +86,11 @@ def load_shared():
 
 class EngineTests(unittest.TestCase):
     # 1. Shared behavior cases
-    def test_shared_60_cases_match_golden(self):
+    def test_shared_69_cases_match_golden(self):
         data, golden = load_shared()
         cases = data["cases"]
-        self.assertEqual(len(cases), 60)
-        self.assertEqual(len(golden), 60)
+        self.assertEqual(len(cases), 69)
+        self.assertEqual(len(golden), 69)
         for case in cases:
             with self.subTest(case=case["name"]):
                 answer = run_engine(case["request"], **options_for(case))
@@ -186,6 +186,28 @@ class EngineTests(unittest.TestCase):
         self.assertFalse(run("16:9")["ok"])
         self.assertFalse(run("1234567890123456 2")["ok"])
         self.assertFalse(run("1920")["ok"])
+
+    # 8d. Length converts units exactly and rejects bad input
+    def test_length(self):
+        run = TOOLS["length"]["run"]
+        self.assertEqual(run("1 in cm")["content"], "2.54")
+        self.assertEqual(run("1 mi km")["content"], "1.609344")
+        self.assertEqual(run("100 cm m")["content"], "1")
+        self.assertEqual(run("5 ft in")["content"], "60")
+        self.assertEqual(run("3 yd ft")["content"], "9")
+        self.assertEqual(run("2.5 m cm")["content"], "250")
+        self.assertEqual(run("0 km mi")["content"], "0")
+        self.assertEqual(run("12 km mi")["content"], "7.4564543068")
+        self.assertEqual(run("1 mm km")["content"], "0.000001")
+        self.assertEqual(run("1 mm in")["content"], "0.0393700787")
+        self.assertEqual(run("  2.50   m   cm ")["content"], "250")
+        self.assertFalse(run("12 km parsec")["ok"])
+        self.assertFalse(run("twelve km mi")["ok"])
+        self.assertFalse(run("12 km")["ok"])
+        self.assertFalse(run("-1 m cm")["ok"])
+        self.assertFalse(run("1e3 m cm")["ok"])
+        self.assertFalse(run("1234567890123456 m cm")["ok"])
+        self.assertFalse(run("1.1234567890123456 m cm")["ok"])
 
     # 9. Number formatting
     def test_format_number(self):

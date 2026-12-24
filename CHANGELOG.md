@@ -7,6 +7,14 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Fourth exact tool:** `length` converts a length between `mm`, `cm`, `m`,
+  `km`, `in`, `ft`, `yd` and `mi` with exact integer factors, rounded half-up
+  to at most 10 decimals, such as `12 km mi` gives `7.4564543068`. It rejects
+  a wrong form, a malformed number, an unknown unit, and too many digits,
+  each with one next step. Shared cases are now 69 (were 60). JavaScript tests
+  are 92 (were 82); Python tests are 23 (were 22). Both command line tools
+  and the workbench tool menu include `length`. Release v1.0.0 files were
+  rebuilt from the whole repository on 24 December 2026.
 - **Third exact tool:** `ratio` prints two whole numbers as a lowest-terms
   ratio, such as `16:9` for `1920 1080`. It rejects non-whole input, more than
   15 digits in one number, and two zeros, each with one next step. Shared

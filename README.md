@@ -123,8 +123,9 @@ Python edition. There are no packages to install.
 **Workbench, no server, no model:**
 
 Open `workbench/open-ai-ultimate-workbench.html` in a browser. Click an
-example. Exact tools such as `calculator`, `datediff` and `ratio` give an
-answer. Tasks that need a model are held at gate 5 until a model is connected.
+example. Exact tools such as `calculator`, `datediff`, `ratio` and `length`
+give an answer. Tasks that need a model are held at gate 5 until a model is
+connected.
 
 **Command line:**
 
@@ -132,6 +133,7 @@ answer. Tasks that need a model are held at gate 5 until a model is connected.
 node js/cli.mjs --tool calculator "(1250 * 12) / 4"
 node js/cli.mjs --tool datediff "2026-12-24 2027-01-01"
 node js/cli.mjs --tool ratio "1920 1080"
+node js/cli.mjs --tool length "12 km mi"
 ```
 
 **Tests:**
@@ -199,8 +201,8 @@ workbench/workbench.template.html  workbench template
 workbench/open-ai-ultimate-workbench.html  built single-file workbench
 spec/SPEC.md                     the specification
 spec/answer.schema.json          JSON Schema for an answer
-tests/shared/cases.json          60 shared behavior cases
-tests/shared/golden.json         expected answers for the 60 cases
+tests/shared/cases.json          69 shared behavior cases
+tests/shared/golden.json         expected answers for the 69 cases
 tests/js/engine.test.mjs         JavaScript tests
 tests/python/                    Python tests
 tools/build-workbench.mjs        builds the single HTML file
@@ -230,13 +232,13 @@ LICENSE                          Apache-2.0
 These results were seen on 24 December 2026, on Linux, with Node.js 24.22.1
 and Python 3.12.3. They describe this repository, not every machine.
 
-- **JavaScript:** `npm test` ran 82 tests. All 82 passed: 60 shared behavior
-  cases plus 22 unit tests.
-- **Python:** `python3 -m unittest discover -s tests/python` ran 22 tests. 21
+- **JavaScript:** `npm test` ran 92 tests. All 92 passed: 69 shared behavior
+  cases plus 23 unit tests.
+- **Python:** `python3 -m unittest discover -s tests/python` ran 23 tests. 22
   passed and 1 was skipped: the schema test, because the optional `jsonschema`
-  library is not installed here. The shared-case test compares all 60 Python
+  library is not installed here. The shared-case test compares all 69 Python
   answers with the golden answers written by the JavaScript engine, so the two
-  engines give the same output on those 60 cases.
+  engines give the same output on those 69 cases.
 - **The datediff tool:** added on 24 December 2026. Shared cases and unit
   tests cover it in both engines. Both command line tools printed `8` for
   `2026-12-24 2027-01-01`.
@@ -245,6 +247,11 @@ and Python 3.12.3. They describe this repository, not every machine.
   `1920 1080`. The workbench tool menu lists `ratio`. A task with two zeros
   is held at gate 5 with the next step "Give ratio two whole numbers, such as
   1920 1080."
+- **The length tool:** added on 24 December 2026. It converts a number between
+  `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd` and `mi` with exact factors, rounded
+  half-up to at most 10 decimals. Shared cases and unit tests cover it in both
+  engines. Both command line tools printed `7.4564543068` for `12 km mi`.
+  The workbench tool menu lists `length`.
 - **Phone width:** the live workbench was opened in Chromium at 390 × 844 on
   24 December 2026. Content width and scroll width were both 375 px. All six
   examples and the Send button were visible. Exact sum released `3750` with 7

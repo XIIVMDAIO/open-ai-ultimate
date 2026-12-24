@@ -1299,6 +1299,210 @@
       }
     },
     {
+      "name": "g5_length_in_to_cm",
+      "request": {
+        "task": "1 in cm",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "2.54",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.001,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_mi_to_km",
+      "request": {
+        "task": "1 mi km",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "1.609344",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.002,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_cm_to_m",
+      "request": {
+        "task": "100 cm m",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "1",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0003,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_decimal_input",
+      "request": {
+        "task": "2.5 m cm",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "250",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0008,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_rounded",
+      "request": {
+        "task": "12 km mi",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "7.4564543068",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.003,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_zero",
+      "request": {
+        "task": "0 km mi",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "0",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0003,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_unknown_unit",
+      "request": {
+        "task": "12 km parsec",
+        "requiredTools": [
+          "length"
+        ]
+      },
+      "expect": {
+        "status": "held",
+        "content": null,
+        "reason": "adapter_failure",
+        "gate": 5,
+        "next": "Give length a number and two units, such as 12 km mi.",
+        "precision": "unknown",
+        "proportion": 0,
+        "confidence": null,
+        "freeToUse": false,
+        "neededTool": null,
+        "gatesReached": 5
+      }
+    },
+    {
+      "name": "g5_length_bad_number",
+      "request": {
+        "task": "twelve km mi",
+        "requiredTools": [
+          "length"
+        ]
+      },
+      "expect": {
+        "status": "held",
+        "content": null,
+        "reason": "adapter_failure",
+        "gate": 5,
+        "next": "Give length a number and two units, such as 12 km mi.",
+        "precision": "unknown",
+        "proportion": 0,
+        "confidence": null,
+        "freeToUse": false,
+        "neededTool": null,
+        "gatesReached": 5
+      }
+    },
+    {
+      "name": "g5_length_not_three_parts",
+      "request": {
+        "task": "12 km",
+        "requiredTools": [
+          "length"
+        ]
+      },
+      "expect": {
+        "status": "held",
+        "content": null,
+        "reason": "adapter_failure",
+        "gate": 5,
+        "next": "Give length a number and two units, such as 12 km mi.",
+        "precision": "unknown",
+        "proportion": 0,
+        "confidence": null,
+        "freeToUse": false,
+        "neededTool": null,
+        "gatesReached": 5
+      }
+    },
+    {
       "name": "g5_no_model_connected",
       "request": {
         "task": "Write a short greeting."

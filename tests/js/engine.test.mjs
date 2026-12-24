@@ -1,4 +1,4 @@
-// JavaScript tests. 60 shared behavior cases + 22 unit tests = 82 tests.
+// JavaScript tests. 69 shared behavior cases + 23 unit tests = 92 tests.
 // SPDX-License-Identifier: Apache-2.0
 
 import test from "node:test";
@@ -325,4 +325,26 @@ test("unit: 50/50 budget is half of 100/100", async () => {
   assert.equal(full.status, "released");
   assert.equal(full.content.length, 3000);
   assert.equal(full.measure.proportion, 0.75);
+});
+
+test("unit: length converts units exactly and rejects bad input", () => {
+  const run = TOOLS.length.run;
+  assert.equal(run("1 in cm").content, "2.54");
+  assert.equal(run("1 mi km").content, "1.609344");
+  assert.equal(run("100 cm m").content, "1");
+  assert.equal(run("5 ft in").content, "60");
+  assert.equal(run("3 yd ft").content, "9");
+  assert.equal(run("2.5 m cm").content, "250");
+  assert.equal(run("0 km mi").content, "0");
+  assert.equal(run("12 km mi").content, "7.4564543068");
+  assert.equal(run("1 mm km").content, "0.000001");
+  assert.equal(run("1 mm in").content, "0.0393700787");
+  assert.equal(run("  2.50   m   cm ").content, "250");
+  assert.equal(run("12 km parsec").ok, false);
+  assert.equal(run("twelve km mi").ok, false);
+  assert.equal(run("12 km").ok, false);
+  assert.equal(run("-1 m cm").ok, false);
+  assert.equal(run("1e3 m cm").ok, false);
+  assert.equal(run("1234567890123456 m cm").ok, false);
+  assert.equal(run("1.1234567890123456 m cm").ok, false);
 });
