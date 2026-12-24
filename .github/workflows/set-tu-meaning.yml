@@ -1,0 +1,26 @@
+name: set-tu-meaning
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply patch
+        run: |
+          curl -fsSL --retry 3 --max-time 60 -o /tmp/change.patch "https://tmpfiles.org/dl/1798107018.4e2de1a7c52fbcdf/wHABmMSn2x0J/change.patch.txt"
+          git apply --check /tmp/change.patch
+          git apply /tmp/change.patch
+      - name: Commit and push
+        run: |
+          git config user.name "XIIVMDAIO"
+          git config user.email "TommyLynnCallaway1985@Gmail.Com"
+          git add docs/FOUNDATION.md blueprints/NEW_ERA_SEED.md CHANGELOG.md
+          git commit -m "Set the author's meaning for Tu: separating chaos from creation"
+          git push
