@@ -7,6 +7,12 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Egyptian cubit units:** `length` now also converts `cubit`, `palm` and
+  `digit`, using the modern standard royal cubit of 523.6 mm with exact
+  factors 1 cubit = 7 palms = 28 digits, 1 palm = 4 digits, and 1 digit =
+  18.7 mm. Real ancient cubit rods vary. Shared cases are now 77 (were 69).
+  JavaScript tests are 100 (were 92); Python tests stay 23. Release v1.0.0
+  files were rebuilt from the whole repository on 24 December 2026.
 - **Fourth exact tool:** `length` converts a length between `mm`, `cm`, `m`,
   `km`, `in`, `ft`, `yd` and `mi` with exact integer factors, rounded half-up
   to at most 10 decimals, such as `12 km mi` gives `7.4564543068`. It rejects

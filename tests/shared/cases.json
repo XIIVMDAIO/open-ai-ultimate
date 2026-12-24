@@ -1503,6 +1503,190 @@
       }
     },
     {
+      "name": "g5_length_cubit_to_digits",
+      "request": {
+        "task": "1 cubit digit",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "28",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0005,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_cubit_to_palms",
+      "request": {
+        "task": "1 cubit palm",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "7",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0003,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_cubit_to_cm",
+      "request": {
+        "task": "1 cubit cm",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "52.36",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0013,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_palms_to_cubit",
+      "request": {
+        "task": "7 palm cubit",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "1",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0003,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_digits_to_palm",
+      "request": {
+        "task": "4 digit palm",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "1",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0003,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_28_cubits_m",
+      "request": {
+        "task": "28 cubit m",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "14.6608",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0018,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_cubit_to_ft",
+      "request": {
+        "task": "2 cubit ft",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "3.4356955381",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.003,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_length_m_to_cubit",
+      "request": {
+        "task": "1 m cubit",
+        "requiredTools": [
+          "length"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "1.909854851",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0028,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
       "name": "g5_no_model_connected",
       "request": {
         "task": "Write a short greeting."

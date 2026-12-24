@@ -666,6 +666,9 @@ const LENGTH_UNITS = new Map([
   ["ft", 3048n],
   ["yd", 9144n],
   ["mi", 16093440n],
+  ["digit", 187n],
+  ["palm", 748n],
+  ["cubit", 5236n],
 ]);
 
 function runLength(task) {
@@ -680,7 +683,7 @@ function runLength(task) {
   const from = LENGTH_UNITS.get(parts[1]);
   const to = LENGTH_UNITS.get(parts[2]);
   if (!from || !to) {
-    return { ok: false, error: "the unit is not one of mm, cm, m, km, in, ft, yd, mi" };
+    return { ok: false, error: "the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit" };
   }
   const whole = match[1].replace(/^0+(?=\d)/, "");
   const frac = match[2] || "";
@@ -734,7 +737,7 @@ const TOOLS = {
   length: {
     exact: true,
     description:
-      "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, separated by spaces. The result is rounded to at most 10 decimals.",
+      "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, separated by spaces. The result is rounded to at most 10 decimals. The cubit is the royal cubit of 523.6 mm: 1 cubit = 7 palms = 28 digits.",
     nextStep: "Give length a number and two units, such as 12 km mi.",
     limits: ["Exact for the given number and units; rounded to at most 10 decimals."],
     evidenceDetail: "Exact length conversion for the given number and units.",

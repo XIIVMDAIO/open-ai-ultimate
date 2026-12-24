@@ -40,6 +40,7 @@ Examples:
   python3 python/purewhole/cli.py --tool datediff "2026-12-24 2027-01-01"
   python3 python/purewhole/cli.py --tool ratio "1920 1080"
   python3 python/purewhole/cli.py --tool length "12 km mi"
+  python3 python/purewhole/cli.py --tool length "1 cubit digit"
   python3 python/purewhole/cli.py --material page.txt --permission open_license "Summarize this page."
 """
 

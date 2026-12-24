@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds tests/shared/cases.json: the 69 shared behavior cases with their
+// Builds tests/shared/cases.json: the 77 shared behavior cases with their
 // expectations. Both engines are checked against these cases and against the
 // golden answers that make-golden.mjs writes from the JavaScript engine.
 // SPDX-License-Identifier: Apache-2.0
@@ -488,6 +488,46 @@ const cases = [
     expect: held("adapter_failure", 5, LENGTH_NEXT),
   },
   {
+    name: "g5_length_cubit_to_digits",
+    request: { task: "1 cubit digit", requiredTools: ["length"], precision: "exact" },
+    expect: released("28", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_cubit_to_palms",
+    request: { task: "1 cubit palm", requiredTools: ["length"], precision: "exact" },
+    expect: released("7", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_cubit_to_cm",
+    request: { task: "1 cubit cm", requiredTools: ["length"], precision: "exact" },
+    expect: released("52.36", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_palms_to_cubit",
+    request: { task: "7 palm cubit", requiredTools: ["length"], precision: "exact" },
+    expect: released("1", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_digits_to_palm",
+    request: { task: "4 digit palm", requiredTools: ["length"], precision: "exact" },
+    expect: released("1", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_28_cubits_m",
+    request: { task: "28 cubit m", requiredTools: ["length"], precision: "exact" },
+    expect: released("14.6608", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_cubit_to_ft",
+    request: { task: "2 cubit ft", requiredTools: ["length"], precision: "exact" },
+    expect: released("3.4356955381", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_m_to_cubit",
+    request: { task: "1 m cubit", requiredTools: ["length"], precision: "exact" },
+    expect: released("1.909854851", { precision: "exact", confidence: 1 }),
+  },
+  {
     name: "g5_no_model_connected",
     request: { task: "Write a short greeting." },
     expect: held(
@@ -559,8 +599,8 @@ const cases = [
   },
 ];
 
-if (cases.length !== 69) {
-  console.error(`Expected 69 cases, got ${cases.length}`);
+if (cases.length !== 77) {
+  console.error(`Expected 77 cases, got ${cases.length}`);
   process.exit(1);
 }
 const names = new Set();

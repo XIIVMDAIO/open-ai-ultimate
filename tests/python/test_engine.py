@@ -1,5 +1,5 @@
 # Python tests for the Open Ai Ultimate engine. 23 tests.
-# One test loops over all 69 shared behavior cases and compares the full
+# One test loops over all 77 shared behavior cases and compares the full
 # answer with tests/shared/golden.json; 21 are unit tests; one checks the
 # published answer schema and is skipped when jsonschema is not installed.
 # SPDX-License-Identifier: Apache-2.0
@@ -86,11 +86,11 @@ def load_shared():
 
 class EngineTests(unittest.TestCase):
     # 1. Shared behavior cases
-    def test_shared_69_cases_match_golden(self):
+    def test_shared_77_cases_match_golden(self):
         data, golden = load_shared()
         cases = data["cases"]
-        self.assertEqual(len(cases), 69)
-        self.assertEqual(len(golden), 69)
+        self.assertEqual(len(cases), 77)
+        self.assertEqual(len(golden), 77)
         for case in cases:
             with self.subTest(case=case["name"]):
                 answer = run_engine(case["request"], **options_for(case))
@@ -208,6 +208,16 @@ class EngineTests(unittest.TestCase):
         self.assertFalse(run("1e3 m cm")["ok"])
         self.assertFalse(run("1234567890123456 m cm")["ok"])
         self.assertFalse(run("1.1234567890123456 m cm")["ok"])
+        self.assertEqual(run("1 cubit digit")["content"], "28")
+        self.assertEqual(run("1 cubit palm")["content"], "7")
+        self.assertEqual(run("1 cubit cm")["content"], "52.36")
+        self.assertEqual(run("7 palm cubit")["content"], "1")
+        self.assertEqual(run("4 digit palm")["content"], "1")
+        self.assertEqual(run("28 digit cubit")["content"], "1")
+        self.assertEqual(run("28 cubit m")["content"], "14.6608")
+        self.assertEqual(run("2 cubit ft")["content"], "3.4356955381")
+        self.assertEqual(run("1 m cubit")["content"], "1.909854851")
+        self.assertFalse(run("1 cubits m")["ok"])
 
     # 9. Number formatting
     def test_format_number(self):

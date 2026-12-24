@@ -165,19 +165,23 @@ request as `adapter_failure` at gate 5. The next step is:
 
 `length` takes a non-negative decimal number and two length units, separated
 by one or more spaces, and prints the number converted from the first unit to
-the second. The units are `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd` and `mi`,
-lowercase only. The factors are exact: 1 in = 25.4 mm, 1 ft = 12 in,
-1 yd = 3 ft, 1 mi = 5280 ft. The number is written as digits with an optional
-decimal part, holds at most 15 digits in its whole part and at most 15 digits
-after the decimal point, and must not be negative. The result is rounded
-half-up to at most 10 decimals, and trailing zeros are removed. For example,
-`length 1 in cm` prints `2.54`, `length 12 km mi` prints `7.4564543068`, and
-`length 0 km mi` prints `0`. A task that is not three parts fails with "the
-task is not a number followed by two length units"; a malformed number fails
-with "the number is not a plain decimal number"; an unknown unit fails with
-"the unit is not one of mm, cm, m, km, in, ft, yd, mi"; too many whole or
-decimal digits fail with "the number has too many digits". All hold the
-request as `adapter_failure` at gate 5. The next step is:
+the second. The units are `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd`, `mi`,
+`digit`, `palm` and `cubit`, lowercase only. The factors are exact: 1 in =
+25.4 mm, 1 ft = 12 in, 1 yd = 3 ft, 1 mi = 5280 ft. The last three units are
+ancient Egyptian measures, using the modern standard value 523.6 mm for the
+royal cubit: 1 cubit = 7 palms = 28 digits, 1 palm = 4 digits = 74.8 mm, and
+1 digit = 18.7 mm. Real ancient cubit rods vary. The number is written as
+digits with an optional decimal part, holds at most 15 digits in its whole
+part and at most 15 digits after the decimal point, and must not be negative.
+The result is rounded half-up to at most 10 decimals, and trailing zeros are
+removed. For example, `length 1 in cm` prints `2.54`, `length 12 km mi` prints
+`7.4564543068`, `length 1 cubit digit` prints `28`, and `length 0 km mi`
+prints `0`. A task that is not three parts fails with "the task is not a
+number followed by two length units"; a malformed number fails with "the
+number is not a plain decimal number"; an unknown unit fails with "the unit
+is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit"; too many
+whole or decimal digits fail with "the number has too many digits". All hold
+the request as `adapter_failure` at gate 5. The next step is:
 "Give length a number and two units, such as 12 km mi."
 
 Otherwise the engine calls the model adapter. With no model, or when the model

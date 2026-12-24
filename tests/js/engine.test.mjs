@@ -1,4 +1,4 @@
-// JavaScript tests. 69 shared behavior cases + 23 unit tests = 92 tests.
+// JavaScript tests. 77 shared behavior cases + 23 unit tests = 100 tests.
 // SPDX-License-Identifier: Apache-2.0
 
 import test from "node:test";
@@ -347,4 +347,14 @@ test("unit: length converts units exactly and rejects bad input", () => {
   assert.equal(run("1e3 m cm").ok, false);
   assert.equal(run("1234567890123456 m cm").ok, false);
   assert.equal(run("1.1234567890123456 m cm").ok, false);
+  assert.equal(run("1 cubit digit").content, "28");
+  assert.equal(run("1 cubit palm").content, "7");
+  assert.equal(run("1 cubit cm").content, "52.36");
+  assert.equal(run("7 palm cubit").content, "1");
+  assert.equal(run("4 digit palm").content, "1");
+  assert.equal(run("28 digit cubit").content, "1");
+  assert.equal(run("28 cubit m").content, "14.6608");
+  assert.equal(run("2 cubit ft").content, "3.4356955381");
+  assert.equal(run("1 m cubit").content, "1.909854851");
+  assert.equal(run("1 cubits m").ok, false);
 });

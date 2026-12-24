@@ -31,6 +31,7 @@ Examples:
   node js/cli.mjs --tool datediff "2026-12-24 2027-01-01"
   node js/cli.mjs --tool ratio "1920 1080"
   node js/cli.mjs --tool length "12 km mi"
+  node js/cli.mjs --tool length "1 cubit digit"
   node js/cli.mjs --material page.txt --permission open_license "Summarize this page."
 `;
 

@@ -471,6 +471,9 @@ LENGTH_UNITS = {
     "ft": 3048,
     "yd": 9144,
     "mi": 16093440,
+    "digit": 187,
+    "palm": 748,
+    "cubit": 5236,
 }
 
 
@@ -482,7 +485,7 @@ def _length_run(task):
     if not match:
         return {"ok": False, "error": "the number is not a plain decimal number"}
     if parts[1] not in LENGTH_UNITS or parts[2] not in LENGTH_UNITS:
-        return {"ok": False, "error": "the unit is not one of mm, cm, m, km, in, ft, yd, mi"}
+        return {"ok": False, "error": "the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit"}
     whole = re.sub(r"^0+(?=\d)", "", match.group(1))
     frac = match.group(2) or ""
     if len(whole) > 15 or len(frac) > 15:
@@ -526,7 +529,7 @@ TOOLS = {
     },
     "length": {
         "exact": True,
-        "description": "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, separated by spaces. The result is rounded to at most 10 decimals.",
+        "description": "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, separated by spaces. The result is rounded to at most 10 decimals. The cubit is the royal cubit of 523.6 mm: 1 cubit = 7 palms = 28 digits.",
         "nextStep": "Give length a number and two units, such as 12 km mi.",
         "limits": ["Exact for the given number and units; rounded to at most 10 decimals."],
         "evidenceDetail": "Exact length conversion for the given number and units.",
