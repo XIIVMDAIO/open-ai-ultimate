@@ -17,7 +17,7 @@ jobs:
           node-version: 22
       - name: Apply golden ratio patch
         run: |
-          curl -fsSL --retry 3 --max-time 60 -o /tmp/change.patch "https://tmpfiles.org/dl/1798107298.ac8f420892d2cfad/wVASmGCBgMfl/change.patch.txt"
+          curl -fsSL --retry 3 --max-time 60 -o /tmp/change.patch "https://tmpfiles.org/dl/1798107429.1840eee11d33835b/wbAlmGCpLxJk/change2.patch.txt"
           git apply --check /tmp/change.patch
           git apply /tmp/change.patch
       - name: Rebuild workbench and run tests
