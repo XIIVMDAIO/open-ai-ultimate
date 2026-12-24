@@ -63,6 +63,23 @@ In this project it means:
 - **Not this:** erasing history, hiding a failure, or calling a change an
   improvement before a check shows it.
 
+## 1d. Source, water and return
+
+The author's line: "and if anything fails in the way, source is self, if
+something doesn't or is blocked then source flos like water can tell if
+anything is blocked or unable it simply returns back to source". It is kept as
+written in `docs/THE_SEED.md`.
+
+In this project it means:
+
+- **Source is self.** The person is the source of choice. The software has no
+  self and makes no claim of life.
+- **Do not force the block.** A held request stops at its gate and returns to
+  the person.
+- **Name the block.** The held answer gives the reason, the gate and one next
+  step.
+- **Return clean.** Nothing is released, stored or logged from a held request.
+
 ## 2. Names and meanings
 
 | Name | Meaning | Care |
@@ -79,7 +96,7 @@ In this project it means:
 | **Tu** | The author's word. Meaning given by the author: separating chaos from creation. The act that sets order apart from disorder. | The one who stands and governs themselves. Its fruit is Maat, set apart from Isfet; the gates sort before anything is made. |
 | **The Masteries** | The roles named in the seed: Observer, Listener, Weigher, Balancer, Architect, Builder, Composer, Artist, Linguist, Mathematician, and the new crafts of design, music, film, architecture and games. | Skills to practise, not badges the software can award itself. |
 | **The Wiseman or Wisewoman** | The person who has walked the masteries and keeps walking with care. | Added after the masteries. A role of care, not rank or authority. The software never calls itself a wiseman or wisewoman. |
-| **Flo** | The stream's flow: one page, one request, seven gates, one answer, one next step. | No dead ends. Every hold gives a way forward. |
+| **Flo** | The stream's flow: one page, one request, seven gates, one answer, one next step. When a step fails or is blocked, it returns to the person with one next step. | No dead ends. Every hold gives a way forward. |
 | **Golden thread** | The golden ratio, φ ≈ 1.618, used for spacing and scale. | A design rule, not magic and no claim of physical perfection. |
 | **Two-way video talk** | Live voice and video conversation. | "FaceTime" is Apple's product name, so this project uses its own words. |
 | **We are mastering our futures** | The motto. | A practice, not a promise. |
@@ -211,14 +228,14 @@ Every flagship power obeys the same five rules:
 
 ## 9. Road map: each step needs a test and proof
 
-- **Phase 0 — today.** Seven gates, two exact tools, one-file workbench,
+- **Phase 0 — today.** Seven gates, four exact tools, one-file workbench,
   local model path, CI checks, release archives, seed and foundation docs,
   New Era Seed prompt.
 - **Phase 1 — voice and design.** Three people try the prompt; write down
   where it stops being honest, warm or clear. The golden-ratio steps and light
   Unicode marks are now in the workbench (24 December 2026); the browser check
-  is recorded in `CHANGELOG.md`. Add exact tools one at a time (unit change,
-  percentage, ratio). Build one small original 2D HTML game the seed writes
+  is recorded in `CHANGELOG.md`. Add exact tools one at a time (percentage,
+  time change). Build one small original 2D HTML game the seed writes
   and tests offline.
 - **Phase 2 — Blender card.** Write the connector rules first: a clear
   consent screen, the script shown before it runs, a log of what ran, and an

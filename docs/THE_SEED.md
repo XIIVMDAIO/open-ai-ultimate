@@ -21,6 +21,12 @@ The seven words, in plain spelling: **Hu**, **In Human**, **Perspective**,
 
 _Given by the author on 24 December 2026. Kept as written._
 
+## The source line
+
+> and if anything fails in the way, source is self, if something doesn't or is blocked then source flos like water can tell if anything is blocked or unable it simply returns back to source
+
+_Given by the author on 24 December 2026. Kept as written._
+
 `docs/FOUNDATION.md` builds on these words. It says what each word means in
 the seed, what is known about its old roots, and how the software shows it
 today.

@@ -71,6 +71,33 @@ the new form grow from what was learned.
 What it does not mean: it does not mean erasing the record, rewriting old
 results, or calling every change an improvement before a check shows it.
 
+## Source, water and return
+
+The author added a line on 24 December 2026: "and if anything fails in the
+way, source is self, if something doesn't or is blocked then source flos like
+water can tell if anything is blocked or unable it simply returns back to
+source". It is kept as written in `docs/THE_SEED.md`. In plain words: when
+something fails or is blocked, it does not force its way through. Like water,
+it sees the block and returns to its source.
+
+- **Source is self.** This is poetry about the person and the source of life.
+  It is not a claim that the software has a self, a soul or consciousness.
+  The software is not conscious and does not claim to be. The person remains
+  the source of every choice: permission, precision and budget.
+- **Water does not force.** Water finds the open way; when the way is shut, it
+  turns back. In the engine, a blocked request does not push past the gate.
+  It stops at the gate that holds it and returns a held answer to the person.
+- **It can tell what is blocked.** A held answer names the reason, the gate,
+  and one next step. A failed exact tool says why it failed, such as a bad
+  unit or a number with too many digits. It does not pretend a result exists.
+- **It returns to source.** A held answer releases nothing, keeps no hidden
+  draft, stores nothing and writes no log. What was not completed goes back
+  to the person unchanged, with the smallest useful next step.
+
+What it does not mean: it is not a promise that every failure is solved, and
+it is not a new gate or a hidden retry loop. The engine does not run secret
+attempts. The return is the held answer and the one next step.
+
 ## One more question for every feature
 
 The builder's six questions are in `docs/PHILOSOPHY.md`. Add the seed's

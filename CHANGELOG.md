@@ -7,6 +7,15 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Source, water and return:** the author's new line is quoted as written in
+  `docs/THE_SEED.md`. `docs/FOUNDATION.md` gains a plain reading: source is
+  self is poetry about the person, not a claim that software has a self; a
+  blocked request returns a held answer with the reason and one next step and
+  keeps nothing. `blueprints/NEW_ERA_SEED.md` gains part 1d and a Flo note,
+  and the prompt adds one line on returning to the person. Its road map now
+  says four exact tools and lists percentage and time change as next. All
+  release v1.0.0 files were rebuilt from the whole repository on
+  24 December 2026.
 - **Egyptian cubit units:** `length` now also converts `cubit`, `palm` and
   `digit`, using the modern standard royal cubit of 523.6 mm with exact
   factors 1 cubit = 7 palms = 28 digits, 1 palm = 4 digits, and 1 digit =
