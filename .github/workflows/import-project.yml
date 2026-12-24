@@ -1,0 +1,46 @@
+name: import-project
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download and check archive
+        run: |
+          curl -fsSL "https://tmpfiles.org/dl/1798102287.7002d0bae9d87177/wRA7mlR6fK3t/open-ai-project-ultimate.zip" -o /tmp/project.zip
+          unzip -tq /tmp/project.zip
+      - name: Copy project files into the repository
+        run: |
+          unzip -q /tmp/project.zip -d /tmp/project
+          cp -a "/tmp/project/open ai project ultimate/." .
+          rm -f .github/workflows/import-project.yml
+      - name: Run the tests
+        run: |
+          npm test
+          python3 -m unittest discover -s tests/python
+      - name: Commit and push
+        run: |
+          git config user.name "XIIVMDAIO"
+          git config user.email "TommyLynnCallaway1985@Gmail.Com"
+          git add -A
+          git commit -m "Open Ai Ultimate v1.0.0: seven-gate engine, workbench, docs and tests"
+          git push
+      - name: Create release v1.0.0 with the zip
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp /tmp/project.zip /tmp/open-ai-project-ultimate.zip
+          gh release create v1.0.0 /tmp/open-ai-project-ultimate.zip --repo "$GITHUB_REPOSITORY" --title "Open Ai Ultimate v1.0.0" --notes "First public release: seven-gate engine (JavaScript and Python), single-file workbench, 53 shared cases, documentation, and the zip archive. Code under Apache-2.0; the philosophy text under CC BY 4.0. Not affiliated with OpenAI. The software is not conscious."
