@@ -7,6 +7,15 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Mastery map for the whole project:** `PROGRESS.md` now lists all ten
+  masteries from the author's blueprint and New Era Seed texts, with the
+  honest state of each in this repository, and its milestone table uses real
+  commit hashes for the app, trim and Blender updates. `MASTER.md` section 5
+  has the same map in short form. The titles are design words from the
+  author's texts; no claim is made that the software has wisdom, feelings or
+  consciousness. `README.md` and the GitHub profile README were updated.
+  Release v1.0.0 files were rebuilt from the whole repository on
+  24 December 2026.
 - **Lightweight Blender hall:** added `blender/light_environment.py` with 6
   planner tests in `tests/python/test_light_environment.py`. It builds one
   clean-room box hall from royal cubits and phi (depth = width / phi), a table

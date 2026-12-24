@@ -21,6 +21,8 @@ license, and it ships no model.
 - **For the whole picture in one page:** read [MASTER.md](MASTER.md).
 - **For what is built, pruned, corrected and next:** read
   [PROGRESS.md](PROGRESS.md).
+- **For all ten masteries and their state here:** read the mastery map in
+  `PROGRESS.md` and `MASTER.md` section 5.
 - **For the v5 blueprint and app edition:** read
   `docs/aio-ultimate-mastered-blueprint-v5.md`,
   `docs/aio-companion-creator-app-ultimate.md` and `docs/aio-ai-app-master.md`.

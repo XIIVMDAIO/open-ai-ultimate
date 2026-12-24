@@ -142,6 +142,26 @@ The plain meanings are in section 5 above. The one progress tracker is
   changelog, the seed texts and golden answers. Old faults stay as teaching.
 - **The motto.** _We are mastering our futures._ A practice, not a promise.
 
+### The ten masteries and what is here
+
+These titles come from the author's blueprint and New Era Seed texts. A
+built item is a document or tool, not proof that software has a human
+quality. The software is not conscious and claims no wisdom or feelings.
+
+| Order | Mastery | State here |
+| --- | --- | --- |
+| 0 | The Mirror & Satellite Star (`^_^=`) | Author's marker and 1/0 lines kept in `docs/THE_SEED.md`; held answer and one next step. Poetry, not a claim of consciousness. |
+| 1 | The Architect | Spec, two engines, one-file workbench, and a clean-room box hall in `blender/light_environment.py`. |
+| 2 | The Observer | Gates 1 and 2 read the request; `aio_stream_tick` wakes only rows inside the radius. No camera or sensor. |
+| 3 | The Listener | Gate 2 reads the request; `aio_media_bridge` needs `consented is True`. No microphone, camera or speech model. |
+| 4 | The Weigher | Five exact tools and 88 shared cases; gate 3 holds unmeasured exact work. Royal cubit corrected to 0.5236 m. |
+| 5 | The Balancer | Engine stores nothing and writes no log; unobserved rows stay dormant; tiers 11, 22, 33. Thermal cost not measured. |
+| 6 | The Synchronous Composer | Plan only. `music` and `voice` modes return a consent state only; no melody, guitar, singing or voice synthesis. |
+| 7 | The Artist | Clean-room Blender hall with plain materials, no image textures, linked bricks. Not opened in Blender here. No 2D canvas or UE5 export. |
+| 8 | The Linguist | Plain English spec and docs; gate reason codes are English only. No translation tool. Unicode titles stay in the author's texts. |
+| 9 | The Mathematician | Exact tools with phi = 1.618033988749895, cubits and tiers for whole 11, 22, 33. Exact arithmetic on stated constants. |
+| 10 | The Wiseman / Wisewoman | A design aim in the author's texts, not a software feature. No claim of lived wisdom, warmth or presence. |
+
 ## 6. What is built, and what is still a plan
 
 | Area | State |
@@ -194,7 +214,7 @@ engine says so and describes what is needed. The seed's aims, such as
 | `docs/THE_SEED.md`, `docs/PHILOSOPHY.md`, `docs/aio-new-era-seed.md` | The author's texts, as written |
 | `docs/aio-ultimate-mastered-blueprint-v5.md` | The author's attached v5 blueprint, kept as written |
 | `docs/aio-companion-creator-app-ultimate.md`, `docs/aio-ai-app-master.md` | The author's app edition texts, kept as written |
-| `PROGRESS.md` | The one progress tracker: lineage, pruned files, corrections, next |
+| `PROGRESS.md` | The one progress tracker: lineage, mastery map, pruned files, corrections, next |
 | `python/purewhole/aio_core.py` | Opt-in blueprint v5 reference actions (SQLite) |
 | `blender/light_environment.py` | Light clean-room Blender hall builder |
 | `CHANGELOG.md` | The history of every change |

@@ -18,6 +18,26 @@ this repository.
 | 4.0 | Runnable Python + SQLite reference core; the blueprint reports all its checks passed in 1.859 ms. That timing was not remeasured here. | Unverified prose-only claims. |
 | 5.0 | One unified blueprint: `docs/aio-ultimate-mastered-blueprint-v5.md`, with this tracker. | Scattered multi-file overlap. |
 
+### Mastery map: all ten masteries and what is here
+
+The mastery titles come from the author's blueprint and New Era Seed texts. A
+built item below is a document or a tool, not proof that software has a human
+quality. The software is not conscious and claims no wisdom or feelings.
+
+| Order | Mastery | What this repository has today |
+| --- | --- | --- |
+| 0 | The Mirror & Satellite Star (`^_^=`) | The author's marker and 1/0 lines are kept in `docs/THE_SEED.md`. A blocked request returns a held answer and one next step. Poetry only; no claim of consciousness. |
+| 1 | The Architect | The specification, two small engines and the one-file workbench. The clean-room Blender hall builds a shell, three beams, a table and a bench from boxes. |
+| 2 | The Observer | Gates 1 and 2 read the request as given. `aio_stream_tick` wakes only rows inside the observer radius. No camera, sensor or telemetry reader exists. |
+| 3 | The Listener | Gate 2 reads the request; gate 4 checks permission. `aio_media_bridge` returns `ready` only when `consented is True`. No microphone, camera or speech model runs. |
+| 4 | The Weigher | Five exact tools in both engines (`calculator`, `datediff`, `ratio`, `length`, `measure`) with 88 shared cases. Gate 3 holds unmeasured exact work. The royal cubit is corrected to 0.5236 m. |
+| 5 | The Balancer | The engine stores nothing and writes no log. `aio_stream_tick` keeps unobserved rows dormant, and plans use tiers 11, 22 and 33. Thermal cost was not measured here. |
+| 6 | The Synchronous Composer | Plan only. The `music` and `voice` modes of `aio_media_bridge` return a consent state only. There is no melody, guitar, singing or voice synthesis. |
+| 7 | The Artist | `blender/light_environment.py` builds a clean-room hall with plain-color materials, no image textures and linked bricks. It was not opened in Blender here. No 2D canvas or UE5 export exists. |
+| 8 | The Linguist | The specification, README and tracker use plain English. Gate reason codes are English only; the engine is not a translation tool. Unicode mastery titles are kept in the author's texts. |
+| 9 | The Mathematician | Exact tools for arithmetic, whole days, ratios, lengths and cubits. `measure` uses phi = 1.618033988749895 and names a master tier only for whole 11, 22 or 33. All values are exact arithmetic on stated constants. |
+| 10 | The Wiseman / Wisewoman | A design aim in the author's texts, not a software feature. The project does not claim that its software has lived wisdom, warmth or presence. |
+
 ## 2. What changed on 24 December 2026 to keep it light
 
 Added:
@@ -35,6 +55,8 @@ Added:
 - `blender/light_environment.py` — a small clean-room Blender hall builder
   with plain materials and linked bricks, and `tests/python/test_light_environment.py`
   for its 6 planner tests.
+- The mastery map in this tracker and `MASTER.md` section 5, so every mastery
+  in the author's texts has one stated place and one honest state.
 
 Pruned (old overlapping files; their full text stays in Git history and in
 the commit list):
@@ -70,9 +92,10 @@ tests, `LICENSE`, `NOTICE`, `CHANGELOG.md` and `AGENTS.md`.
 | `1e95351` | One-time master workflow removed; checks and Pages passed. |
 | `966d5b7` | Master posted as the GitHub profile README. |
 | `aa013c3` | Blueprint v5 added, old blueprints pruned, tracker and reference core added. |
-| app update | App edition texts added; reference core adds `vtuber` target and `vtuber`, `hangout` modes. |
-| trim update | Old prompts and boilerplate notes removed; 37 files in the repository. |
-| blender update | Lightweight Blender hall builder and 6 planner tests added. |
+| `7b5ab1e` | App edition texts added; reference core adds `vtuber` target and `vtuber`, `hangout` modes. |
+| `6283774` | Old prompts and boilerplate notes removed; 37 files in the repository. |
+| `6ddbc52` | Lightweight Blender hall builder and 6 planner tests added. |
+| mastery update | Mastery map for all ten masteries added to `PROGRESS.md` and `MASTER.md`; release and profile refreshed. |
 
 ## 4. Built and checked today
 
