@@ -1,0 +1,35 @@
+name: apply-phase1
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Apply patch
+        run: |
+          curl -fsSL --retry 3 --max-time 60 -o /tmp/change.patch "https://tmpfiles.org/dl/1798106460.3ea82c3076cb3769/wWAEmmDmqdDo/change.patch.txt"
+          git apply --check /tmp/change.patch
+          git apply /tmp/change.patch
+      - name: Rebuild workbench
+        run: npm run build:workbench
+      - name: Run tests
+        run: |
+          npm test
+          python3 -m unittest discover -s tests/python
+      - name: Commit and push
+        run: |
+          git config user.name "XIIVMDAIO"
+          git config user.email "TommyLynnCallaway1985@Gmail.Com"
+          git add workbench/workbench.template.html workbench/open-ai-ultimate-workbench.html blueprints/NEW_ERA_SEED.md prompts/NEW-ERA-SEED.md CHANGELOG.md
+          git commit -m "Apply golden-ratio workbench pass and flagship blueprint additions"
+          git push
