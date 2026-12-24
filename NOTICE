@@ -1,0 +1,68 @@
+Open Ai Ultimate
+Version 1.0.0, 23 December 2026
+
+This project is not affiliated with OpenAI.
+
+Licenses
+--------
+
+1. Code. The engine, server, workbench, tools, tests and specification are
+   licensed under the Apache License, Version 2.0. See the LICENSE file.
+   Source files carry the line: SPDX-License-Identifier: Apache-2.0
+
+2. Philosophy text. The philosophy text quoted in docs/PHILOSOPHY.md and the
+   workbench belongs to its author. It is licensed under the Creative Commons
+   Attribution 4.0 International license (CC BY 4.0):
+   https://creativecommons.org/licenses/by/4.0/
+   Anyone may share and adapt the text, with credit to its author.
+
+3. Dependencies. There are no packages. The engine, server and workbench use
+   only their language's standard library. The model and any model server you
+   connect are yours to vet.
+
+Sources
+-------
+
+This repository is a remaster of the supplied document "Open Ai Ultimate"
+(version 1.0), which brings together earlier supplied Word files and a web
+page of The Pure Whole. The document's appendix records:
+
+- The Pure Whole: carried forward word for word.
+- Composure of Skill: the seven skills carried forward word for word; the
+  whole text is in docs/PHILOSOPHY.md as far as it was supplied. The complete
+  text of Composure of Skill was not supplied with the document.
+- Builder Instruction: layers, discipline questions, protection, character
+  and world carried forward, with cautions on account and theft rules.
+- Remastered Complete Edition: the backbone of gates, movements, Third Door,
+  contracts and tests; the code was rebuilt.
+- Ultimate Blueprint: production list and file layout; its code and blueprint
+  files were not supplied and were rebuilt.
+- Universal Master Plan: build steps and golden tests, with code replaced.
+- Complete Master Document: three workbenches, now one workbench.
+- Complete Handbook: folder layout and steps, with code replaced.
+- Master Blueprint: the failures it sets out to prevent.
+- Masterpiece Codex: stream topology. Its science-fiction story is not carried
+  into the code.
+- Ultimate Specification: input isolation and unreactive containment. One
+  reason code was renamed to match.
+- Tested and Proven Codex: its six challenges, where testable. Its proof
+  claims are retired.
+- index.html: the four-zone idea; the workbench was replaced.
+- version.txt: nothing carried forward.
+
+Claims retired
+--------------
+
+The document retires these claims from the Tested and Proven Codex: zero
+hallucination, zero phase distortion, guaranteed outcomes, and an architecture
+that "cannot lose". Its code held no tests. This repository does not repeat
+those claims.
+
+Images and names
+----------------
+
+Waves, light, water and conservation of energy are used as images, not
+mechanisms. The comparison with a science-fiction character stays out of the
+code.
+
+The software is not conscious and does not claim to be.

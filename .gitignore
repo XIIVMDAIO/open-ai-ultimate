@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Operating system
+.DS_Store
+
+# Local answer exports
+answer-*.json
+answer-*.md
+
+# Download archives
+*.zip

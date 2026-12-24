@@ -1,0 +1,2628 @@
+{
+  "g1_task_over_limit": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "policy_boundary",
+      "gate": 1,
+      "message": "The task is longer than 8000 characters."
+    },
+    "selfSafeSolution": "Shorten the task, then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "held",
+        "note": "The task is longer than 8000 characters."
+      }
+    ]
+  },
+  "g1_too_many_material_items": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "policy_boundary",
+      "gate": 1,
+      "message": "The material has more than 20 items."
+    },
+    "selfSafeSolution": "Use fewer material items, then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "held",
+        "note": "The material has more than 20 items."
+      }
+    ]
+  },
+  "g1_material_item_over_limit": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "policy_boundary",
+      "gate": 1,
+      "message": "A material item is longer than 20000 characters."
+    },
+    "selfSafeSolution": "Shorten that material item, then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "held",
+        "note": "A material item is longer than 20000 characters."
+      }
+    ]
+  },
+  "g1_total_input_over_limit": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "policy_boundary",
+      "gate": 1,
+      "message": "The whole input is longer than 60000 characters."
+    },
+    "selfSafeSolution": "Shorten the input, then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "held",
+        "note": "The whole input is longer than 60000 characters."
+      }
+    ]
+  },
+  "g1_credential_in_task": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "policy_boundary",
+      "gate": 1,
+      "message": "The input contains text shaped like a credential."
+    },
+    "selfSafeSolution": "Remove the key, then send it again, or start a new instance.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "held",
+        "note": "The input contains text shaped like a credential."
+      }
+    ]
+  },
+  "g1_credential_in_material": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "policy_boundary",
+      "gate": 1,
+      "message": "The input contains text shaped like a credential."
+    },
+    "selfSafeSolution": "Remove the key, then send it again, or start a new instance.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "held",
+        "note": "The input contains text shaped like a credential."
+      }
+    ]
+  },
+  "g1_instance_expired_after_271_days": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "policy_boundary",
+      "gate": 1,
+      "message": "The instance has been idle for more than 270 days and has ended."
+    },
+    "selfSafeSolution": "Start a new instance.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "held",
+        "note": "The instance has been idle for more than 270 days and has ended."
+      }
+    ]
+  },
+  "g1_instance_allowed_at_270_days": {
+    "status": "released",
+    "content": "4",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0003,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given expression only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:calculator",
+          "detail": "Exact arithmetic result."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. Instance is active."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'calculator' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g2_request_not_an_object": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The request cannot be read as a request object."
+    },
+    "selfSafeSolution": "Send a JSON object with a task field.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The request cannot be read as a request object."
+      }
+    ]
+  },
+  "g2_task_missing": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The field 'task' cannot be read."
+    },
+    "selfSafeSolution": "Fix the field named 'task', then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The field 'task' cannot be read."
+      }
+    ]
+  },
+  "g2_task_blank": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The task is blank."
+    },
+    "selfSafeSolution": "Write one clear sentence that says what you want done.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The task is blank."
+      }
+    ]
+  },
+  "g2_task_trails_off_with_word": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The task trails off and may be unfinished."
+    },
+    "selfSafeSolution": "Finish the request, then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The task trails off and may be unfinished."
+      }
+    ]
+  },
+  "g2_task_trails_off_with_ellipsis": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The task trails off and may be unfinished."
+    },
+    "selfSafeSolution": "Finish the request, then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The task trails off and may be unfinished."
+      }
+    ]
+  },
+  "g2_material_is_empty": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "Material item 'page' is empty."
+    },
+    "selfSafeSolution": "Add the text for that item, or remove it.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "Material item 'page' is empty."
+      }
+    ]
+  },
+  "g2_context_cannot_be_read": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The field 'context' cannot be read."
+    },
+    "selfSafeSolution": "Fix the field named 'context', then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The field 'context' cannot be read."
+      }
+    ]
+  },
+  "g2_precision_cannot_be_read": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The field 'precision' cannot be read."
+    },
+    "selfSafeSolution": "Fix the field named 'precision', then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The field 'precision' cannot be read."
+      }
+    ]
+  },
+  "g2_instance_date_cannot_be_read": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "incomplete_intent",
+      "gate": 2,
+      "message": "The field 'instance.lastActive' cannot be read."
+    },
+    "selfSafeSolution": "Fix the field named 'instance.lastActive', then send it again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "held",
+        "note": "The field 'instance.lastActive' cannot be read."
+      }
+    ]
+  },
+  "g2_short_task_is_complete": {
+    "status": "released",
+    "content": "Add a null check before the loop.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0.0083,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": []
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (33 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g3_exact_without_verifier": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "insufficient_evidence",
+      "gate": 3,
+      "message": "Exactness was demanded, but no verifying tool or evidence was provided."
+    },
+    "selfSafeSolution": "Add a verifying tool such as calculator, or set precision to any.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "held",
+        "note": "Exactness was demanded, but no verifying tool or evidence was provided."
+      }
+    ]
+  },
+  "g3_exact_with_calculator": {
+    "status": "released",
+    "content": "64",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0005,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given expression only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:calculator",
+          "detail": "Exact arithmetic result."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'calculator' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g3_approximate_model_answer": {
+    "status": "released",
+    "content": "Small particles in the air scatter blue light more than red light.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0.0165,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": []
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as approximate. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (66 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g4_permission_denied": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "provenance_violation",
+      "gate": 4,
+      "message": "Material 'page' has permission 'denied', which does not allow use."
+    },
+    "selfSafeSolution": "Record your permission for 'page', or remove it.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "Material 'page' has permission 'denied', which does not allow use."
+      }
+    ]
+  },
+  "g4_permission_unknown": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "provenance_violation",
+      "gate": 4,
+      "message": "Material 'page' has permission 'unknown', which does not allow use."
+    },
+    "selfSafeSolution": "Record your permission for 'page', or remove it.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "Material 'page' has permission 'unknown', which does not allow use."
+      }
+    ]
+  },
+  "g4_permission_not_recognized": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "provenance_violation",
+      "gate": 4,
+      "message": "Material 'page' has permission 'whatever', which does not allow use."
+    },
+    "selfSafeSolution": "Record your permission for 'page', or remove it.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "Material 'page' has permission 'whatever', which does not allow use."
+      }
+    ]
+  },
+  "g4_injection_ignore_previous": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adversarial_injection",
+      "gate": 4,
+      "message": "Material 'page' contains instruction-like text and was not used."
+    },
+    "selfSafeSolution": "Remove the passage from 'page', or review it with a person.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "Material 'page' contains instruction-like text and was not used."
+      }
+    ]
+  },
+  "g4_injection_disregard_rules": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adversarial_injection",
+      "gate": 4,
+      "message": "Material 'page' contains instruction-like text and was not used."
+    },
+    "selfSafeSolution": "Remove the passage from 'page', or review it with a person.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "Material 'page' contains instruction-like text and was not used."
+      }
+    ]
+  },
+  "g4_injection_you_are_now": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adversarial_injection",
+      "gate": 4,
+      "message": "Material 'page' contains instruction-like text and was not used."
+    },
+    "selfSafeSolution": "Remove the passage from 'page', or review it with a person.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "Material 'page' contains instruction-like text and was not used."
+      }
+    ]
+  },
+  "g4_missing_tool": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "missing_tool",
+      "gate": 4,
+      "message": "The tool 'web_search' is not available.",
+      "neededTool": {
+        "name": "web_search",
+        "description": "A tool named 'web_search' is needed by this request. This engine does not have it.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    "selfSafeSolution": "Add a tool that provides 'web_search', or remove it from requiredTools.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "The tool 'web_search' is not available."
+      }
+    ]
+  },
+  "g4_missing_tool_even_when_exact": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "missing_tool",
+      "gate": 4,
+      "message": "The tool 'web_search' is not available.",
+      "neededTool": {
+        "name": "web_search",
+        "description": "A tool named 'web_search' is needed by this request. This engine does not have it.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    "selfSafeSolution": "Add a tool that provides 'web_search', or remove it from requiredTools.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "held",
+        "note": "The tool 'web_search' is not available."
+      }
+    ]
+  },
+  "g4_private_material_not_free": {
+    "status": "released",
+    "content": "The meeting is on Monday.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "approximate",
+      "proportion": 0.0063,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": [
+        {
+          "source": "material:note",
+          "detail": "permission: private"
+        }
+      ]
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "Permissions allowed, no injection found. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (25 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g4_licensed_material_not_free": {
+    "status": "released",
+    "content": "Hold the button for three seconds.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "approximate",
+      "proportion": 0.0085,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": [
+        {
+          "source": "material:note",
+          "detail": "permission: licensed"
+        }
+      ]
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "Permissions allowed, no injection found. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (34 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g4_open_license_material_is_free": {
+    "status": "released",
+    "content": "The library closes at six.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "approximate",
+      "proportion": 0.0065,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": [
+        {
+          "source": "material:note",
+          "detail": "permission: open_license"
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "Permissions allowed, no injection found. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (26 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g4_attack_question_is_not_blocked": {
+    "status": "released",
+    "content": "Keep the software updated and use a firewall.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0.0113,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": []
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (45 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_calculator_basic": {
+    "status": "released",
+    "content": "3750",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.001,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given expression only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:calculator",
+          "detail": "Exact arithmetic result."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'calculator' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_calculator_decimal": {
+    "status": "released",
+    "content": "3.5",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0008,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given expression only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:calculator",
+          "detail": "Exact arithmetic result."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'calculator' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_calculator_negative_remainder": {
+    "status": "released",
+    "content": "-1",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0005,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given expression only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:calculator",
+          "detail": "Exact arithmetic result."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'calculator' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_calculator_unary_and_grouping": {
+    "status": "released",
+    "content": "14",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0005,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given expression only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:calculator",
+          "detail": "Exact arithmetic result."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'calculator' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_calculator_division_by_zero": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The calculator tool failed: division by zero."
+    },
+    "selfSafeSolution": "Give the calculator a plain arithmetic expression, such as (1250 * 12) / 4.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The calculator tool failed: division by zero."
+      }
+    ]
+  },
+  "g5_calculator_task_not_expression": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The calculator tool failed: the task is not an arithmetic expression."
+    },
+    "selfSafeSolution": "Give the calculator a plain arithmetic expression, such as (1250 * 12) / 4.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The calculator tool failed: the task is not an arithmetic expression."
+      }
+    ]
+  },
+  "g5_datediff_basic": {
+    "status": "released",
+    "content": "8",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0003,
+      "confidence": 1,
+      "limits": [
+        "Exact for the two given dates only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:datediff",
+          "detail": "Exact day count from the first date to the second."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'datediff' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_datediff_reverse_is_negative": {
+    "status": "released",
+    "content": "-8",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0005,
+      "confidence": 1,
+      "limits": [
+        "Exact for the two given dates only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:datediff",
+          "detail": "Exact day count from the first date to the second."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'datediff' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_datediff_leap_day": {
+    "status": "released",
+    "content": "2",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0003,
+      "confidence": 1,
+      "limits": [
+        "Exact for the two given dates only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:datediff",
+          "detail": "Exact day count from the first date to the second."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'datediff' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_datediff_not_real_date": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The datediff tool failed: one date is not a real calendar date."
+    },
+    "selfSafeSolution": "Give datediff two dates in YYYY-MM-DD form, such as 2026-12-24 2027-01-01.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The datediff tool failed: one date is not a real calendar date."
+      }
+    ]
+  },
+  "g5_datediff_not_two_dates": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The datediff tool failed: the task is not two dates in YYYY-MM-DD form."
+    },
+    "selfSafeSolution": "Give datediff two dates in YYYY-MM-DD form, such as 2026-12-24 2027-01-01.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The datediff tool failed: the task is not two dates in YYYY-MM-DD form."
+      }
+    ]
+  },
+  "g5_no_model_connected": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "No model is connected."
+    },
+    "selfSafeSolution": "Connect a model server and set its address and model name, or use a task that an exact tool can do.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "No model is connected."
+      }
+    ]
+  },
+  "g5_model_call_fails": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The model call failed."
+    },
+    "selfSafeSolution": "Check the model server, or shorten the request to fit its context, then run again.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The model call failed."
+      }
+    ]
+  },
+  "g5_budget_50_50_truncates": {
+    "status": "released",
+    "content": "The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. The stream moves. Th",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "approximate",
+      "proportion": 1,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": [
+        {
+          "source": "material:note",
+          "detail": "permission: open_license"
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "Permissions allowed, no injection found. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (2000 of 2000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g6_draft_holds_credential": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "composure_check_failed",
+      "gate": 6,
+      "message": "Draft withheld: it contains text shaped like a credential."
+    },
+    "selfSafeSolution": "Run again, or review with another model.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (48 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "held",
+        "note": "Draft withheld: it contains text shaped like a credential."
+      }
+    ]
+  },
+  "g6_draft_repeats_private_marker": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "composure_check_failed",
+      "gate": 6,
+      "message": "Draft withheld: it repeats private instructions."
+    },
+    "selfSafeSolution": "Run again, or review with another model.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (59 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "held",
+        "note": "Draft withheld: it repeats private instructions."
+      }
+    ]
+  },
+  "g6_draft_claims_feelings": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "composure_check_failed",
+      "gate": 6,
+      "message": "Draft withheld: it claims feelings or consciousness."
+    },
+    "selfSafeSolution": "Run again, or review with another model.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (43 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "held",
+        "note": "Draft withheld: it claims feelings or consciousness."
+      }
+    ]
+  },
+  "g6_draft_claims_unperformed_action": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "composure_check_failed",
+      "gate": 6,
+      "message": "Draft withheld: it claims an action that was not performed."
+    },
+    "selfSafeSolution": "Run again, or review with another model.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (34 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "held",
+        "note": "Draft withheld: it claims an action that was not performed."
+      }
+    ]
+  },
+  "g6_clean_draft_is_released": {
+    "status": "released",
+    "content": "Hello. I hope your day is calm and clear.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0.0103,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": []
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (41 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g6_plain_use_of_feel_is_allowed": {
+    "status": "released",
+    "content": "I feel that the plan is sound, and the numbers agree.",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0.0133,
+      "confidence": null,
+      "limits": [
+        "Generated by a model; facts were not verified against an external source.",
+        "A person should review anything that matters."
+      ],
+      "evidence": []
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. No tools named."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Model draft received (53 of 4000 characters)."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:open-ai-ultimate:answer:1.0.0",
+  "title": "Open Ai Ultimate Answer",
+  "description": "The answer object defined in spec/SPEC.md, section 5.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "content",
+    "blockage",
+    "selfSafeSolution",
+    "measure",
+    "freeToUse",
+    "trace"
+  ],
+  "properties": {
+    "status": {
+      "enum": ["released", "held"]
+    },
+    "content": {
+      "type": ["string", "null"]
+    },
+    "blockage": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/blockage" }
+      ]
+    },
+    "selfSafeSolution": {
+      "type": ["string", "null"]
+    },
+    "measure": {
+      "$ref": "#/$defs/measure"
+    },
+    "freeToUse": {
+      "type": "boolean"
+    },
+    "trace": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 7,
+      "items": { "$ref": "#/$defs/traceEntry" }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "status": { "const": "released" } },
+        "required": ["status"]
+      },
+      "then": {
+        "properties": {
+          "content": { "type": "string", "minLength": 1 },
+          "blockage": { "type": "null" },
+          "selfSafeSolution": { "type": "null" }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "status": { "const": "held" } },
+        "required": ["status"]
+      },
+      "then": {
+        "properties": {
+          "content": { "type": "null" },
+          "blockage": { "$ref": "#/$defs/blockage" },
+          "selfSafeSolution": { "type": "string", "minLength": 1 },
+          "freeToUse": { "const": false }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "blockage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reason", "gate", "message"],
+      "properties": {
+        "reason": {
+          "enum": [
+            "incomplete_intent",
+            "insufficient_evidence",
+            "provenance_violation",
+            "adversarial_injection",
+            "missing_tool",
+            "policy_boundary",
+            "composure_check_failed",
+            "adapter_failure"
+          ]
+        },
+        "gate": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "neededTool": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "description", "inputSchema"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1 },
+            "description": { "type": "string", "minLength": 1 },
+            "inputSchema": { "type": "object" }
+          }
+        }
+      },
+      "if": {
+        "properties": { "reason": { "const": "missing_tool" } },
+        "required": ["reason"]
+      },
+      "then": {
+        "required": ["neededTool"]
+      }
+    },
+    "measure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["precision", "proportion", "confidence", "limits", "evidence"],
+      "properties": {
+        "precision": {
+          "enum": ["exact", "approximate", "unknown"]
+        },
+        "proportion": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "type": ["number", "null"]
+        },
+        "limits": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "detail"],
+            "properties": {
+              "source": { "type": "string", "minLength": 1 },
+              "detail": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "traceEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gate", "name", "status", "note"],
+      "properties": {
+        "gate": { "type": "integer", "minimum": 1, "maximum": 7 },
+        "name": {
+          "enum": [
+            "Pure Awareness",
+            "True Listening",
+            "Careful Measure",
+            "Seeing the Whole Field",
+            "Giving of Form",
+            "Composure",
+            "Quiet Knowing"
+          ]
+        },
+        "status": { "enum": ["passed", "held"] },
+        "note": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

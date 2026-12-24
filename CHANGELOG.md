@@ -1,0 +1,71 @@
+# Changelog
+
+All notable changes to Open Ai Ultimate are recorded here.
+The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
+
+## [Unreleased] — 2026-12-24
+
+### Added
+
+- **Second exact tool:** `datediff` prints the whole days from one date to
+  another. It needs two real dates in `YYYY-MM-DD` form. Shared cases are now
+  53 (were 48).
+- **First-five-minutes guide:** a short start section in `README.md`.
+- **CI workflow:** `.github/workflows/checks.yml` runs the JavaScript and
+  Python tests on push and pull request. Its first run on GitHub has not been
+  seen yet.
+- **Blueprint:** `blueprints/IN_PRACTICE.md` records the seed and AIO names
+  with the honest boundary, real-world scenes, present gaps and next steps.
+- **Stale claims fixed:** `blueprints/PRODUCTION.md` and `CHANGELOG.md` no
+  longer say that no real model was tested. They record the 24 December 2026
+  check.
+
+## [1.0.0] — 2026-12-23
+
+The first edition of the rebuilt remaster.
+
+### Added
+
+- **The seven-gate engine, JavaScript edition:** `js/engine.mjs`. No
+  dependencies. Runs in Node.js and in the browser.
+- **The seven-gate engine, Python edition:** `python/purewhole/engine.py`.
+  No packages. Python 3.11 or later.
+- **Command line tools:** `js/cli.mjs` and `python/purewhole/cli.py`.
+- **Local server:** `js/server.mjs`. Serves the workbench and the request
+  route on `127.0.0.1:8787`. No sign-in, no database, no log of requests.
+- **Model adapter:** `js/model.mjs`. Reaches any OpenAI-style chat completions
+  route, set with `PUREWHOLE_BASE_URL`, `PUREWHOLE_MODEL` and optional
+  `PUREWHOLE_API_KEY`.
+- **Workbench:** a single HTML file. Runs the engine inside the page, or talks
+  to the local server. Built from `workbench/workbench.template.html` by
+  `tools/build-workbench.mjs`.
+- **Specification:** `spec/SPEC.md` defines every request field, answer field
+  and gate rule. `spec/answer.schema.json` is the JSON Schema for an answer.
+- **Shared behavior cases:** 48 cases in `tests/shared/cases.json` with
+  expected answers in `tests/shared/golden.json`, built by
+  `tools/write-cases.mjs` and `tools/make-golden.mjs`.
+- **Tests:** JavaScript 48 shared cases plus 20 unit tests (`npm test`).
+  Python 20 tests (`python3 -m unittest discover -s tests/python`). One Python
+  test loops all 48 shared cases. One Python schema test skips when the
+  optional `jsonschema` library is absent.
+- **Documentation:** `README.md`, `AGENTS.md`, `CONTRIBUTING.md`,
+  `CODE_OF_CONDUCT.md`, `SECURITY.md`, `NOTICE`, `docs/PHILOSOPHY.md`.
+- **Prompts:** `prompts/PROMPT-FOR-ANY-AI.md` and
+  `prompts/BUILDER-PROMPT.md`.
+- **Blueprints:** `blueprints/DEPLOYMENT.md` and `blueprints/PRODUCTION.md`.
+- **License:** Apache-2.0 for the code.
+
+### Notes
+
+- This edition is the rebuilt remaster of the supplied document "Open Ai
+  Ultimate", version 1.0, dated 23 December 2026.
+- Faults from earlier supplied versions are fixed: requests containing the
+  word "attack" are no longer refused, short complete tasks such as "Fix the
+  bug" are accepted, answers are not marked composed without a check, and a
+  fixed confidence figure is not given when none was measured.
+- Claims from the Tested and Proven Codex are retired. They are not repeated
+  here.
+- One small local model (Qwen2.5-0.5B-Instruct through llama.cpp) was connected
+  in testing on 24 December 2026. Other models are untested. The English
+  patterns in gates 2, 4 and 6 miss paraphrases and partial leaks. See "What
+  has been checked" in `README.md`.

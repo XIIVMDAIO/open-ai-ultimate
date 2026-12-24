@@ -1,0 +1,19 @@
+{
+  "name": "open-ai-ultimate",
+  "version": "1.0.0",
+  "description": "The Pure Whole, remastered: a seven-gate method, engine and workbench for careful work by people and AI.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/js/engine.test.mjs",
+    "test:python": "python3 -m unittest discover -s tests/python",
+    "build:workbench": "node tools/build-workbench.mjs",
+    "golden": "node tools/make-golden.mjs",
+    "start": "node js/server.mjs",
+    "cli": "node js/cli.mjs"
+  }
+}
