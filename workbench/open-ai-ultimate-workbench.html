@@ -21,7 +21,13 @@
     --amber: #a94a1c;
     --amber-wash: #fbeee3;
     --wait: #b9b1a2;
-    --radius: 16px;
+    --radius: 13px;
+    /* Golden-ratio steps, rounded to whole pixels: base 8, then x1.618. */
+    --step-1: 8px;
+    --step-2: 13px;
+    --step-3: 21px;
+    --step-4: 34px;
+    --step-5: 55px;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -33,20 +39,20 @@
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
   }
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 22px 18px 56px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: var(--step-3) var(--step-3) var(--step-5); }
   header.top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: 18px; }
-  .brand h1 { margin: 0; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: .2px; }
+  .brand h1 { margin: 0; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; font-size: clamp(1.618rem, 3vw, 2.618rem); letter-spacing: .2px; }
   .brand p { margin: 4px 0 0; color: var(--muted); font-size: .98rem; max-width: 62ch; }
   .status-group { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
   .pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: .86rem; color: var(--ink); white-space: nowrap; }
   .pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); }
   .pill.plain .dot { background: var(--wait); }
   .version { color: var(--muted); font-size: .8rem; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 20px; box-shadow: 0 1px 0 rgba(38, 37, 31, .03), 0 10px 30px -24px rgba(38, 37, 31, .35); min-width: 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--step-3); box-shadow: 0 1px 0 rgba(38, 37, 31, .03), 0 10px 30px -24px rgba(38, 37, 31, .35); min-width: 0; }
   .card h2 { margin: 0 0 4px; font-size: 1.02rem; letter-spacing: .2px; }
   .card .hint { margin: 0 0 12px; color: var(--muted); font-size: .86rem; }
-  .stream-card { margin-bottom: 18px; }
-  .layout { display: grid; gap: 18px; grid-template-columns: minmax(0, 430px) minmax(0, 1fr); grid-template-areas: "request output" "measure gates"; align-items: start; }
+  .stream-card { margin-bottom: var(--step-3); }
+  .layout { display: grid; gap: var(--step-3); grid-template-columns: minmax(0, 430px) minmax(0, 1fr); grid-template-areas: "request output" "measure gates"; align-items: start; }
   .card.request { grid-area: request; }
   .card.measure-card { grid-area: measure; }
   .card.gates-card { grid-area: gates; }
@@ -61,15 +67,16 @@
   textarea:focus, select:focus, button:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
   .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   @media (max-width: 420px) { .row2 { grid-template-columns: 1fr; } }
-  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--step-2); margin-top: var(--step-3); }
   .btn { appearance: none; border-radius: 999px; padding: 10px 18px; font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; border: 1px solid transparent; background: var(--teal); color: #fff; transition: background .2s, border-color .2s, transform .05s; }
   .btn:hover { background: var(--teal-ink); }
   .btn:active { transform: translateY(1px); }
   .btn[disabled] { opacity: .55; cursor: not-allowed; }
   .btn.secondary { background: transparent; color: var(--ink); border-color: #cfc5b3; font-weight: 500; }
   .btn.secondary:hover:not([disabled]) { background: #f3eee3; }
-  .examples { margin-top: 16px; border-top: 1px dashed var(--line); padding-top: 12px; }
+  .examples { margin-top: var(--step-3); border-top: 1px dashed var(--line); padding-top: var(--step-2); }
   .examples .cap { font-size: .78rem; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); margin: 0 0 8px; }
+  .examples .cap .phi, footer.bottom .phi { color: var(--teal); font-weight: 700; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip { appearance: none; border: 1px solid #d8cfbe; background: #f6f1e7; color: #454134; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: .82rem; cursor: pointer; }
   .chip:hover { background: #efe7d8; border-color: #c8bca6; }
@@ -140,7 +147,7 @@
   .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
   .small-note { color: var(--muted); font-size: .78rem; margin: 10px 0 0; }
   .error-box { background: #fbe9e7; border: 1px solid #efc4be; color: #7b2318; border-radius: 12px; padding: 12px 14px; font-size: .9rem; }
-  footer.bottom { margin-top: 26px; color: var(--muted); font-size: .82rem; text-align: center; }
+  footer.bottom { margin-top: var(--step-4); color: var(--muted); font-size: .82rem; text-align: center; }
   footer.bottom p { margin: 4px 0; }
   @media (prefers-reduced-motion: reduce) {
     svg.stream .flow-move, svg.stream .thirddoor.show { animation: none; }
@@ -233,7 +240,7 @@
         </div>
 
         <div class="examples">
-          <p class="cap" id="exLabel">Six examples</p>
+          <p class="cap" id="exLabel"><span class="phi" aria-hidden="true">φ</span> Six examples</p>
           <div class="chips" id="exampleChips" role="group" aria-labelledby="exLabel"></div>
         </div>
 
@@ -293,6 +300,7 @@
   <footer class="bottom">
     <p>What we do, what we can do, and what we are — held together without force, without confusion, and still moving.</p>
     <p>The software is not conscious and does not claim to be. This project is not affiliated with OpenAI.</p>
+    <p><span class="phi" aria-hidden="true">φ</span> 1.618 · light by design · <em>We are mastering our futures.</em></p>
   </footer>
 </div>
 

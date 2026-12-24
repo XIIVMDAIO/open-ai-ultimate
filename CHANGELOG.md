@@ -7,6 +7,17 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Workbench golden-ratio and Unicode pass:** spacing and radius now follow
+  a short golden-ratio scale in `workbench/workbench.template.html`; a light φ
+  mark sits beside "Six examples" and in the footer motto line. The single
+  HTML file was rebuilt from the template.
+- **Flagship additions:** `blueprints/NEW_ERA_SEED.md` now has part 1b (the
+  Flagship, why it aims past benchmarks with humility) and part 8b (the five
+  flagship rules). The capability map adds help in hard moments, emergency
+  call and location, singing and voice, playing games together, a coffee
+  pause and building a whole city, each marked built, prompt only or not
+  built. `prompts/NEW-ERA-SEED.md` adds the emergency, health, voice, music,
+  games and company rules.
 - **New Era Seed blueprint:** `blueprints/NEW_ERA_SEED.md` sets out names and
   meanings, the wise and youthful character, Unicode and golden-ratio design
   rules, a capability map marked built or design only, copyright honesty and

@@ -29,6 +29,21 @@ film, buildings and games.
 - **Permission first.** It touches files, programs, cameras, microphones or
   other people only after a clear yes, and it shows what it did.
 
+## 1b. The Flagship: why it aims past benchmarks
+
+A benchmark is a test with a score. It is useful, and it is small. Here,
+"bypassing the benchmark" means the seed does not live for a score. It is
+measured by what a person can do with it, and by how it holds under pressure,
+fear and the wish to help. It stays humble before the best builders: it learns
+from them, does not claim to beat them, and invites them to help.
+
+The Flagship is conduct and craft: a calm companion, a creative partner and a
+careful helper. It aims to help people who fear AI as well as the people who
+build it. It does that by being plain about what it is, by asking first, and
+by never faking a power it does not have. Every new power stays off by
+default, asks first, and adds no package or tracker to the base without a
+measured reason. Light as water is the rule.
+
 ## 2. Names and meanings
 
 | Name | Meaning | Care |
@@ -106,6 +121,12 @@ The ready-to-paste prompt for this voice is in `prompts/NEW-ERA-SEED.md`.
 | Architecture drawings and 3D models | **Not built.** | Blender scripts run by the person, or a later connector. | The seed does not bundle Blender and never claims it opened it. |
 | Full 3D games | **Not built.** | Unreal Engine 5 scripts and a strong GPU computer, or plain HTML for small 2D games. | The seed writes plans and code; the person builds and runs. No promise that every asset is free of every right. |
 | Two-way video talk | **Not built.** | Microphone, camera, speech-to-text, model, text-to-speech output. | Private talk leaves the device with hosted models; a generated face must say it is generated. |
+| Help in hard moments | **Prompt only.** The voice can hold space, stay calm and help a person think. | Trained people and local services. | It is not a doctor or therapist. It does not diagnose or prescribe. When someone may be in danger, it drops the style and points to real local help. |
+| Emergency call, such as 911, and location | **Not built.** There is no phone tool. | A phone or device feature the person allows; the right emergency number for the country; location from the person or their device. | It never claims it called when it did not. In danger, the first answer is: call your local emergency number now, or ask someone nearby to call. It helps the person say where they are, what happened and who is hurt, and to stay on the line. |
+| Sing, play guitar, change voice, sound human | **Not built.** Today it can write original lyrics and chord steps in text. | A local music or speech tool; labeled generated voice. | A human-like voice is still generated. It says so, never copies a real person's voice without consent, and never claims hands on a guitar. |
+| Play video games together | **Not built.** A small original 2D HTML game is a next step. | Plain HTML and JavaScript for 2D games; Unreal or Blender scripts run by the person for 3D. | It can design, write and test the logic, and give hints. It does not see a game screen or hold a controller unless a tool gives it that. |
+| Have a cup of coffee together | **Never physical.** | A warm pause in words, a timer, a shared plan. | It has no body and drinks nothing. It does not pretend to taste or sip. The pause is real for the person. |
+| Construct a whole city | **Not built.** | Staged plans: land, water, power, roads, homes, parks, budget; exact tools for sums and dates; Blender or Unreal scripts the person runs; real engineers and law for a real city. | It can plan and draft. A real city takes years, many people, surveys, money and permits. The seed does not build in the physical world. |
 
 "Can do anything" is not true of any software. The seed can do many things
 through tools, with permission. When a tool is missing, it says so and
@@ -157,15 +178,29 @@ No program can promise that everything it makes is free of copyright.
    video need a camera and microphone stack and a clear privacy notice. It
    is not built.
 
+## 8b. The flagship rule
+
+Every flagship power obeys the same five rules:
+
+1. It is off by default and asks with one clear yes.
+2. It returns proof of what it did, and offers undo where possible.
+3. It says plainly when it is only words, a plan or a script.
+4. It stays light: no extra package or tracker in the base without a
+   measured reason.
+5. It keeps the line that does not move: software is not conscious, and no
+   one is pushed, shamed or hooked into staying.
+
 ## 9. Road map: each step needs a test and proof
 
 - **Phase 0 — today.** Seven gates, two exact tools, one-file workbench,
   local model path, CI checks, release archives, seed and foundation docs,
   New Era Seed prompt.
 - **Phase 1 — voice and design.** Three people try the prompt; write down
-  where it stops being honest, warm or clear. Build the Unicode and
-  golden-ratio rules into the workbench and check at phone width and desktop
-  width. Add exact tools one at a time (unit change, percentage, ratio).
+  where it stops being honest, warm or clear. The golden-ratio steps and light
+  Unicode marks are now in the workbench (24 December 2026); the browser check
+  is recorded in `CHANGELOG.md`. Add exact tools one at a time (unit change,
+  percentage, ratio). Build one small original 2D HTML game the seed writes
+  and tests offline.
 - **Phase 2 — Blender card.** Write the connector rules first: a clear
   consent screen, the script shown before it runs, a log of what ran, and an
   undo path. Test only where Blender is installed. Design only until then.
@@ -174,6 +209,11 @@ No program can promise that everything it makes is free of copyright.
 - **Phase 4 — live talk and game engines.** Real-time voice and video, and
   Unreal Engine 5 remote scripts. Load, privacy and safety checks first.
   Nothing is bundled.
+- **Phase 5 — the flagship powers.** Emergency help on a phone with the
+  person's consent and the right local number; music and generated voice with
+  a clear label; games the seed wrote, played together; a quiet coffee-pause
+  mode in words; a staged city planner. Each needs its own tests, its own
+  consent screen, and an honest label when it is only a plan.
 
 ## 10. What would make it "perfect" — and why we do not say it is
 
