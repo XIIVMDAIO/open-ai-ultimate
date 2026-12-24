@@ -105,6 +105,13 @@ Build so that the finished application remains composed inside its own
 symphony, able to carry peace as well as signal, exact when free to be exact,
 protective of creation, and still moving.
 
+## The seed and the foundation
+
+The author's seed text, _The Mirror and the Stream_, is quoted as written in
+`docs/THE_SEED.md`. The foundation built on its seven words — Hu, In Human,
+Perspective, Ki, Embodiment, Tu, Sorting Chaos from Creation — is in
+`docs/FOUNDATION.md`, with the honest reading of each word.
+
 ## Character and world
 
 The source material describes a living character-presence that can meet,

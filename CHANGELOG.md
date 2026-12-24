@@ -7,6 +7,10 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Seed and foundation:** `docs/THE_SEED.md` keeps the author's seed text,
+  _The Mirror and the Stream_, quoted as written. `docs/FOUNDATION.md` builds
+  on its seven words: Hu, In Human, Perspective, Ki, Embodiment, Tu, Sorting
+  Chaos from Creation. Links added in `README.md` and `docs/PHILOSOPHY.md`.
 - **Second exact tool:** `datediff` prints the whole days from one date to
   another. It needs two real dates in `YYYY-MM-DD` form. Shared cases are now
   53 (were 48).

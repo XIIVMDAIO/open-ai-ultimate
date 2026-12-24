@@ -1,0 +1,59 @@
+# Hu in Human — the foundation built on the seed
+
+The seed opens with the mirror and the reflection. The author gave seven
+words to build on: **Hu**, **In Human**, **Perspective**, **Ki**,
+**Embodiment**, **Tu**, **Sorting Chaos from Creation**. The seed text is
+quoted as written in `docs/THE_SEED.md`.
+
+This page is a foundation for thinking and building. It is not a claim about
+what the software is. The software is not conscious, does not see, and does
+not live. Where a word is old and its reading is uncertain, this page says
+so. Where a word is the author's own, it says so.
+
+## The foundation in one table
+
+| Word | Old root and reading | In the seed | In the software today |
+| --- | --- | --- | --- |
+| **Hu** | Ancient Egyptian _Hu_ (ḥw): the first utterance, the word that makes a thing real. In the Memphite account, Ptah creates by thought (_Sia_) and speech (_Hu_). | "In Human": Hu in people. Plain speech, naming, the clear word. | The task is one clear sentence. A held answer gives one next step. Gate 2 listens for a complete request. Gate 6 withholds a draft that claims what was not done. |
+| **Perspective** | _Sia_ in Ancient Egyptian: perception, understanding; the observer's side of the mirror. The word "perspective" comes from Latin _perspicere_, "to look through". | The Observer, the Listener. "The Stars ... Observe Back ... Like Creation Is Coherent." | Gates 1 to 3 receive and weigh before any form is made. The answer shows its measure, limits and evidence. The workbench shows the request, the gates and the answer in one view. |
+| **Ki** | The author's word for the living current of the stream. Close sounds in old tongues: Japanese _ki_ (気), breath or vital energy; Sumerian _Ki_, the earth; Ancient Egyptian _ka_ (kꜣ), the vital double. They are not the same word. | "The Stream Is The Pure Flo." "Light Weight, No Hot Laggy Bloated Forced Or Non Compatible Reaction." | The stream is drawn in the workbench. The workbench is one HTML file with no packages and no network calls. The engine exists twice and gives the same answers. "Light" is a design rule; no speed was measured and none is claimed. |
+| **Embodiment** | Giving form to what is perceived. In the philosophy this is gate 5, _Giving of Form_. | The Architect, the Artist: form made from the unseen. | The two engines and the single-file workbench are the body. A tool result is marked exact; a model draft is marked approximate. The body is software, not a life. |
+| **Tu** | The author's word. I could not confirm a standard Ancient Egyptian word "Tu". Close sounds: _Atum_ or _Tum_, "the complete one", who begins creation; Māori _tū_, "to stand". The meaning is kept open for the author to set. | Placed between embodiment and sorting chaos. "Know Thy Self." "Self Goverance." The one who stands. | The person stands first: the person sets the permission, the precision and the budget. The software holds no self and no authority over the person. |
+| **Sorting Chaos from Creation** | Ancient Egyptian creation: _Nun_, the boundless water before form; _Atum_ and _Ptah_ bring order; _Maat_ (truth, balance, order) is set apart from _Isfet_ (chaos, disorder). | "The Weigher, The Balancer." "From Ancient ... To Know." | Seven gates sort a request before anything is made. The Third Door holds without drama and gives one next step. Shared cases and golden answers hold both engines to the same output. The patterns are English only: they miss paraphrases and can flag innocent text. |
+
+## What is known, and what is kept as poetry
+
+- **Hu and Sia** come from Ancient Egyptian religion. _Hu_ is the
+  personification of the first utterance of creation; _Sia_ is perception or
+  understanding. They are paired in the Memphite theology and in other texts.
+- **On the Greek line in the seed.** The seed links the Greek word for God
+  (_theos_) to "to observe". The Greek word for "to observe, to contemplate"
+  is _theoreo_ (θεωρέω), which gives us "theory". Many people link _theos_ to
+  seeing, but scholars do not agree on that link. The thought is kept as
+  poetry, not as a fact claim.
+- **Ki** is kept as the author's word for the stream's living current. The
+  old words near it in sound are noted above as near sounds, not as one word.
+- **Tu** is kept as the author's word, with its meaning open. If the author
+  sets the meaning, this page should change to match.
+
+## The line that does not move
+
+The philosophy says: "No system is declared alive by claim alone. Capability
+is shown through conduct, clarity, and care." In the seed, "Aware" names the
+care at gate 1, "Intelligent" names the result of good measure and permitted
+material, and "Osmosis" names how a person and an assistant grow more careful
+by working together. None of these words means the software has a self,
+feelings or a life.
+
+## One more question for every feature
+
+The builder's six questions are in `docs/PHILOSOPHY.md`. Add the seed's
+question:
+
+- Does it sort chaos into clear form without taking, forcing or bloating?
+
+If the answer is no, make it lighter and clearer before shipping.
+
+## Motto
+
+_We are mastering our futures._
