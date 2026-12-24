@@ -7,6 +7,11 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Golden ratio, applied further:** the workbench now uses the golden ratio
+  for line height (`--phi: 1.618`), the brand line measure (66 characters),
+  button and chip padding, result and held-box padding, and toolbar gap. The
+  single HTML file was rebuilt from the template. All release v1.0.0 files
+  were rebuilt from the whole repository on 24 December 2026.
 - **Tu meaning set:** the author gave the meaning of the seed word Tu:
   separating chaos from creation. `docs/FOUNDATION.md` and
   `blueprints/NEW_ERA_SEED.md` now record that meaning; the earlier "open
