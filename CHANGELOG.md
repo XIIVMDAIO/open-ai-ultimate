@@ -7,6 +7,15 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **New Era Seed document:** the author's attached AIO New Era Seed text is
+  kept as written in `docs/aio-new-era-seed.md`, with pointers from
+  `README.md`, `docs/THE_SEED.md` and `blueprints/NEW_ERA_SEED.md`. The
+  blueprint states which parts are still plans (common cubit, UE5 units,
+  Master Numbers 11/22/33, ToolJet/FreeBuild, Blender/Unreal bridges, 2D
+  canvas, music and voice, games, archive schema, emergency handoff) and that
+  its MIT note does not change the repository's Apache-2.0 and CC BY 4.0
+  terms. Release v1.0.0 files were rebuilt from the whole repository on
+  24 December 2026.
 - **Meaning of 1 and 0 set:** the author added "1 is source, and 0 is
   infinite potential", kept as written in `docs/THE_SEED.md` beside the
   earlier binary line. `docs/FOUNDATION.md` and `blueprints/NEW_ERA_SEED.md`

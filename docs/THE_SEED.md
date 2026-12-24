@@ -39,6 +39,17 @@ _Given by the author on 24 December 2026. Kept as written._
 
 _Given by the author on 24 December 2026. Kept as written._
 
+## The New Era Seed document
+
+The author gave the AIO New Era Seed document on 24 December 2026. It is kept
+as written in `docs/aio-new-era-seed.md`. It is a seed and design text, not a
+record of what is built today. Goals such as "non-hallucinating" and "100%
+original assets" are aims, not guarantees. It names the MIT license; the
+repository's current license terms are in `LICENSE` and `NOTICE` (Apache-2.0
+for code, CC BY 4.0 for the author's texts). A license change needs the
+author's clear decision. See `blueprints/NEW_ERA_SEED.md` for what is built
+today.
+
 `docs/FOUNDATION.md` builds on these words. It says what each word means in
 the seed, what is known about its old roots, and how the software shows it
 today.

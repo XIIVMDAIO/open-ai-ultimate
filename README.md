@@ -218,6 +218,7 @@ prompts/BUILDER-PROMPT.md        a prompt for an AI that builds on this
 prompts/NEW-ERA-SEED.md          a prompt for the New Era Seed voice
 docs/PHILOSOPHY.md               the author's philosophy text, quoted
 docs/THE_SEED.md                 the author's seed text, quoted as written
+docs/aio-new-era-seed.md         the author's New Era Seed document, kept as written
 docs/FOUNDATION.md               the foundation built on the seven seed words
 AGENTS.md                        instructions for coding agents
 CONTRIBUTING.md                  how to contribute

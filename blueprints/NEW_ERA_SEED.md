@@ -9,6 +9,24 @@ This blueprint extends `blueprints/IN_PRACTICE.md` and the foundation in
 not conscious, does not claim life, and is not affiliated with OpenAI, the
 Blender Foundation, Epic Games or Apple.
 
+The author's full AIO New Era Seed text, given on 24 December 2026, is kept
+as written in `docs/aio-new-era-seed.md`. It lists more powers, units and
+constants than are built today. Where the two differ, this page and
+`blueprints/IN_PRACTICE.md` state what is actually built. In particular:
+
+- The text says "non-hallucinating" and "100% original assets". These are
+  aims, not guarantees. Facts are not verified, and no program promises that
+  every output is free of other rights.
+- The text lists `common_cubit` (0.4572 m), `ue5_cm`, `phi_split`, Master
+  Numbers 11, 22 and 33, ToolJet and FreeBuild manifests, Blender and Unreal
+  bridges, 2D canvas export, music and voice tools, game scaffolding, an
+  archive schema and an emergency dialer handoff. All of these are design
+  only, not built. The built `length` tool has the royal `cubit` (523.6 mm),
+  `palm` and `digit` only.
+- The text names the MIT license. The repository currently uses Apache-2.0
+  for code and CC BY 4.0 for the author's texts, as `LICENSE` and `NOTICE`
+  say. This blueprint does not change that.
+
 ## 1. What the New Era Seed is
 
 The New Era Seed is the next name for the same seed: one method, one voice,
