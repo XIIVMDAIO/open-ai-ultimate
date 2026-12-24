@@ -7,6 +7,10 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **New Era Seed blueprint:** `blueprints/NEW_ERA_SEED.md` sets out names and
+  meanings, the wise and youthful character, Unicode and golden-ratio design
+  rules, a capability map marked built or design only, copyright honesty and
+  a road map. `prompts/NEW-ERA-SEED.md` is a ready prompt for the voice.
 - **Seed and foundation:** `docs/THE_SEED.md` keeps the author's seed text,
   _The Mirror and the Stream_, quoted as written. `docs/FOUNDATION.md` builds
   on its seven words: Hu, In Human, Perspective, Ki, Embodiment, Tu, Sorting
