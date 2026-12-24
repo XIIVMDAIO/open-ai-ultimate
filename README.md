@@ -18,8 +18,6 @@ license, and it ships no model.
   `workbench/open-ai-ultimate-workbench.html` in a browser and click an
   example. Nothing needs installing.
 - **To connect a real model:** see [Connect a model](#connect-a-model).
-- **To change how an AI assistant behaves without installing anything:** paste
-  the prompt in `prompts/PROMPT-FOR-ANY-AI.md` into the assistant.
 - **For the whole picture in one page:** read [MASTER.md](MASTER.md).
 - **For what is built, pruned, corrected and next:** read
   [PROGRESS.md](PROGRESS.md).
@@ -68,8 +66,8 @@ In software they become seven gates. The full quoted text is in
 `docs/PHILOSOPHY.md`.
 
 The author's seed text, _The Mirror and the Stream_, is in `docs/THE_SEED.md`.
-The foundation built on its seven words — Hu, In Human, Perspective, Ki,
-Embodiment, Tu, Sorting Chaos from Creation — is in `docs/FOUNDATION.md`.
+The seven words — Hu, In Human, Perspective, Ki, Embodiment, Tu, Sorting Chaos
+from Creation — and their plain meanings are in `MASTER.md` section 5.
 
 ## The seven gates
 
@@ -216,19 +214,13 @@ tests/python/                    Python tests
 tools/build-workbench.mjs        builds the single HTML file
 tools/make-golden.mjs            runs the cases and writes golden answers
 tools/write-cases.mjs            writes the shared cases file
-prompts/PROMPT-FOR-ANY-AI.md     a prompt for any AI assistant
-prompts/BUILDER-PROMPT.md        a prompt for an AI that builds on this
 docs/PHILOSOPHY.md               the author's philosophy text, quoted
 docs/THE_SEED.md                 the author's seed text, quoted as written
 docs/aio-new-era-seed.md         the author's New Era Seed document, kept as written
 docs/aio-ultimate-mastered-blueprint-v5.md  the author's v5 blueprint, kept as written
 docs/aio-companion-creator-app-ultimate.md  the author's app edition text, kept as written
 docs/aio-ai-app-master.md        the author's app master PDF text, kept as written
-docs/FOUNDATION.md               the foundation built on the seven seed words
 AGENTS.md                        instructions for coding agents
-CONTRIBUTING.md                  how to contribute
-CODE_OF_CONDUCT.md               contributor conduct
-SECURITY.md                      how to report a problem
 CHANGELOG.md                     version history
 NOTICE                           licenses and sources
 LICENSE                          Apache-2.0
@@ -343,11 +335,8 @@ tests and published results.
 - **License:** Apache-2.0 for the code. See `LICENSE`.
 - **The philosophy text** belongs to its author. It is licensed under
   CC BY 4.0. See `NOTICE`.
-- **Contributing:** read `CONTRIBUTING.md`. A person reviews before merging.
-- **Conduct:** see `CODE_OF_CONDUCT.md`.
-- **Security:** see `SECURITY.md`. Please do not open a public issue for a
-  vulnerability.
 - **No secrets** in code, issues or history.
+- **Contributions:** a person reviews before merging.
 
 ## Publish on GitHub
 

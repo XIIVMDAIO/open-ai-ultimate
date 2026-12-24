@@ -40,15 +40,18 @@ the commit list):
 - `blueprints/NEW_ERA_SEED.md`
 - `blueprints/PRODUCTION.md`
 - `prompts/NEW-ERA-SEED.md`
+- `prompts/BUILDER-PROMPT.md`, `prompts/PROMPT-FOR-ANY-AI.md`
+- `docs/FOUNDATION.md` (its seven plain meanings are in `MASTER.md` section 5)
+- `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md` (standard notes,
+  not needed for this small project)
 
 Local duplicate downloads, screenshots and caches were removed from the
 working folder; the release files on GitHub are the one copy to download.
 
-Kept on purpose: the author's seed and philosophy texts (`docs/THE_SEED.md`,
-`docs/PHILOSOPHY.md`, `docs/FOUNDATION.md`, `docs/aio-new-era-seed.md`),
+Kept on purpose: the author's texts (`docs/THE_SEED.md`, `docs/PHILOSOPHY.md`,
+`docs/aio-new-era-seed.md`, the v5 blueprint and the two app texts),
 `README.md`, `MASTER.md`, `spec/SPEC.md`, the two engines, the workbench, the
-tests, `LICENSE`, `NOTICE`, `CHANGELOG.md`, and the standard project notes
-(`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `AGENTS.md`).
+tests, `LICENSE`, `NOTICE`, `CHANGELOG.md` and `AGENTS.md`.
 
 ## 3. Milestones (for lineage)
 
@@ -65,6 +68,7 @@ tests, `LICENSE`, `NOTICE`, `CHANGELOG.md`, and the standard project notes
 | `966d5b7` | Master posted as the GitHub profile README. |
 | `aa013c3` | Blueprint v5 added, old blueprints pruned, tracker and reference core added. |
 | app update | App edition texts added; reference core adds `vtuber` target and `vtuber`, `hangout` modes. |
+| trim update | Old prompts and boilerplate notes removed; 37 files in the repository. |
 
 ## 4. Built and checked today
 
@@ -75,7 +79,7 @@ tests, `LICENSE`, `NOTICE`, `CHANGELOG.md`, and the standard project notes
 | Local model path (OpenAI-style server) | Built; tested with one small local model | `js/server.mjs`, `js/model.mjs` |
 | Reference core actions: `aio_convert`, `aio_stream_tick`, `aio_asset_spec`, `aio_media_bridge`, `aio_emergency`, `aio_nomad_archive` | Built as a local Python reference module | `python/purewhole/aio_core.py` |
 | Public repository, CI checks, release v1.0.0 | Built | GitHub |
-| Seed texts and v5 blueprint | Written | `docs/` |
+| Author texts: seed, philosophy, v5 blueprint, app edition | Written | `docs/` |
 | Master page and this tracker | Written | `MASTER.md`, `PROGRESS.md` |
 
 ## 5. Blueprint v5 actions: what the reference module does

@@ -67,6 +67,5 @@ They set out the companion, creator, VTuber and hangout app scope, the
 kept as written. `PROGRESS.md` says what the reference core now does and what
 still needs outside programs, consent or hardware.
 
-`docs/FOUNDATION.md` builds on these words. It says what each word means in
-the seed, what is known about its old roots, and how the software shows it
-today.
+The seven words and their plain meanings are in `MASTER.md` section 5. They
+say what each word means in the seed and how the software shows it today.

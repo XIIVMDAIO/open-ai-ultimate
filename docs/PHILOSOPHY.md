@@ -108,9 +108,9 @@ protective of creation, and still moving.
 ## The seed and the foundation
 
 The author's seed text, _The Mirror and the Stream_, is quoted as written in
-`docs/THE_SEED.md`. The foundation built on its seven words — Hu, In Human,
-Perspective, Ki, Embodiment, Tu, Sorting Chaos from Creation — is in
-`docs/FOUNDATION.md`, with the honest reading of each word.
+`docs/THE_SEED.md`. The seven words — Hu, In Human, Perspective, Ki,
+Embodiment, Tu, Sorting Chaos from Creation — and their honest plain meanings
+are in `MASTER.md` section 5.
 
 ## Character and world
 

@@ -113,7 +113,7 @@ The author's texts are quoted as written in `docs/THE_SEED.md`,
 `docs/PHILOSOPHY.md`, `docs/aio-new-era-seed.md`,
 `docs/aio-ultimate-mastered-blueprint-v5.md`,
 `docs/aio-companion-creator-app-ultimate.md` and `docs/aio-ai-app-master.md`.
-The plain reading is in `docs/FOUNDATION.md`. The one progress tracker is
+The plain meanings are in section 5 above. The one progress tracker is
 `PROGRESS.md`.
 
 | Word | Plain meaning |
@@ -186,8 +186,6 @@ engine says so and describes what is needed. The seed's aims, such as
 | `docs/aio-companion-creator-app-ultimate.md`, `docs/aio-ai-app-master.md` | The author's app edition texts, kept as written |
 | `PROGRESS.md` | The one progress tracker: lineage, pruned files, corrections, next |
 | `python/purewhole/aio_core.py` | Opt-in blueprint v5 reference actions (SQLite) |
-| `docs/FOUNDATION.md` | The plain reading built on the seed |
-| `prompts/` | Prompts for any assistant and a builder |
 | `CHANGELOG.md` | The history of every change |
 
 Tests seen on 24 December 2026: JavaScript 112 passed of 112 (88 shared cases

@@ -7,6 +7,15 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Documents trimmed:** removed `prompts/BUILDER-PROMPT.md`,
+  `prompts/PROMPT-FOR-ANY-AI.md`, `docs/FOUNDATION.md`, `CONTRIBUTING.md`,
+  `CODE_OF_CONDUCT.md` and `SECURITY.md`. Their text stays in Git history.
+  The seven seed meanings are now only in `MASTER.md` section 5. `README.md`,
+  `MASTER.md`, `PROGRESS.md`, `docs/THE_SEED.md`, `docs/PHILOSOPHY.md` and
+  `CHANGELOG.md` were updated. The repository now has 37 files. Local
+  duplicate downloads, screenshots and caches were removed from the working
+  folder. Release v1.0.0 files were rebuilt from the whole repository on
+  24 December 2026.
 - **App edition texts checked and added:** the author's two app texts,
   `aio-companion-creator-app-ultimate.md` and `AIO-AI-App-Master.pdf`, are
   kept as written in `docs/aio-companion-creator-app-ultimate.md` and
