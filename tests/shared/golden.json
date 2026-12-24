@@ -2101,6 +2101,422 @@
       }
     ]
   },
+  "g5_ratio_basic": {
+    "status": "released",
+    "content": "16:9",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.001,
+      "confidence": 1,
+      "limits": [
+        "Exact for the two given whole numbers only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:ratio",
+          "detail": "Exact ratio in lowest terms for the two given whole numbers."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'ratio' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_ratio_already_lowest": {
+    "status": "released",
+    "content": "7:3",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0008,
+      "confidence": 1,
+      "limits": [
+        "Exact for the two given whole numbers only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:ratio",
+          "detail": "Exact ratio in lowest terms for the two given whole numbers."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'ratio' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_ratio_zero_part": {
+    "status": "released",
+    "content": "0:1",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0008,
+      "confidence": 1,
+      "limits": [
+        "Exact for the two given whole numbers only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:ratio",
+          "detail": "Exact ratio in lowest terms for the two given whole numbers."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'ratio' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_ratio_leading_zeros": {
+    "status": "released",
+    "content": "1:2",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0008,
+      "confidence": 1,
+      "limits": [
+        "Exact for the two given whole numbers only."
+      ],
+      "evidence": [
+        {
+          "source": "tool:ratio",
+          "detail": "Exact ratio in lowest terms for the two given whole numbers."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'ratio' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_ratio_both_zero": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The ratio tool failed: both numbers are zero."
+    },
+    "selfSafeSolution": "Give ratio two whole numbers, such as 1920 1080.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The ratio tool failed: both numbers are zero."
+      }
+    ]
+  },
+  "g5_ratio_not_two_whole_numbers": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The ratio tool failed: the task is not two whole numbers."
+    },
+    "selfSafeSolution": "Give ratio two whole numbers, such as 1920 1080.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The ratio tool failed: the task is not two whole numbers."
+      }
+    ]
+  },
+  "g5_ratio_too_many_digits": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The ratio tool failed: one number has more than 15 digits."
+    },
+    "selfSafeSolution": "Give ratio two whole numbers, such as 1920 1080.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The ratio tool failed: one number has more than 15 digits."
+      }
+    ]
+  },
   "g5_no_model_connected": {
     "status": "held",
     "content": null,

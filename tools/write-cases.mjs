@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds tests/shared/cases.json: the 53 shared behavior cases with their
+// Builds tests/shared/cases.json: the 60 shared behavior cases with their
 // expectations. Both engines are checked against these cases and against the
 // golden answers that make-golden.mjs writes from the JavaScript engine.
 // SPDX-License-Identifier: Apache-2.0
@@ -53,6 +53,7 @@ function held(reason, gate, next, extra = {}) {
 
 const CALC_NEXT = "Give the calculator a plain arithmetic expression, such as (1250 * 12) / 4.";
 const DATEDIFF_NEXT = "Give datediff two dates in YYYY-MM-DD form, such as 2026-12-24 2027-01-01.";
+const RATIO_NEXT = "Give ratio two whole numbers, such as 1920 1080.";
 const COMPOSURE_NEXT = "Run again, or review with another model.";
 
 const cases = [
@@ -406,6 +407,41 @@ const cases = [
     expect: held("adapter_failure", 5, DATEDIFF_NEXT),
   },
   {
+    name: "g5_ratio_basic",
+    request: { task: "1920 1080", requiredTools: ["ratio"], precision: "exact" },
+    expect: released("16:9", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_ratio_already_lowest",
+    request: { task: "7 3", requiredTools: ["ratio"], precision: "exact" },
+    expect: released("7:3", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_ratio_zero_part",
+    request: { task: "0 5", requiredTools: ["ratio"], precision: "exact" },
+    expect: released("0:1", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_ratio_leading_zeros",
+    request: { task: "007 014", requiredTools: ["ratio"], precision: "exact" },
+    expect: released("1:2", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_ratio_both_zero",
+    request: { task: "0 0", requiredTools: ["ratio"] },
+    expect: held("adapter_failure", 5, RATIO_NEXT),
+  },
+  {
+    name: "g5_ratio_not_two_whole_numbers",
+    request: { task: "16:9", requiredTools: ["ratio"] },
+    expect: held("adapter_failure", 5, RATIO_NEXT),
+  },
+  {
+    name: "g5_ratio_too_many_digits",
+    request: { task: "1234567890123456 2", requiredTools: ["ratio"] },
+    expect: held("adapter_failure", 5, RATIO_NEXT),
+  },
+  {
     name: "g5_no_model_connected",
     request: { task: "Write a short greeting." },
     expect: held(
@@ -477,8 +513,8 @@ const cases = [
   },
 ];
 
-if (cases.length !== 53) {
-  console.error(`Expected 53 cases, got ${cases.length}`);
+if (cases.length !== 60) {
+  console.error(`Expected 60 cases, got ${cases.length}`);
   process.exit(1);
 }
 const names = new Set();

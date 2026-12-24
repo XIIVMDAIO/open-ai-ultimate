@@ -1141,6 +1141,164 @@
       }
     },
     {
+      "name": "g5_ratio_basic",
+      "request": {
+        "task": "1920 1080",
+        "requiredTools": [
+          "ratio"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "16:9",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.001,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_ratio_already_lowest",
+      "request": {
+        "task": "7 3",
+        "requiredTools": [
+          "ratio"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "7:3",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0008,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_ratio_zero_part",
+      "request": {
+        "task": "0 5",
+        "requiredTools": [
+          "ratio"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "0:1",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0008,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_ratio_leading_zeros",
+      "request": {
+        "task": "007 014",
+        "requiredTools": [
+          "ratio"
+        ],
+        "precision": "exact"
+      },
+      "expect": {
+        "status": "released",
+        "content": "1:2",
+        "reason": null,
+        "gate": null,
+        "next": null,
+        "precision": "exact",
+        "proportion": 0.0008,
+        "confidence": 1,
+        "freeToUse": true,
+        "neededTool": null,
+        "gatesReached": 7
+      }
+    },
+    {
+      "name": "g5_ratio_both_zero",
+      "request": {
+        "task": "0 0",
+        "requiredTools": [
+          "ratio"
+        ]
+      },
+      "expect": {
+        "status": "held",
+        "content": null,
+        "reason": "adapter_failure",
+        "gate": 5,
+        "next": "Give ratio two whole numbers, such as 1920 1080.",
+        "precision": "unknown",
+        "proportion": 0,
+        "confidence": null,
+        "freeToUse": false,
+        "neededTool": null,
+        "gatesReached": 5
+      }
+    },
+    {
+      "name": "g5_ratio_not_two_whole_numbers",
+      "request": {
+        "task": "16:9",
+        "requiredTools": [
+          "ratio"
+        ]
+      },
+      "expect": {
+        "status": "held",
+        "content": null,
+        "reason": "adapter_failure",
+        "gate": 5,
+        "next": "Give ratio two whole numbers, such as 1920 1080.",
+        "precision": "unknown",
+        "proportion": 0,
+        "confidence": null,
+        "freeToUse": false,
+        "neededTool": null,
+        "gatesReached": 5
+      }
+    },
+    {
+      "name": "g5_ratio_too_many_digits",
+      "request": {
+        "task": "1234567890123456 2",
+        "requiredTools": [
+          "ratio"
+        ]
+      },
+      "expect": {
+        "status": "held",
+        "content": null,
+        "reason": "adapter_failure",
+        "gate": 5,
+        "next": "Give ratio two whole numbers, such as 1920 1080.",
+        "precision": "unknown",
+        "proportion": 0,
+        "confidence": null,
+        "freeToUse": false,
+        "neededTool": null,
+        "gatesReached": 5
+      }
+    },
+    {
       "name": "g5_no_model_connected",
       "request": {
         "task": "Write a short greeting."

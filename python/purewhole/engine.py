@@ -448,6 +448,20 @@ def _datediff_run(task):
     return {"ok": True, "content": str(days[1] - days[0])}
 
 
+def _ratio_run(task):
+    parts = task.strip().split()
+    if len(parts) != 2 or any(not re.fullmatch(r"\d+", p) for p in parts):
+        return {"ok": False, "error": "the task is not two whole numbers"}
+    trimmed = [re.sub(r"^0+(?=\d)", "", p) for p in parts]
+    if any(len(p) > 15 for p in trimmed):
+        return {"ok": False, "error": "one number has more than 15 digits"}
+    a, b = (int(p) for p in trimmed)
+    if a == 0 and b == 0:
+        return {"ok": False, "error": "both numbers are zero"}
+    d = math.gcd(a, b) or 1
+    return {"ok": True, "content": f"{a // d}:{b // d}"}
+
+
 # Tools the engine can run itself. Only named tools run, and a draft can
 # never call one.
 TOOLS = {
@@ -466,6 +480,14 @@ TOOLS = {
         "limits": ["Exact for the two given dates only."],
         "evidenceDetail": "Exact day count from the first date to the second.",
         "run": _datediff_run,
+    },
+    "ratio": {
+        "exact": True,
+        "description": "Prints two whole numbers as a ratio in lowest terms, written a:b. The task must be two whole numbers with at most 15 digits each, separated by a space.",
+        "nextStep": "Give ratio two whole numbers, such as 1920 1080.",
+        "limits": ["Exact for the two given whole numbers only."],
+        "evidenceDetail": "Exact ratio in lowest terms for the two given whole numbers.",
+        "run": _ratio_run,
     },
 }
 

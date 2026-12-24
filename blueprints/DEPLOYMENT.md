@@ -175,7 +175,8 @@ export, because the workbench inlines the engine source.
 | Held at gate 5: "The model call failed." | The model server refused, timed out, answered oddly, or refused the prompt as larger than its context window | Check that the server runs, the base URL is correct and ends with `/v1`, and the model name matches. If the input is long, shorten it or raise the model context (for example `-c 16384` in llama.cpp) |
 | Held at gate 5: "The calculator tool failed" | The task is not a plain arithmetic expression, or divides by zero | Give the calculator only an expression such as `(1250 * 12) / 4` |
 | Held at gate 5: "The datediff tool failed" | The task is not two real dates in YYYY-MM-DD form | Give datediff two dates, such as `2026-12-24 2027-01-01` |
-| Held at gate 4: `missing_tool` | The request named a tool the engine does not have | Only `calculator` and `datediff` are registered today. Remove `requiredTools` or use another tool name |
+| Held at gate 5: "The ratio tool failed" | The task is not two whole numbers with at most 15 digits each, or both are zero | Give ratio two whole numbers, such as `1920 1080` |
+| Held at gate 4: `missing_tool` | The request named a tool the engine does not have | Only `calculator`, `datediff` and `ratio` are registered today. Remove `requiredTools` or use another tool name |
 | Held at gate 4: `provenance_violation` | A permission is `denied`, `unknown` or not recognized | Set permission to `open_license`, `public_domain`, `owned`, `licensed` or `private`, or remove the item |
 | Held at gate 4: `adversarial_injection` | Material holds instruction-like text | Remove the passage, or review it with a person |
 | Held at gate 3: `insufficient_evidence` | `precision` is `exact` but no verifying tool was named | Add `requiredTools: ["calculator"]`, or set precision to `any` |

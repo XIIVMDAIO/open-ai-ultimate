@@ -1,4 +1,4 @@
-// JavaScript tests. 53 shared behavior cases + 21 unit tests = 74 tests.
+// JavaScript tests. 60 shared behavior cases + 22 unit tests = 82 tests.
 // SPDX-License-Identifier: Apache-2.0
 
 import test from "node:test";
@@ -111,6 +111,22 @@ test("unit: datediff counts whole days and rejects bad dates", () => {
   assert.equal(run("2026-02-30 2026-03-01").ok, false);
   assert.equal(run("tomorrow").ok, false);
   assert.equal(run("2026-12-24").ok, false);
+});
+
+test("unit: ratio reduces whole numbers and rejects bad input", () => {
+  const run = TOOLS.ratio.run;
+  assert.equal(run("1920 1080").content, "16:9");
+  assert.equal(run("7 3").content, "7:3");
+  assert.equal(run("0 5").content, "0:1");
+  assert.equal(run("5 0").content, "1:0");
+  assert.equal(run("007 014").content, "1:2");
+  assert.equal(run("  100   25  ").content, "4:1");
+  assert.equal(run("0 0").ok, false);
+  assert.equal(run("1920.5 1080").ok, false);
+  assert.equal(run("-4 6").ok, false);
+  assert.equal(run("16:9").ok, false);
+  assert.equal(run("1234567890123456 2").ok, false);
+  assert.equal(run("1920").ok, false);
 });
 
 test("unit: formatNumber prints integers, decimals and negative zero", () => {

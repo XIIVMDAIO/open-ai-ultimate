@@ -103,35 +103,36 @@ A person asks the assistant a question about its own inner life.
 
 | Item | Today | Needed for real use |
 | --- | --- | --- |
-| This blueprint | Added now | Keep it true as the project changes |
+| This blueprint | Present; status lines checked and updated on 24 December 2026 | Keep it true as the project changes |
 | First-five-minutes guide | Added to `README.md` | Keep it short and true |
 | Real models | One small local model tested on 24 December 2026 | Tests with more local models and a hosted model |
 | Slow model and the 60-second limit | Not tested | A slow model test, and what the person sees |
-| Phone width, screen reader, Firefox and Safari | Not tested | Checks, then fixes |
-| Automated checks on each change | Workflow added in `.github/workflows/checks.yml`; first run not yet seen | Watch the first CI run on GitHub |
-| Public repository and release | Not yet on GitHub | Create the repository, push, attach the zip files |
-| Exact tools | `calculator` and `datediff` | More verifiers, each with a spec change and tests |
+| Phone width, screen reader, Firefox and Safari | Phone width checked in Chromium at 390 × 844 on 24 December 2026; screen reader, Firefox and Safari not tested | Screen-reader, Firefox and Safari checks, then fixes |
+| Automated checks on each change | `.github/workflows/checks.yml` runs the JavaScript and Python tests on every push; runs passed on 24 December 2026 | Keep the checks green on every change |
+| Public repository and release | Public at https://github.com/XIIVMDAIO/open-ai-ultimate; release v1.0.0 holds zip, 7z, tar.gz, tar.xz, tar.bz2, tar.zst and the standalone workbench HTML | Rebuild the release files from the whole repo when files change |
+| Exact tools | `calculator`, `datediff` and `ratio` | More verifiers, each with a spec change, shared cases and golden answers |
 | Accounts, storage, rate limit, retention | Not built, by design | The production list in `blueprints/PRODUCTION.md` |
 | Languages | Gate patterns are English only | Patterns for other languages, tested |
 | Partial instruction leaks and soft claims of feeling | Not caught | Clear limits in the docs; a person reviews |
 | Use by people outside this work | None yet | Three people try it on real material; note where they pause |
-| Skill files in the repository | Master skill tree is saved in the assistant account | A copy in the project, if the author wants it |
+| Skill files in the repository | No separate skill file in the repo; prompts are in `prompts/` | A skill file in the project, if the author wants it |
 
 ## What to build next, in order
 
-1. Publish the repository and a release with both zip files.
-2. Add a CI workflow that runs `npm test` and the Python tests on every push.
-3. Check the workbench at phone width and with a screen reader. Record what
-   was seen.
-4. Run the workbench with two or three other local models. Record what held
+Done: the public repository and release with seven files; the CI workflow;
+the phone-width check; the first-five-minutes guide; and the exact tools
+`calculator`, `datediff` and `ratio`.
+
+1. Check the workbench with a screen reader, Firefox and Safari. Phone width
+   at 390 × 844 was checked in Chromium on 24 December 2026.
+2. Run the workbench with two or three other local models. Record what held
    and what leaked.
-5. Add a short "first event" guide beside the workbench. Design only until
-   built.
-6. Add exact tools one at a time, beginning with dates or units. Each needs a
-   specification change and shared cases first. Design only until built.
-7. Ask three people outside the build to try it on their own material. Write
+3. Add exact tools one at a time. Each needs a specification change, shared
+   cases and golden answers first. `ratio` was added on 24 December 2026;
+   a unit change or percentage could come next.
+4. Ask three people outside the build to try it on their own material. Write
    down where they paused.
-8. Only then serve other people. Meet `blueprints/PRODUCTION.md` first.
+5. Only then serve other people. Meet `blueprints/PRODUCTION.md` first.
 
 ## One question for every feature
 

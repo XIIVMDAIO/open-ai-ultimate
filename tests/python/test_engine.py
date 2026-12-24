@@ -1,6 +1,6 @@
-# Python tests for the Open Ai Ultimate engine. 21 tests.
-# One test loops over all 53 shared behavior cases and compares the full
-# answer with tests/shared/golden.json; 18 are unit tests; one checks the
+# Python tests for the Open Ai Ultimate engine. 22 tests.
+# One test loops over all 60 shared behavior cases and compares the full
+# answer with tests/shared/golden.json; 20 are unit tests; one checks the
 # published answer schema and is skipped when jsonschema is not installed.
 # SPDX-License-Identifier: Apache-2.0
 
@@ -86,11 +86,11 @@ def load_shared():
 
 class EngineTests(unittest.TestCase):
     # 1. Shared behavior cases
-    def test_shared_48_cases_match_golden(self):
+    def test_shared_60_cases_match_golden(self):
         data, golden = load_shared()
         cases = data["cases"]
-        self.assertEqual(len(cases), 53)
-        self.assertEqual(len(golden), 53)
+        self.assertEqual(len(cases), 60)
+        self.assertEqual(len(golden), 60)
         for case in cases:
             with self.subTest(case=case["name"]):
                 answer = run_engine(case["request"], **options_for(case))
@@ -170,6 +170,22 @@ class EngineTests(unittest.TestCase):
         self.assertFalse(run("2026-02-30 2026-03-01")["ok"])
         self.assertFalse(run("tomorrow")["ok"])
         self.assertFalse(run("2026-12-24")["ok"])
+
+    # 8c. Ratio reduces whole numbers and rejects bad input
+    def test_ratio(self):
+        run = TOOLS["ratio"]["run"]
+        self.assertEqual(run("1920 1080")["content"], "16:9")
+        self.assertEqual(run("7 3")["content"], "7:3")
+        self.assertEqual(run("0 5")["content"], "0:1")
+        self.assertEqual(run("5 0")["content"], "1:0")
+        self.assertEqual(run("007 014")["content"], "1:2")
+        self.assertEqual(run("  100   25  ")["content"], "4:1")
+        self.assertFalse(run("0 0")["ok"])
+        self.assertFalse(run("1920.5 1080")["ok"])
+        self.assertFalse(run("-4 6")["ok"])
+        self.assertFalse(run("16:9")["ok"])
+        self.assertFalse(run("1234567890123456 2")["ok"])
+        self.assertFalse(run("1920")["ok"])
 
     # 9. Number formatting
     def test_format_number(self):

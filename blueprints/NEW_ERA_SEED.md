@@ -129,7 +129,7 @@ The ready-to-paste prompt for this voice is in `prompts/NEW-ERA-SEED.md`.
 
 | Capability | Today | What it needs | Honest limit |
 | --- | --- | --- | --- |
-| Careful requests, exact sums, exact day gaps | **Built.** Seven gates; `calculator` and `datediff`; shared cases and golden answers in both engines. | Nothing. | Patterns are English only. Facts are not verified. |
+| Careful requests, exact sums, exact day gaps, exact ratios | **Built.** Seven gates; `calculator`, `datediff` and `ratio`; shared cases and golden answers in both engines. | Nothing. | Patterns are English only. Facts are not verified. |
 | Plain-language summaries | **Built.** Tested with one small local model on 24 December 2026. | A local model server. | Other models untested. A model can still be wrong. |
 | The New Era voice | **Prompt only.** `prompts/NEW-ERA-SEED.md` works in any assistant. | A person tries it and records what happened. | No assistant is made honest by a prompt alone. |
 | Wholesome conduct | **Partly built.** Boundary checks in gate 6; no accounts, no storage, no telemetry. | Reviews and use by real people. | A model can be persuaded by text inside the fence. |

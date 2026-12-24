@@ -328,6 +328,25 @@ function runDatediff(task) {
   return { ok: true, content: String(days[1] - days[0]) };
 }
 
+function runRatio(task) {
+  const parts = String(task).trim().split(/\s+/).filter(Boolean);
+  if (parts.length !== 2 || !parts.every((p) => /^\d+$/.test(p))) {
+    return { ok: false, error: "the task is not two whole numbers" };
+  }
+  const trimmed = parts.map((p) => p.replace(/^0+(?=\d)/, ""));
+  if (trimmed.some((p) => p.length > 15)) {
+    return { ok: false, error: "one number has more than 15 digits" };
+  }
+  let a = Number(trimmed[0]);
+  let b = Number(trimmed[1]);
+  if (a === 0 && b === 0) return { ok: false, error: "both numbers are zero" };
+  const gcd = (x, y) => (y === 0 ? x : gcd(y, x % y));
+  const d = gcd(a, b) || 1;
+  a /= d;
+  b /= d;
+  return { ok: true, content: `${a}:${b}` };
+}
+
 // Tools the engine can run itself. Only named tools run, and a draft can
 // never call one.
 export const TOOLS = {
@@ -352,6 +371,15 @@ export const TOOLS = {
     limits: ["Exact for the two given dates only."],
     evidenceDetail: "Exact day count from the first date to the second.",
     run: runDatediff,
+  },
+  ratio: {
+    exact: true,
+    description:
+      "Prints two whole numbers as a ratio in lowest terms, written a:b. The task must be two whole numbers with at most 15 digits each, separated by a space.",
+    nextStep: "Give ratio two whole numbers, such as 1920 1080.",
+    limits: ["Exact for the two given whole numbers only."],
+    evidenceDetail: "Exact ratio in lowest terms for the two given whole numbers.",
+    run: runRatio,
   },
 };
 

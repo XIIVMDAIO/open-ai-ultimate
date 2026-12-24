@@ -78,7 +78,7 @@ From the specification:
 - **Gate 4:** permissions must be allowed; obvious injection attempts in
   material are blocked; missing tools are named in the Model Context Protocol
   tool shape.
-- **Gate 5:** only named exact tools run (`calculator` and `datediff` today); a draft can never call a tool.
+- **Gate 5:** only named exact tools run (`calculator`, `datediff` and `ratio` today); a draft can never call a tool.
 - **Gate 6:** a draft is held if it holds credential-shaped text, repeats the
   private marker, claims feelings or consciousness, or claims an action that
   was not performed.

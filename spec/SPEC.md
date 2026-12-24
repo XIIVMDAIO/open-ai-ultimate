@@ -152,6 +152,17 @@ a date that does not exist fails with "one date is not a real calendar date".
 Both hold the request as `adapter_failure` at gate 5. The next step is:
 "Give datediff two dates in YYYY-MM-DD form, such as 2026-12-24 2027-01-01."
 
+`ratio` takes two whole numbers, separated by one or more spaces, and prints
+them as a ratio in lowest terms, written `a:b`. The task is trimmed first.
+Each number is written with one or more digits, may have leading zeros, and
+holds at most 15 digits (0 to 999,999,999,999,999). For example,
+`ratio 1920 1080` prints `16:9`, and `ratio 0 5` prints `0:1`. A task that is
+not exactly two digit-only whole numbers fails with "the task is not two whole
+numbers"; a number with more than 15 digits fails with "one number has more
+than 15 digits"; two zeros fail with "both numbers are zero". All hold the
+request as `adapter_failure` at gate 5. The next step is:
+"Give ratio two whole numbers, such as 1920 1080."
+
 Otherwise the engine calls the model adapter. With no model, or when the model
 throws, returns a non-string, or returns an empty draft, the request is held
 as `adapter_failure` at gate 5. The next step for a failed model call is:

@@ -7,6 +7,18 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Third exact tool:** `ratio` prints two whole numbers as a lowest-terms
+  ratio, such as `16:9` for `1920 1080`. It rejects non-whole input, more than
+  15 digits in one number, and two zeros, each with one next step. Shared
+  cases are now 60 (were 53). JavaScript tests are 82 (were 74); Python tests
+  are 22 (were 21). Both command line tools and the workbench tool menu
+  include `ratio`.
+- **Stale status lines fixed:** `blueprints/IN_PRACTICE.md` now matches what
+  has been checked: repository, release, CI, phone-width check, exact tools
+  and skill-file status, with a new, honest next-step list. Tool lists in
+  `README.md`, `blueprints/DEPLOYMENT.md`, `blueprints/PRODUCTION.md` and
+  `blueprints/NEW_ERA_SEED.md` include `ratio`. All release v1.0.0 files were
+  rebuilt from the whole repository on 24 December 2026.
 - **Adaptive and evolve:** the author's nomad line is quoted as written in
   `docs/THE_SEED.md`. `docs/FOUNDATION.md` gains a section on inheritance
   without loss, adapting by evidence and learning from faults;
