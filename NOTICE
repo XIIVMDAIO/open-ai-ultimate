@@ -11,9 +11,10 @@ Licenses
    Source files carry the line: SPDX-License-Identifier: Apache-2.0
 
 2. Philosophy and seed texts. The texts quoted in docs/PHILOSOPHY.md,
-   docs/THE_SEED.md, docs/aio-new-era-seed.md,
-   docs/aio-ultimate-mastered-blueprint-v5.md and the workbench belong to
-   their author, XIIVMDAIO. They are licensed under the Creative Commons
+   docs/THE_SEED.md,    docs/aio-new-era-seed.md,
+   docs/aio-ultimate-mastered-blueprint-v5.md,
+   docs/aio-companion-creator-app-ultimate.md, docs/aio-ai-app-master.md and
+   the workbench belong to their author, XIIVMDAIO. They are licensed under the Creative Commons
    Attribution 4.0 International license (CC BY 4.0):
    https://creativecommons.org/licenses/by/4.0/
    Anyone may share and adapt the text, with credit to its author.

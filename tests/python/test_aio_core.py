@@ -90,6 +90,11 @@ class AioCoreTests(unittest.TestCase):
         self.assertEqual(spec["materials"], ["brick", "mortar", "wood", "cloth"])
         self.assertEqual(aio_core.aio_asset_spec("ue5", 22)["tier"], 22)
         self.assertEqual(aio_core.aio_asset_spec("2d", 33)["materials"], ["tower", "plaza", "horizon_ridge"])
+        vtuber = aio_core.aio_asset_spec("vtuber", 11)
+        self.assertEqual(vtuber["status"], "clean_room_spec")
+        self.assertEqual(vtuber["materials"], ["avatar", "expressions", "lip_sync"])
+        self.assertEqual(aio_core.aio_asset_spec("vtuber", 22)["materials"], ["outfit", "rig", "props"])
+        self.assertEqual(aio_core.aio_asset_spec("vtuber", 33)["materials"], ["stage", "backdrop", "landmark"])
         self.assertEqual(aio_core.aio_asset_spec("maya", 11)["status"], "return_to_source")
         self.assertEqual(aio_core.aio_asset_spec("blender", 44)["reason"], "unsupported_target_or_tier")
 
@@ -100,7 +105,7 @@ class AioCoreTests(unittest.TestCase):
             {"state": 1, "status": "return_to_source", "reason": "ankh_key_consent_required"},
         )
         self.assertEqual(aio_core.aio_media_bridge("voice", "yes")["reason"], "ankh_key_consent_required")
-        for mode in ("voice", "video", "music", "coop"):
+        for mode in ("voice", "video", "vtuber", "music", "hangout", "coop"):
             self.assertEqual(aio_core.aio_media_bridge(mode, True)["status"], "ready")
         self.assertEqual(aio_core.aio_media_bridge("telepathy", True)["reason"], "unsupported_mode")
 

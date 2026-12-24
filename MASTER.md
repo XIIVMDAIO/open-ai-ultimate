@@ -100,16 +100,21 @@ matched by the Python engine.
   `python/purewhole/aio_core.py`: `aio_convert`, `aio_stream_tick`,
   `aio_asset_spec`, `aio_media_bridge`, `aio_emergency` and
   `aio_nomad_archive`. It is separate from the tool registry above and is not
-  wired to the workbench.
+  wired to the workbench. The app edition adds `vtuber` to `aio_asset_spec`
+  and `vtuber` and `hangout` to `aio_media_bridge` (the earlier `coop` mode
+  still works). It returns specifications and consent states only; no VTuber
+  rig, call, microphone, camera or speech model runs.
 - Bad input is held at gate 5 as `adapter_failure` with one clear reason and
   one next step.
 
 ## 5. The seed words and principles
 
 The author's texts are quoted as written in `docs/THE_SEED.md`,
-`docs/PHILOSOPHY.md`, `docs/aio-new-era-seed.md` and
-`docs/aio-ultimate-mastered-blueprint-v5.md`. The plain reading is in
-`docs/FOUNDATION.md`. The one progress tracker is `PROGRESS.md`.
+`docs/PHILOSOPHY.md`, `docs/aio-new-era-seed.md`,
+`docs/aio-ultimate-mastered-blueprint-v5.md`,
+`docs/aio-companion-creator-app-ultimate.md` and `docs/aio-ai-app-master.md`.
+The plain reading is in `docs/FOUNDATION.md`. The one progress tracker is
+`PROGRESS.md`.
 
 | Word | Plain meaning |
 | --- | --- |
@@ -137,14 +142,14 @@ The author's texts are quoted as written in `docs/THE_SEED.md`,
 | --- | --- |
 | Seven gates, two engines, one-file workbench | **Built** |
 | Exact tools: `calculator`, `datediff`, `ratio`, `length`, `measure` | **Built** |
-| Blueprint v5 actions in `aio_core.py`: convert, stream tick, asset spec, media consent, emergency URI, archive row | **Built as opt-in Python reference**; no live host bridge, media session, dialer or GPS |
+| Blueprint v5 and app edition actions in `aio_core.py`: convert, stream tick, asset spec (`vtuber` added), media consent (`vtuber`, `hangout` added), emergency URI, archive row | **Built as opt-in Python reference**; no live host bridge, VTuber rig, call, microphone, camera, TTS model, dialer or GPS |
 | Workbench with no server and no model; six examples | **Built** |
 | Local model path through an OpenAI-style server | **Built**; tested with one small model |
 | Giant page, Arabic and Chinese text, adaptive mobile layout | **Built**; desktop, phone width and large text checked in Chromium |
 | Public repository, CI checks, release v1.0.0 with seven files | **Built** |
 | Seed, foundation, blueprint and prompt texts | **Written** |
 | Blender and Unreal Engine bridges, 2D canvas export | **Plan only** |
-| Music, voice, two-way video talk | **Plan only** |
+| Music, voice, TTS (Kokoro-82M or Piper), guitar partner, VTuber rig, two-way video hangout | **Plan only**; no microphone, camera or media session is active |
 | Game scaffolding and co-op companion | **Plan only** |
 | Archive log in the engine, accounts, rate limits | **Not built, by design**; SQLite lives only in opt-in `aio_core.py` |
 | Emergency dialer and GPS handoff | **URI only in `aio_core.py`**; real dialer and GPS need phone hardware and permission |
@@ -178,6 +183,7 @@ engine says so and describes what is needed. The seed's aims, such as
 | `tests/shared/cases.json`, `tests/shared/golden.json` | 88 shared cases and golden answers |
 | `docs/THE_SEED.md`, `docs/PHILOSOPHY.md`, `docs/aio-new-era-seed.md` | The author's texts, as written |
 | `docs/aio-ultimate-mastered-blueprint-v5.md` | The author's attached v5 blueprint, kept as written |
+| `docs/aio-companion-creator-app-ultimate.md`, `docs/aio-ai-app-master.md` | The author's app edition texts, kept as written |
 | `PROGRESS.md` | The one progress tracker: lineage, pruned files, corrections, next |
 | `python/purewhole/aio_core.py` | Opt-in blueprint v5 reference actions (SQLite) |
 | `docs/FOUNDATION.md` | The plain reading built on the seed |

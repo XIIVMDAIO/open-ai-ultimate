@@ -60,6 +60,13 @@ six ToolJet / FreeBuild actions. `PROGRESS.md` records what is built, what
 was corrected (the royal cubit stays 0.5236 m there; 0.5240 m is that value
 rounded), and what is still a plan.
 
+The author also supplied the app edition texts on 24 December 2026:
+`docs/aio-companion-creator-app-ultimate.md` and `docs/aio-ai-app-master.md`.
+They set out the companion, creator, VTuber and hangout app scope, the
+`vtuber` asset target, and the `vtuber` and `hangout` media modes. They are
+kept as written. `PROGRESS.md` says what the reference core now does and what
+still needs outside programs, consent or hardware.
+
 `docs/FOUNDATION.md` builds on these words. It says what each word means in
 the seed, what is known about its old roots, and how the software shows it
 today.

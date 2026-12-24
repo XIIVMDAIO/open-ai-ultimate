@@ -28,9 +28,14 @@ TO_METERS = {
     "tier_22": 0.22,
     "tier_33": 3.3,
 }
-ASSET_TARGETS = ("blender", "ue5", "2d")
+ASSET_TARGETS = ("blender", "ue5", "2d", "vtuber")
 ASSET_TIERS = (11, 22, 33)
-MEDIA_MODES = ("voice", "video", "music", "coop")
+MEDIA_MODES = ("voice", "video", "vtuber", "music", "hangout", "coop")
+VTUBER_MATERIALS = {
+    11: ["avatar", "expressions", "lip_sync"],
+    22: ["outfit", "rig", "props"],
+    33: ["stage", "backdrop", "landmark"],
+}
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS seeds (
@@ -136,11 +141,14 @@ def aio_asset_spec(target, tier):
     """Return a clean-room specification. Writes no files, opens no program."""
     if target not in ASSET_TARGETS or tier not in ASSET_TIERS:
         return return_to_source("unsupported_target_or_tier")
-    materials = {
-        11: ["brick", "mortar", "wood", "cloth"],
-        22: ["beam", "hearth", "shutter", "furniture"],
-        33: ["tower", "plaza", "horizon_ridge"],
-    }[tier]
+    if target == "vtuber":
+        materials = VTUBER_MATERIALS[tier]
+    else:
+        materials = {
+            11: ["brick", "mortar", "wood", "cloth"],
+            22: ["beam", "hearth", "shutter", "furniture"],
+            33: ["tower", "plaza", "horizon_ridge"],
+        }[tier]
     return {
         "state": 1,
         "status": "clean_room_spec",
@@ -153,7 +161,11 @@ def aio_asset_spec(target, tier):
 
 
 def aio_media_bridge(mode, consented):
-    """Return ready only on explicit consent. Starts no media session."""
+    """Return ready only on explicit consent. Starts no media session.
+
+    App edition modes: voice, video, vtuber, music, hangout. The earlier
+    blueprint's coop mode is also accepted.
+    """
     if consented is not True:
         return return_to_source("ankh_key_consent_required")
     if mode not in MEDIA_MODES:

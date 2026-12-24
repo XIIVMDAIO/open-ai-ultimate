@@ -23,6 +23,10 @@ this repository.
 Added:
 - `docs/aio-ultimate-mastered-blueprint-v5.md` — the author's attached v5
   PDF, kept as written.
+- `docs/aio-companion-creator-app-ultimate.md` and `docs/aio-ai-app-master.md`
+  — the author's two app edition texts, kept as written. They add the
+  companion, creator, VTuber and hangout scope, and the `vtuber` and `hangout`
+  actions.
 - `PROGRESS.md` — this tracker.
 - `python/purewhole/aio_core.py` — the blueprint's six actions as a small,
   opt-in Python module with SQLite. It is not wired into the seven-gate
@@ -59,7 +63,8 @@ tests, `LICENSE`, `NOTICE`, `CHANGELOG.md`, and the standard project notes
 | `edf79d3` | `MASTER.md` added; release rebuilt. |
 | `1e95351` | One-time master workflow removed; checks and Pages passed. |
 | `966d5b7` | Master posted as the GitHub profile README. |
-| this update | Blueprint v5 added, old blueprints pruned, tracker and reference core added. |
+| `aa013c3` | Blueprint v5 added, old blueprints pruned, tracker and reference core added. |
+| app update | App edition texts added; reference core adds `vtuber` target and `vtuber`, `hangout` modes. |
 
 ## 4. Built and checked today
 
@@ -85,21 +90,24 @@ still stores nothing.
   inside the radius (state 1), leaves the rest dormant (state 0), and returns
   active actors with a detail tier: 11 (<= 8 m), 22 (<= 22 m), 33 (> 22 m).
 - `aio_asset_spec(target, tier)` — returns a clean-room material and script
-  specification for `blender`, `ue5` or `2d` and tier `11`, `22` or `33`.
-  It writes no files and opens no program.
+  specification for `blender`, `ue5`, `2d` or `vtuber` and tier `11`, `22` or
+  `33`. It writes no files and opens no program.
 - `aio_media_bridge(mode, consented)` — returns `ready` for `voice`, `video`,
-  `music` or `coop` only when `consented is True`; it starts no live media
-  session.
+  `vtuber`, `music`, `hangout` or the earlier `coop` only when
+  `consented is True`; it starts no live media session and no microphone or
+  camera.
 - `aio_emergency(confirmed, coords=None)` — returns the `tel:911` URI and the
   given location, or `not_shared`. It never dials and never reads location.
   It is user-triggered only.
 - `aio_nomad_archive(conn, version, milestone, world_tick=0)` — keeps one
   tracker row in the `archive` table.
 
-ToolJet, FreeBuild, Blender, Unreal Engine 5, WebRTC, speech, games and the
-operating-system dialer are **not connected**. The module is a local
-reference only. Those links need outside programs, accounts, consent or
-hardware.
+ToolJet, FreeBuild, Blender, Unreal Engine 5, WebRTC, the VTuber rig, Kokoro-82M
+or Piper speech, guitar and music playback, games and the operating-system
+dialer are **not connected**. The module is a local reference only. Those
+links need outside programs, accounts, consent or hardware. The app text
+splits RPG mechanics to `divergent-rpg-ultimate.md`; that file was not
+supplied and no RPG mechanics are added here.
 
 ## 6. What is right (corrections and decisions)
 
@@ -123,6 +131,12 @@ hardware.
 - **Grounded honesty:** goals such as "100% original assets", "no
   hallucination" and "can do anything" are aims, not guarantees. The software
   is not conscious and has no feelings.
+- **App edition values:** both app texts repeat `royal_cubit` as `0.5240 m`
+  and `cubit` as `0.4572 m`; the same correction applies: every tool here
+  uses `royal_cubit` = `0.5236 m` and `aio_core.aio_convert` accepts
+  `common_cubit` as an alias for `cubit`. Their emergency rule matches this
+  module: a URI and given coordinates only, after explicit confirmation and
+  permission; nothing dials or tracks on its own.
 - **Licenses:** code stays Apache-2.0; the author's philosophy and seed texts
   stay CC BY 4.0. The earlier seed document mentions MIT; that note does not
   change the repository licenses without the author's clear decision.

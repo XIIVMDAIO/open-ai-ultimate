@@ -7,6 +7,18 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **App edition texts checked and added:** the author's two app texts,
+  `aio-companion-creator-app-ultimate.md` and `AIO-AI-App-Master.pdf`, are
+  kept as written in `docs/aio-companion-creator-app-ultimate.md` and
+  `docs/aio-ai-app-master.md`. `python/purewhole/aio_core.py` now accepts the
+  `vtuber` asset target and the `vtuber` and `hangout` media modes (the
+  earlier `coop` mode still works). The 7 reference-core tests cover the new
+  target and modes; Python stays at 31 tests and JavaScript at 112. No live
+  VTuber rig, call, microphone, camera, speech model or dialer is connected.
+  The royal cubit stays 0.5236 m; the app texts repeat 0.5240 m, which is that
+  value rounded. `PROGRESS.md`, `README.md`, `MASTER.md`, `docs/THE_SEED.md`
+  and `NOTICE` were updated. Release v1.0.0 files were rebuilt from the whole
+  repository on 24 December 2026.
 - **Blueprint v5 update, cleanup and tracker:** the author's attached
   `aio-ultimate-mastered-blueprint-v5.pdf` is kept as written in
   `docs/aio-ultimate-mastered-blueprint-v5.md`. `PROGRESS.md` is now the one
