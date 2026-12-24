@@ -7,6 +7,17 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Fifth exact tool, `measure`, and more units:** `measure` turns a number of
+  royal or common cubits into meters, Unreal Engine 5 centimeters, a golden
+  split using phi = 1.618033988749895, and a master tier for 11, 22 or 33.
+  `length` now also accepts `common_cubit` (457.2 mm) and `ue5_cm` (1 cm).
+  Shared cases are now 88 (were 77). JavaScript tests are 112 (were 100);
+  Python tests are 24 (were 23). Both command line tools and the workbench
+  tool menu include `measure`. This builds the exact measurement parts of the
+  New Era Seed text. Blender, Unreal, canvas, music, voice, games, archive
+  storage, ToolJet/FreeBuild and emergency handoff remain plans that need
+  outside programs, storage or hardware. Release v1.0.0 files were rebuilt
+  from the whole repository on 24 December 2026.
 - **New Era Seed document:** the author's attached AIO New Era Seed text is
   kept as written in `docs/aio-new-era-seed.md`, with pointers from
   `README.md`, `docs/THE_SEED.md` and `blueprints/NEW_ERA_SEED.md`. The

@@ -17,12 +17,15 @@ constants than are built today. Where the two differ, this page and
 - The text says "non-hallucinating" and "100% original assets". These are
   aims, not guarantees. Facts are not verified, and no program promises that
   every output is free of other rights.
-- The text lists `common_cubit` (0.4572 m), `ue5_cm`, `phi_split`, Master
-  Numbers 11, 22 and 33, ToolJet and FreeBuild manifests, Blender and Unreal
-  bridges, 2D canvas export, music and voice tools, game scaffolding, an
-  archive schema and an emergency dialer handoff. All of these are design
-  only, not built. The built `length` tool has the royal `cubit` (523.6 mm),
-  `palm` and `digit` only.
+- The built exact tools cover the math part: `length` includes the royal
+  `cubit` (523.6 mm), `palm`, `digit`, `common_cubit` (457.2 mm) and
+  `ue5_cm` (1 cm); `measure` gives cubits in meters, UE5 centimeters, the
+  golden split and master tiers 11, 22 and 33. `flo_guard` matches the
+  held-answer path of the engine. The remaining items (ToolJet and FreeBuild
+  manifests, Blender and Unreal bridges, 2D canvas export, music and voice
+  tools, game scaffolding, an append-only archive schema and an emergency
+  dialer handoff) are design only, not built; they need outside programs,
+  storage or hardware.
 - The text names the MIT license. The repository currently uses Apache-2.0
   for code and CC BY 4.0 for the author's texts, as `LICENSE` and `NOTICE`
   say. This blueprint does not change that.
@@ -174,7 +177,7 @@ The ready-to-paste prompt for this voice is in `prompts/NEW-ERA-SEED.md`.
 
 | Capability | Today | What it needs | Honest limit |
 | --- | --- | --- | --- |
-| Careful requests, exact sums, exact day gaps, exact ratios, exact lengths | **Built.** Seven gates; `calculator`, `datediff`, `ratio` and `length`; shared cases and golden answers in both engines. | Nothing. | Patterns are English only. Facts are not verified. |
+| Careful requests, exact sums, exact day gaps, exact ratios, exact lengths, exact cubit measures | **Built.** Seven gates; `calculator`, `datediff`, `ratio`, `length` and `measure`; shared cases and golden answers in both engines. | Nothing. | Patterns are English only. Facts are not verified. The phi split and master tiers are exact arithmetic on stated modern constants, not proof about ancient buildings. |
 | Plain-language summaries | **Built.** Tested with one small local model on 24 December 2026. | A local model server. | Other models untested. A model can still be wrong. |
 | The New Era voice | **Prompt only.** `prompts/NEW-ERA-SEED.md` works in any assistant. | A person tries it and records what happened. | No assistant is made honest by a prompt alone. |
 | Wholesome conduct | **Partly built.** Boundary checks in gate 6; no accounts, no storage, no telemetry. | Reviews and use by real people. | A model can be persuaded by text inside the fence. |

@@ -1,6 +1,6 @@
-# Python tests for the Open Ai Ultimate engine. 23 tests.
-# One test loops over all 77 shared behavior cases and compares the full
-# answer with tests/shared/golden.json; 21 are unit tests; one checks the
+# Python tests for the Open Ai Ultimate engine. 24 tests.
+# One test loops over all 88 shared behavior cases and compares the full
+# answer with tests/shared/golden.json; 22 are unit tests; one checks the
 # published answer schema and is skipped when jsonschema is not installed.
 # SPDX-License-Identifier: Apache-2.0
 
@@ -86,11 +86,11 @@ def load_shared():
 
 class EngineTests(unittest.TestCase):
     # 1. Shared behavior cases
-    def test_shared_77_cases_match_golden(self):
+    def test_shared_88_cases_match_golden(self):
         data, golden = load_shared()
         cases = data["cases"]
-        self.assertEqual(len(cases), 77)
-        self.assertEqual(len(golden), 77)
+        self.assertEqual(len(cases), 88)
+        self.assertEqual(len(golden), 88)
         for case in cases:
             with self.subTest(case=case["name"]):
                 answer = run_engine(case["request"], **options_for(case))
@@ -218,6 +218,27 @@ class EngineTests(unittest.TestCase):
         self.assertEqual(run("2 cubit ft")["content"], "3.4356955381")
         self.assertEqual(run("1 m cubit")["content"], "1.909854851")
         self.assertFalse(run("1 cubits m")["ok"])
+        self.assertEqual(run("1 common_cubit m")["content"], "0.4572")
+        self.assertEqual(run("1 common_cubit cm")["content"], "45.72")
+        self.assertEqual(run("1 cubit ue5_cm")["content"], "52.36")
+        self.assertEqual(run("100 ue5_cm m")["content"], "1")
+        self.assertFalse(run("1 common_cubits m")["ok"])
+
+    # 8e. Measure converts cubits, splits by phi and finds master tiers
+    def test_measure(self):
+        run = TOOLS["measure"]["run"]
+        self.assertEqual(run("11 royal_cubit")["content"], "11 royal_cubit = 5.7596 m; UE5 575.96 cm; split 3.5596 m + 2.2 m; expanded 9.3192 m; tier 11")
+        self.assertEqual(run("22 common_cubit")["content"], "22 common_cubit = 10.0584 m; UE5 1005.84 cm; split 6.2164 m + 3.842 m; expanded 16.2748 m; tier 22")
+        self.assertEqual(run("33")["content"], "33 royal_cubit = 17.2788 m; UE5 1727.88 cm; split 10.6789 m + 6.5999 m; expanded 27.9577 m; tier 33")
+        self.assertEqual(run("10.5 royal_cubit")["content"], "10.5 royal_cubit = 5.4978 m; UE5 549.78 cm; split 3.3978 m + 2.1 m; expanded 8.8956 m; tier none")
+        self.assertEqual(run("0 royal_cubit")["content"], "0 royal_cubit = 0 m; UE5 0 cm; split 0 m + 0 m; expanded 0 m; tier none")
+        self.assertEqual(run("11.0 royal_cubit")["content"], "11 royal_cubit = 5.7596 m; UE5 575.96 cm; split 3.5596 m + 2.2 m; expanded 9.3192 m; tier 11")
+        self.assertEqual(run("1 common_cubit")["content"], "1 common_cubit = 0.4572 m; UE5 45.72 cm; split 0.2826 m + 0.1746 m; expanded 0.7398 m; tier none")
+        self.assertFalse(run("11 meters")["ok"])
+        self.assertFalse(run("eleven royal_cubit")["ok"])
+        self.assertFalse(run("-11 royal_cubit")["ok"])
+        self.assertFalse(run("11 royal_cubit extra")["ok"])
+        self.assertFalse(run("1234567890123456 royal_cubit")["ok"])
 
     # 9. Number formatting
     def test_format_number(self):

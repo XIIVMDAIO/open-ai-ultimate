@@ -166,23 +166,49 @@ request as `adapter_failure` at gate 5. The next step is:
 `length` takes a non-negative decimal number and two length units, separated
 by one or more spaces, and prints the number converted from the first unit to
 the second. The units are `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd`, `mi`,
-`digit`, `palm` and `cubit`, lowercase only. The factors are exact: 1 in =
-25.4 mm, 1 ft = 12 in, 1 yd = 3 ft, 1 mi = 5280 ft. The last three units are
-ancient Egyptian measures, using the modern standard value 523.6 mm for the
-royal cubit: 1 cubit = 7 palms = 28 digits, 1 palm = 4 digits = 74.8 mm, and
-1 digit = 18.7 mm. Real ancient cubit rods vary. The number is written as
-digits with an optional decimal part, holds at most 15 digits in its whole
-part and at most 15 digits after the decimal point, and must not be negative.
-The result is rounded half-up to at most 10 decimals, and trailing zeros are
-removed. For example, `length 1 in cm` prints `2.54`, `length 12 km mi` prints
-`7.4564543068`, `length 1 cubit digit` prints `28`, and `length 0 km mi`
-prints `0`. A task that is not three parts fails with "the task is not a
-number followed by two length units"; a malformed number fails with "the
-number is not a plain decimal number"; an unknown unit fails with "the unit
-is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit"; too many
-whole or decimal digits fail with "the number has too many digits". All hold
-the request as `adapter_failure` at gate 5. The next step is:
+`digit`, `palm`, `cubit`, `common_cubit` and `ue5_cm`, lowercase only. The
+factors are exact: 1 in = 25.4 mm, 1 ft = 12 in, 1 yd = 3 ft, 1 mi = 5280 ft.
+The last five units are ancient Egyptian and game-engine measures, using the
+modern standard values 523.6 mm for the royal cubit and 457.2 mm for the
+common cubit: 1 cubit = 7 palms = 28 digits, 1 palm = 4 digits = 74.8 mm,
+1 digit = 18.7 mm, 1 common_cubit = 457.2 mm, and 1 ue5_cm = 1 cm. Real
+ancient cubit rods vary. The number is written as digits with an optional
+decimal part, holds at most 15 digits in its whole part and at most 15 digits
+after the decimal point, and must not be negative. The result is rounded
+half-up to at most 10 decimals, and trailing zeros are removed. For example,
+`length 1 in cm` prints `2.54`, `length 12 km mi` prints `7.4564543068`,
+`length 1 cubit digit` prints `28`, `length 1 common_cubit m` prints
+`0.4572`, `length 1 cubit ue5_cm` prints `52.36`, and `length 0 km mi` prints
+`0`. A task that is not three parts fails with "the task is not a number
+followed by two length units"; a malformed number fails with "the number is
+not a plain decimal number"; an unknown unit fails with "the unit is not one
+of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, common_cubit, ue5_cm";
+too many whole or decimal digits fail with "the number has too many digits".
+All hold the request as `adapter_failure` at gate 5. The next step is:
 "Give length a number and two units, such as 12 km mi."
+
+`measure` takes a non-negative decimal number of cubits and an optional unit,
+separated by one or more spaces, and prints a measure line. The unit is
+`royal_cubit` (the default when omitted) or `common_cubit`. Royal cubit =
+0.5236 m; common cubit = 0.4572 m. The number has the same digit limits as
+`length`: at most 15 whole digits and 15 decimal digits. The line prints the
+normalized number and unit, meters rounded half-up to at most 4 decimals,
+Unreal Engine 5 centimeters (meters times 100; 1 UE5 unit = 1 cm) rounded
+half-up to at most 2 decimals, a golden split with phi = 1.618033988749895
+(primary = meters times 0.618033988749895, rest = meters times
+0.381966011250105, expanded = meters times phi, each rounded half-up to at
+most 4 decimals), and a master tier: `11`, `22` or `33` when the number is
+that whole number, otherwise `none`. The three parts are joined by `; ` and
+the split parts by ` + `. For example, `measure 11 royal_cubit` prints
+`11 royal_cubit = 5.7596 m; UE5 575.96 cm; split 3.5596 m + 2.2 m; expanded
+9.3192 m; tier 11`. A task that is not one or two parts fails with "the task
+is not a number of cubits and an optional unit"; a malformed number fails
+with "the number is not a plain decimal number"; too many whole or decimal
+digits fail with "the number has too many digits"; an unknown unit fails
+with "the unit is not royal_cubit or common_cubit". All hold the request as
+`adapter_failure` at gate 5. The next step is: "Give measure a number of
+cubits and an optional unit, royal_cubit or common_cubit, such as 11
+royal_cubit."
 
 Otherwise the engine calls the model adapter. With no model, or when the model
 throws, returns a non-string, or returns an empty draft, the request is held

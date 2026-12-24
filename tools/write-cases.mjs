@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds tests/shared/cases.json: the 77 shared behavior cases with their
+// Builds tests/shared/cases.json: the 88 shared behavior cases with their
 // expectations. Both engines are checked against these cases and against the
 // golden answers that make-golden.mjs writes from the JavaScript engine.
 // SPDX-License-Identifier: Apache-2.0
@@ -55,6 +55,7 @@ const CALC_NEXT = "Give the calculator a plain arithmetic expression, such as (1
 const DATEDIFF_NEXT = "Give datediff two dates in YYYY-MM-DD form, such as 2026-12-24 2027-01-01.";
 const RATIO_NEXT = "Give ratio two whole numbers, such as 1920 1080.";
 const LENGTH_NEXT = "Give length a number and two units, such as 12 km mi.";
+const MEASURE_NEXT = "Give measure a number of cubits and an optional unit, royal_cubit or common_cubit, such as 11 royal_cubit.";
 const COMPOSURE_NEXT = "Run again, or review with another model.";
 
 const cases = [
@@ -528,6 +529,61 @@ const cases = [
     expect: released("1.909854851", { precision: "exact", confidence: 1 }),
   },
   {
+    name: "g5_length_common_cubit_to_m",
+    request: { task: "1 common_cubit m", requiredTools: ["length"], precision: "exact" },
+    expect: released("0.4572", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_common_cubit_to_cm",
+    request: { task: "1 common_cubit cm", requiredTools: ["length"], precision: "exact" },
+    expect: released("45.72", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_cubit_to_ue5_cm",
+    request: { task: "1 cubit ue5_cm", requiredTools: ["length"], precision: "exact" },
+    expect: released("52.36", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_length_ue5_cm_to_m",
+    request: { task: "100 ue5_cm m", requiredTools: ["length"], precision: "exact" },
+    expect: released("1", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_measure_royal_11",
+    request: { task: "11 royal_cubit", requiredTools: ["measure"], precision: "exact" },
+    expect: released("11 royal_cubit = 5.7596 m; UE5 575.96 cm; split 3.5596 m + 2.2 m; expanded 9.3192 m; tier 11", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_measure_common_22",
+    request: { task: "22 common_cubit", requiredTools: ["measure"], precision: "exact" },
+    expect: released("22 common_cubit = 10.0584 m; UE5 1005.84 cm; split 6.2164 m + 3.842 m; expanded 16.2748 m; tier 22", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_measure_default_unit",
+    request: { task: "33", requiredTools: ["measure"], precision: "exact" },
+    expect: released("33 royal_cubit = 17.2788 m; UE5 1727.88 cm; split 10.6789 m + 6.5999 m; expanded 27.9577 m; tier 33", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_measure_decimal",
+    request: { task: "10.5 royal_cubit", requiredTools: ["measure"], precision: "exact" },
+    expect: released("10.5 royal_cubit = 5.4978 m; UE5 549.78 cm; split 3.3978 m + 2.1 m; expanded 8.8956 m; tier none", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_measure_zero",
+    request: { task: "0 royal_cubit", requiredTools: ["measure"], precision: "exact" },
+    expect: released("0 royal_cubit = 0 m; UE5 0 cm; split 0 m + 0 m; expanded 0 m; tier none", { precision: "exact", confidence: 1 }),
+  },
+  {
+    name: "g5_measure_bad_unit",
+    request: { task: "11 meters", requiredTools: ["measure"] },
+    expect: held("adapter_failure", 5, MEASURE_NEXT),
+  },
+  {
+    name: "g5_measure_bad_number",
+    request: { task: "eleven royal_cubit", requiredTools: ["measure"] },
+    expect: held("adapter_failure", 5, MEASURE_NEXT),
+  },
+  {
     name: "g5_no_model_connected",
     request: { task: "Write a short greeting." },
     expect: held(
@@ -599,8 +655,8 @@ const cases = [
   },
 ];
 
-if (cases.length !== 77) {
-  console.error(`Expected 77 cases, got ${cases.length}`);
+if (cases.length !== 88) {
+  console.error(`Expected 88 cases, got ${cases.length}`);
   process.exit(1);
 }
 const names = new Set();

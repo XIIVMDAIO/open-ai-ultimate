@@ -21,7 +21,7 @@ Usage:
   python3 python/purewhole/cli.py [options] <task>
 
 Options:
-  --tool <name>        Require a tool (for example: calculator, datediff, ratio or length)
+  --tool <name>        Require a tool (for example: calculator, datediff, ratio, length or measure)
   --precision <p>      any | approximate | exact
   --resonance <r>      parallel_100_100 | parallel_50_50
   --material <file>    Attach a UTF-8 text file as material
@@ -33,7 +33,7 @@ Options:
   --help               Show this help
 
 Model: set PUREWHOLE_BASE_URL and PUREWHOLE_MODEL to reach a model server.
-Without a model, only exact tools such as calculator, datediff, ratio and length can produce a draft.
+Without a model, only exact tools such as calculator, datediff, ratio, length and measure can produce a draft.
 
 Examples:
   python3 python/purewhole/cli.py --tool calculator "(1250 * 12) / 4"
@@ -41,6 +41,7 @@ Examples:
   python3 python/purewhole/cli.py --tool ratio "1920 1080"
   python3 python/purewhole/cli.py --tool length "12 km mi"
   python3 python/purewhole/cli.py --tool length "1 cubit digit"
+  python3 python/purewhole/cli.py --tool measure "11 royal_cubit"
   python3 python/purewhole/cli.py --material page.txt --permission open_license "Summarize this page."
 """
 

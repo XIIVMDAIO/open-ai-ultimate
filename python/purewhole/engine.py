@@ -474,6 +474,8 @@ LENGTH_UNITS = {
     "digit": 187,
     "palm": 748,
     "cubit": 5236,
+    "common_cubit": 4572,
+    "ue5_cm": 100,
 }
 
 
@@ -485,7 +487,7 @@ def _length_run(task):
     if not match:
         return {"ok": False, "error": "the number is not a plain decimal number"}
     if parts[1] not in LENGTH_UNITS or parts[2] not in LENGTH_UNITS:
-        return {"ok": False, "error": "the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit"}
+        return {"ok": False, "error": "the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, common_cubit, ue5_cm"}
     whole = re.sub(r"^0+(?=\d)", "", match.group(1))
     frac = match.group(2) or ""
     if len(whole) > 15 or len(frac) > 15:
@@ -498,6 +500,62 @@ def _length_run(task):
     int_part = scaled // scale
     frac_part = str(scaled % scale).zfill(10).rstrip("0")
     return {"ok": True, "content": f"{int_part}.{frac_part}" if frac_part else str(int_part)}
+
+
+MEASURE_UNITS = {
+    "royal_cubit": 5236,
+    "common_cubit": 4572,
+}
+MEASURE_PHI = 1618033988749895
+MEASURE_PHI_INV = 618033988749895
+MEASURE_PHI_REST = 381966011250105
+MEASURE_PHI_SCALE = 10 ** 15
+
+
+def _format_fixed_half_up(num, den, decimals):
+    scale = 10 ** decimals
+    scaled = (2 * num * scale + den) // (2 * den)
+    if decimals == 0:
+        return str(scaled)
+    s = str(scaled).zfill(decimals + 1)
+    whole = s[:-decimals]
+    frac = s[-decimals:].rstrip("0")
+    return f"{whole}.{frac}" if frac else whole
+
+
+def _measure_run(task):
+    parts = task.strip().split()
+    if len(parts) < 1 or len(parts) > 2:
+        return {"ok": False, "error": "the task is not a number of cubits and an optional unit"}
+    match = re.fullmatch(r"(\d+)(?:\.(\d+))?", parts[0])
+    if not match:
+        return {"ok": False, "error": "the number is not a plain decimal number"}
+    whole = re.sub(r"^0+(?=\d)", "", match.group(1))
+    frac = match.group(2) or ""
+    if len(whole) > 15 or len(frac) > 15:
+        return {"ok": False, "error": "the number has too many digits"}
+    unit = parts[1] if len(parts) == 2 else "royal_cubit"
+    if unit not in MEASURE_UNITS:
+        return {"ok": False, "error": "the unit is not royal_cubit or common_cubit"}
+    value = int(whole + frac)
+    pow10 = 10 ** len(frac)
+    meters_num = value * MEASURE_UNITS[unit]
+    meters_den = pow10 * 10000
+    phi_den = meters_den * MEASURE_PHI_SCALE
+    meters_str = _format_fixed_half_up(meters_num, meters_den, 4)
+    ue5_str = _format_fixed_half_up(meters_num * 100, meters_den, 2)
+    primary_str = _format_fixed_half_up(meters_num * MEASURE_PHI_INV, phi_den, 4)
+    rest_str = _format_fixed_half_up(meters_num * MEASURE_PHI_REST, phi_den, 4)
+    expanded_str = _format_fixed_half_up(meters_num * MEASURE_PHI, phi_den, 4)
+    trimmed_frac = frac.rstrip("0")
+    shown = f"{whole}.{trimmed_frac}" if trimmed_frac else whole
+    is_int = all(ch == "0" for ch in frac)
+    int_value = value // pow10
+    tier = str(int_value) if is_int and int_value in (11, 22, 33) else "none"
+    return {
+        "ok": True,
+        "content": f"{shown} {unit} = {meters_str} m; UE5 {ue5_str} cm; split {primary_str} m + {rest_str} m; expanded {expanded_str} m; tier {tier}",
+    }
 
 
 # Tools the engine can run itself. Only named tools run, and a draft can
@@ -529,11 +587,19 @@ TOOLS = {
     },
     "length": {
         "exact": True,
-        "description": "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, separated by spaces. The result is rounded to at most 10 decimals. The cubit is the royal cubit of 523.6 mm: 1 cubit = 7 palms = 28 digits.",
+        "description": "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, common_cubit, ue5_cm, separated by spaces. The result is rounded to at most 10 decimals. The cubit is the royal cubit of 523.6 mm: 1 cubit = 7 palms = 28 digits. common_cubit is 457.2 mm; ue5_cm is 1 cm.",
         "nextStep": "Give length a number and two units, such as 12 km mi.",
         "limits": ["Exact for the given number and units; rounded to at most 10 decimals."],
         "evidenceDetail": "Exact length conversion for the given number and units.",
         "run": _length_run,
+    },
+    "measure": {
+        "exact": True,
+        "description": "Converts a number of ancient Egyptian cubits to meters, Unreal Engine 5 centimeters, a golden split and a master tier. The task must be a non-negative decimal number of cubits, with an optional unit royal_cubit or common_cubit (default royal_cubit). Royal cubit = 0.5236 m; common cubit = 0.4572 m; phi = 1.618033988749895; tiers are 11, 22 and 33.",
+        "nextStep": "Give measure a number of cubits and an optional unit, royal_cubit or common_cubit, such as 11 royal_cubit.",
+        "limits": ["Exact for the given cubits and unit; phi values are rounded half-up to at most 4 decimals."],
+        "evidenceDetail": "Exact cubit measure with golden split and master tier.",
+        "run": _measure_run,
     },
 }
 

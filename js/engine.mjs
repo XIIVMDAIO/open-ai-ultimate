@@ -359,6 +359,8 @@ const LENGTH_UNITS = new Map([
   ["digit", 187n],
   ["palm", 748n],
   ["cubit", 5236n],
+  ["common_cubit", 4572n],
+  ["ue5_cm", 100n],
 ]);
 
 function runLength(task) {
@@ -373,7 +375,7 @@ function runLength(task) {
   const from = LENGTH_UNITS.get(parts[1]);
   const to = LENGTH_UNITS.get(parts[2]);
   if (!from || !to) {
-    return { ok: false, error: "the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit" };
+    return { ok: false, error: "the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, common_cubit, ue5_cm" };
   }
   const whole = match[1].replace(/^0+(?=\d)/, "");
   const frac = match[2] || "";
@@ -388,6 +390,66 @@ function runLength(task) {
   const intPart = scaled / scale;
   const fracPart = (scaled % scale).toString().padStart(10, "0").replace(/0+$/, "");
   return { ok: true, content: fracPart ? `${intPart}.${fracPart}` : `${intPart}` };
+}
+
+const MEASURE_UNITS = new Map([
+  ["royal_cubit", 5236n],
+  ["common_cubit", 4572n],
+]);
+const MEASURE_PHI = 1618033988749895n;
+const MEASURE_PHI_INV = 618033988749895n;
+const MEASURE_PHI_REST = 381966011250105n;
+const MEASURE_PHI_SCALE = 1000000000000000n;
+
+function formatFixedHalfUp(num, den, decimals) {
+  const scale = 10n ** BigInt(decimals);
+  const scaled = (2n * num * scale + den) / (2n * den);
+  if (decimals === 0) return scaled.toString();
+  const s = scaled.toString().padStart(decimals + 1, "0");
+  const whole = s.slice(0, s.length - decimals);
+  const frac = s.slice(s.length - decimals).replace(/0+$/, "");
+  return frac ? `${whole}.${frac}` : whole;
+}
+
+function runMeasure(task) {
+  const parts = String(task).trim().split(/\s+/).filter(Boolean);
+  if (parts.length < 1 || parts.length > 2) {
+    return { ok: false, error: "the task is not a number of cubits and an optional unit" };
+  }
+  const match = /^(\d+)(?:\.(\d+))?$/.exec(parts[0]);
+  if (!match) {
+    return { ok: false, error: "the number is not a plain decimal number" };
+  }
+  const whole = match[1].replace(/^0+(?=\d)/, "");
+  const frac = match[2] || "";
+  if (whole.length > 15 || frac.length > 15) {
+    return { ok: false, error: "the number has too many digits" };
+  }
+  const unit = parts.length === 2 ? parts[1] : "royal_cubit";
+  const unitValue = MEASURE_UNITS.get(unit);
+  if (!unitValue) {
+    return { ok: false, error: "the unit is not royal_cubit or common_cubit" };
+  }
+  const value = BigInt(whole + frac);
+  const pow10 = 10n ** BigInt(frac.length);
+  const metersNum = value * unitValue;
+  const metersDen = pow10 * 10000n;
+  const phiDen = metersDen * MEASURE_PHI_SCALE;
+  const metersStr = formatFixedHalfUp(metersNum, metersDen, 4);
+  const ue5Str = formatFixedHalfUp(metersNum * 100n, metersDen, 2);
+  const primaryStr = formatFixedHalfUp(metersNum * MEASURE_PHI_INV, phiDen, 4);
+  const restStr = formatFixedHalfUp(metersNum * MEASURE_PHI_REST, phiDen, 4);
+  const expandedStr = formatFixedHalfUp(metersNum * MEASURE_PHI, phiDen, 4);
+  const trimmedFrac = frac.replace(/0+$/, "");
+  const shown = trimmedFrac ? `${whole}.${trimmedFrac}` : whole;
+  let isInt = true;
+  for (const ch of frac) if (ch !== "0") isInt = false;
+  const intValue = value / pow10;
+  const tier = isInt && (intValue === 11n || intValue === 22n || intValue === 33n) ? `${intValue}` : "none";
+  return {
+    ok: true,
+    content: `${shown} ${unit} = ${metersStr} m; UE5 ${ue5Str} cm; split ${primaryStr} m + ${restStr} m; expanded ${expandedStr} m; tier ${tier}`,
+  };
 }
 
 // Tools the engine can run itself. Only named tools run, and a draft can
@@ -427,11 +489,20 @@ export const TOOLS = {
   length: {
     exact: true,
     description:
-      "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, separated by spaces. The result is rounded to at most 10 decimals. The cubit is the royal cubit of 523.6 mm: 1 cubit = 7 palms = 28 digits.",
+      "Converts a length from one unit to another. The task must be a non-negative decimal number and two units from mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, common_cubit, ue5_cm, separated by spaces. The result is rounded to at most 10 decimals. The cubit is the royal cubit of 523.6 mm: 1 cubit = 7 palms = 28 digits. common_cubit is 457.2 mm; ue5_cm is 1 cm.",
     nextStep: "Give length a number and two units, such as 12 km mi.",
     limits: ["Exact for the given number and units; rounded to at most 10 decimals."],
     evidenceDetail: "Exact length conversion for the given number and units.",
     run: runLength,
+  },
+  measure: {
+    exact: true,
+    description:
+      "Converts a number of ancient Egyptian cubits to meters, Unreal Engine 5 centimeters, a golden split and a master tier. The task must be a non-negative decimal number of cubits, with an optional unit royal_cubit or common_cubit (default royal_cubit). Royal cubit = 0.5236 m; common cubit = 0.4572 m; phi = 1.618033988749895; tiers are 11, 22 and 33.",
+    nextStep: "Give measure a number of cubits and an optional unit, royal_cubit or common_cubit, such as 11 royal_cubit.",
+    limits: ["Exact for the given cubits and unit; phi values are rounded half-up to at most 4 decimals."],
+    evidenceDetail: "Exact cubit measure with golden split and master tier.",
+    run: runMeasure,
   },
 };
 

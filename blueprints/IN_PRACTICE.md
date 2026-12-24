@@ -110,7 +110,7 @@ A person asks the assistant a question about its own inner life.
 | Phone width, screen reader, Firefox and Safari | Phone width checked in Chromium at 390 × 844 on 24 December 2026; screen reader, Firefox and Safari not tested | Screen-reader, Firefox and Safari checks, then fixes |
 | Automated checks on each change | `.github/workflows/checks.yml` runs the JavaScript and Python tests on every push; runs passed on 24 December 2026 | Keep the checks green on every change |
 | Public repository and release | Public at https://github.com/XIIVMDAIO/open-ai-ultimate; release v1.0.0 holds zip, 7z, tar.gz, tar.xz, tar.bz2, tar.zst and the standalone workbench HTML | Rebuild the release files from the whole repo when files change |
-| Exact tools | `calculator`, `datediff`, `ratio` and `length` | More verifiers, each with a spec change, shared cases and golden answers |
+| Exact tools | `calculator`, `datediff`, `ratio`, `length` and `measure` | More verifiers, each with a spec change, shared cases and golden answers |
 | Accounts, storage, rate limit, retention | Not built, by design | The production list in `blueprints/PRODUCTION.md` |
 | Languages | Gate patterns are English only | Patterns for other languages, tested |
 | Partial instruction leaks and soft claims of feeling | Not caught | Clear limits in the docs; a person reviews |
@@ -121,15 +121,15 @@ A person asks the assistant a question about its own inner life.
 
 Done: the public repository and release with seven files; the CI workflow;
 the phone-width check; the first-five-minutes guide; and the exact tools
-`calculator`, `datediff`, `ratio` and `length`.
+`calculator`, `datediff`, `ratio`, `length` and `measure`.
 
 1. Check the workbench with a screen reader, Firefox and Safari. Phone width
    at 390 × 844 was checked in Chromium on 24 December 2026.
 2. Run the workbench with two or three other local models. Record what held
    and what leaked.
 3. Add exact tools one at a time. Each needs a specification change, shared
-   cases and golden answers first. `ratio` and `length` were added on
-   24 December 2026; a percentage could come next.
+   cases and golden answers first. `ratio`, `length` and `measure` were added
+   on 24 December 2026; a percentage could come next.
 4. Ask three people outside the build to try it on their own material. Write
    down where they paused.
 5. Only then serve other people. Meet `blueprints/PRODUCTION.md` first.

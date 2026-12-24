@@ -123,9 +123,9 @@ Python edition. There are no packages to install.
 **Workbench, no server, no model:**
 
 Open `workbench/open-ai-ultimate-workbench.html` in a browser. Click an
-example. Exact tools such as `calculator`, `datediff`, `ratio` and `length`
-give an answer. Tasks that need a model are held at gate 5 until a model is
-connected.
+example. Exact tools such as `calculator`, `datediff`, `ratio`, `length` and
+`measure` give an answer. Tasks that need a model are held at gate 5 until a
+model is connected.
 
 **Command line:**
 
@@ -135,6 +135,7 @@ node js/cli.mjs --tool datediff "2026-12-24 2027-01-01"
 node js/cli.mjs --tool ratio "1920 1080"
 node js/cli.mjs --tool length "12 km mi"
 node js/cli.mjs --tool length "1 cubit digit"
+node js/cli.mjs --tool measure "11 royal_cubit"
 ```
 
 **Tests:**
@@ -202,8 +203,8 @@ workbench/workbench.template.html  workbench template
 workbench/open-ai-ultimate-workbench.html  built single-file workbench
 spec/SPEC.md                     the specification
 spec/answer.schema.json          JSON Schema for an answer
-tests/shared/cases.json          77 shared behavior cases
-tests/shared/golden.json         expected answers for the 77 cases
+tests/shared/cases.json          88 shared behavior cases
+tests/shared/golden.json         expected answers for the 88 cases
 tests/js/engine.test.mjs         JavaScript tests
 tests/python/                    Python tests
 tools/build-workbench.mjs        builds the single HTML file
@@ -234,13 +235,13 @@ LICENSE                          Apache-2.0
 These results were seen on 24 December 2026, on Linux, with Node.js 24.22.1
 and Python 3.12.3. They describe this repository, not every machine.
 
-- **JavaScript:** `npm test` ran 100 tests. All 100 passed: 77 shared behavior
-  cases plus 23 unit tests.
-- **Python:** `python3 -m unittest discover -s tests/python` ran 23 tests. 22
+- **JavaScript:** `npm test` ran 112 tests. All 112 passed: 88 shared behavior
+  cases plus 24 unit tests.
+- **Python:** `python3 -m unittest discover -s tests/python` ran 24 tests. 23
   passed and 1 was skipped: the schema test, because the optional `jsonschema`
-  library is not installed here. The shared-case test compares all 77 Python
+  library is not installed here. The shared-case test compares all 88 Python
   answers with the golden answers written by the JavaScript engine, so the two
-  engines give the same output on those 77 cases.
+  engines give the same output on those 88 cases.
 - **The datediff tool:** added on 24 December 2026. Shared cases and unit
   tests cover it in both engines. Both command line tools printed `8` for
   `2026-12-24 2027-01-01`.
@@ -250,12 +251,21 @@ and Python 3.12.3. They describe this repository, not every machine.
   is held at gate 5 with the next step "Give ratio two whole numbers, such as
   1920 1080."
 - **The length tool:** added on 24 December 2026. It converts a number between
-  `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd`, `mi`, `digit`, `palm` and `cubit`
-  with exact factors, rounded half-up to at most 10 decimals. The Egyptian
-  units use the modern standard royal cubit of 523.6 mm: 1 cubit = 7 palms =
-  28 digits. Shared cases and unit tests cover it in both engines. Both
-  command line tools printed `7.4564543068` for `12 km mi` and `28` for
-  `1 cubit digit`. The workbench tool menu lists `length`.
+  `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd`, `mi`, `digit`, `palm`, `cubit`,
+  `common_cubit` and `ue5_cm` with exact factors, rounded half-up to at most 10
+  decimals. The Egyptian units use the modern standard royal cubit of
+  523.6 mm (1 cubit = 7 palms = 28 digits) and common cubit of 457.2 mm;
+  `ue5_cm` is 1 cm. Shared cases and unit tests cover it in both engines. Both
+  command line tools printed `7.4564543068` for `12 km mi`, `28` for
+  `1 cubit digit`, `0.4572` for `1 common_cubit m` and `52.36` for
+  `1 cubit ue5_cm`. The workbench tool menu lists `length`.
+- **The measure tool:** added on 24 December 2026. It converts royal or
+  common cubits to meters, Unreal Engine 5 centimeters, a golden split with
+  phi = 1.618033988749895, and a master tier for 11, 22 or 33 cubits. Shared
+  cases and unit tests cover it in both engines. Both command line tools
+  printed `11 royal_cubit = 5.7596 m; UE5 575.96 cm; split 3.5596 m + 2.2 m;
+  expanded 9.3192 m; tier 11` for `11 royal_cubit`. The workbench tool menu
+  lists `measure`.
 - **Phone width:** the live workbench was opened in Chromium at 390 × 844 on
   24 December 2026. Content width and scroll width were both 375 px. All six
   examples and the Send button were visible. Exact sum released `3750` with 7

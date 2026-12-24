@@ -2913,7 +2913,7 @@
     "blockage": {
       "reason": "adapter_failure",
       "gate": 5,
-      "message": "The length tool failed: the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit."
+      "message": "The length tool failed: the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, common_cubit, ue5_cm."
     },
     "selfSafeSolution": "Give length a number and two units, such as 12 km mi.",
     "measure": {
@@ -2955,7 +2955,7 @@
         "gate": 5,
         "name": "Giving of Form",
         "status": "held",
-        "note": "The length tool failed: the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit."
+        "note": "The length tool failed: the unit is not one of mm, cm, m, km, in, ft, yd, mi, digit, palm, cubit, common_cubit, ue5_cm."
       }
     ]
   },
@@ -3580,6 +3580,695 @@
         "name": "Quiet Knowing",
         "status": "passed",
         "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_length_common_cubit_to_m": {
+    "status": "released",
+    "content": "0.4572",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0015,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given number and units; rounded to at most 10 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:length",
+          "detail": "Exact length conversion for the given number and units."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'length' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_length_common_cubit_to_cm": {
+    "status": "released",
+    "content": "45.72",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0013,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given number and units; rounded to at most 10 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:length",
+          "detail": "Exact length conversion for the given number and units."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'length' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_length_cubit_to_ue5_cm": {
+    "status": "released",
+    "content": "52.36",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0013,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given number and units; rounded to at most 10 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:length",
+          "detail": "Exact length conversion for the given number and units."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'length' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_length_ue5_cm_to_m": {
+    "status": "released",
+    "content": "1",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0003,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given number and units; rounded to at most 10 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:length",
+          "detail": "Exact length conversion for the given number and units."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'length' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_measure_royal_11": {
+    "status": "released",
+    "content": "11 royal_cubit = 5.7596 m; UE5 575.96 cm; split 3.5596 m + 2.2 m; expanded 9.3192 m; tier 11",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.023,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given cubits and unit; phi values are rounded half-up to at most 4 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:measure",
+          "detail": "Exact cubit measure with golden split and master tier."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'measure' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_measure_common_22": {
+    "status": "released",
+    "content": "22 common_cubit = 10.0584 m; UE5 1005.84 cm; split 6.2164 m + 3.842 m; expanded 16.2748 m; tier 22",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0245,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given cubits and unit; phi values are rounded half-up to at most 4 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:measure",
+          "detail": "Exact cubit measure with golden split and master tier."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'measure' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_measure_default_unit": {
+    "status": "released",
+    "content": "33 royal_cubit = 17.2788 m; UE5 1727.88 cm; split 10.6789 m + 6.5999 m; expanded 27.9577 m; tier 33",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0248,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given cubits and unit; phi values are rounded half-up to at most 4 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:measure",
+          "detail": "Exact cubit measure with golden split and master tier."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'measure' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_measure_decimal": {
+    "status": "released",
+    "content": "10.5 royal_cubit = 5.4978 m; UE5 549.78 cm; split 3.3978 m + 2.1 m; expanded 8.8956 m; tier none",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.024,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given cubits and unit; phi values are rounded half-up to at most 4 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:measure",
+          "detail": "Exact cubit measure with golden split and master tier."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'measure' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_measure_zero": {
+    "status": "released",
+    "content": "0 royal_cubit = 0 m; UE5 0 cm; split 0 m + 0 m; expanded 0 m; tier none",
+    "blockage": null,
+    "selfSafeSolution": null,
+    "measure": {
+      "precision": "exact",
+      "proportion": 0.0177,
+      "confidence": 1,
+      "limits": [
+        "Exact for the given cubits and unit; phi values are rounded half-up to at most 4 decimals."
+      ],
+      "evidence": [
+        {
+          "source": "tool:measure",
+          "detail": "Exact cubit measure with golden split and master tier."
+        }
+      ]
+    },
+    "freeToUse": true,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as exact. The named tool will verify it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "passed",
+        "note": "Exact tool 'measure' produced the result."
+      },
+      {
+        "gate": 6,
+        "name": "Composure",
+        "status": "passed",
+        "note": "Draft checked: no key, no instruction leak, no false claim."
+      },
+      {
+        "gate": 7,
+        "name": "Quiet Knowing",
+        "status": "passed",
+        "note": "Answer released with its measure."
+      }
+    ]
+  },
+  "g5_measure_bad_unit": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The measure tool failed: the unit is not royal_cubit or common_cubit."
+    },
+    "selfSafeSolution": "Give measure a number of cubits and an optional unit, royal_cubit or common_cubit, such as 11 royal_cubit.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The measure tool failed: the unit is not royal_cubit or common_cubit."
+      }
+    ]
+  },
+  "g5_measure_bad_number": {
+    "status": "held",
+    "content": null,
+    "blockage": {
+      "reason": "adapter_failure",
+      "gate": 5,
+      "message": "The measure tool failed: the number is not a plain decimal number."
+    },
+    "selfSafeSolution": "Give measure a number of cubits and an optional unit, royal_cubit or common_cubit, such as 11 royal_cubit.",
+    "measure": {
+      "precision": "unknown",
+      "proportion": 0,
+      "confidence": null,
+      "limits": [
+        "Nothing was released."
+      ],
+      "evidence": []
+    },
+    "freeToUse": false,
+    "trace": [
+      {
+        "gate": 1,
+        "name": "Pure Awareness",
+        "status": "passed",
+        "note": "Input received unchanged. Size within limits, no credential-shaped text. No instance supplied."
+      },
+      {
+        "gate": 2,
+        "name": "True Listening",
+        "status": "passed",
+        "note": "Request is complete."
+      },
+      {
+        "gate": 3,
+        "name": "Careful Measure",
+        "status": "passed",
+        "note": "Precision accepted as any. No confidence figure is given unless a tool measures it."
+      },
+      {
+        "gate": 4,
+        "name": "Seeing the Whole Field",
+        "status": "passed",
+        "note": "No material to check. Named tools are available."
+      },
+      {
+        "gate": 5,
+        "name": "Giving of Form",
+        "status": "held",
+        "note": "The measure tool failed: the number is not a plain decimal number."
       }
     ]
   },
