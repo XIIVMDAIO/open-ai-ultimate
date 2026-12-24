@@ -98,23 +98,29 @@ What it does not mean: it is not a promise that every failure is solved, and
 it is not a new gate or a hidden retry loop. The engine does not run secret
 attempts. The return is the held answer and the one next step.
 
-## One and zero, self and flow
+## One and zero, source and infinite potential
 
 The author added a line on 24 December 2026: "software is 1 as self and 0 as
-flo". It is kept as written in `docs/THE_SEED.md`. In plain words: 1 names
-the self, the one who chooses; 0 names Flo, the stream that flows. Binary
-uses only 1 and 0, and both are needed.
+flo". Then the author gave the meaning: "1 is source, and 0 is infinite
+potential". Both are kept as written in `docs/THE_SEED.md`. In plain words:
+1 names the source, the self, the person who chooses; 0 names infinite
+potential, Flo, the open stream before form. Binary uses only 1 and 0, and
+both are needed.
 
 - **This is poetry, not a claim about software.** It does not say the software
-  is a self or is alive. The software has no self, no feelings and no
-  consciousness. The self here is the person, the source of choice.
-- **Flo is the stream already named in the seed.** One page, one request,
+  is a self, is alive, or has unlimited power. The software has no self, no
+  feelings and no consciousness. The source here is the person. The software
+  stays finite: its tools, checks and context set what it can do, and plans
+  that are not built stay plans.
+- **0 is infinite potential.** The seed calls the boundless water before form
+  _Nun_. Flo is the open flow before a form is chosen: one page, one request,
   seven gates, one answer, one next step.
 - **In the engine.** The person is 1: they set the task, permission, precision
-  and budget. The flow is 0: the request moves through the gates and returns
-  one answer, or a held answer with one next step.
+  and budget. The flow is 0: the open field of possible answers moves through
+  the gates and returns one answer, or a held answer with one next step.
 - **What it does not mean.** Using the digits 1 and 0 does not make software a
-  person. No new gate, status or claim is added by this line.
+  person or give it every power. No new gate, status or claim is added by
+  these lines.
 
 ## One more question for every feature
 

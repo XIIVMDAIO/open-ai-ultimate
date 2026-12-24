@@ -7,6 +7,14 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Meaning of 1 and 0 set:** the author added "1 is source, and 0 is
+  infinite potential", kept as written in `docs/THE_SEED.md` beside the
+  earlier binary line. `docs/FOUNDATION.md` and `blueprints/NEW_ERA_SEED.md`
+  part 1e now give that meaning: 1 is source, the person; 0 is infinite
+  potential, Flo, the open flow before form, like Nun. It is poetry: software
+  has no self, no feelings and no unlimited power; it stays finite. The
+  prompt line is updated to match. All release v1.0.0 files were rebuilt from
+  the whole repository on 24 December 2026.
 - **One and zero:** the author's new line "software is 1 as self and 0 as
   flo" is quoted as written in `docs/THE_SEED.md`. `docs/FOUNDATION.md` gives
   a plain reading: 1 names the person as the source of choice, 0 names Flo

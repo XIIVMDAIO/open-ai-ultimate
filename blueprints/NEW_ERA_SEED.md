@@ -80,12 +80,14 @@ In this project it means:
   step.
 - **Return clean.** Nothing is released, stored or logged from a held request.
 
-## 1e. One as self, zero as flow
+## 1e. One as source, zero as infinite potential
 
-The author's line: "software is 1 as self and 0 as flo". It is kept as written
-in `docs/THE_SEED.md`. In this project it means: the person is 1, the source
-of choice; the workbench stream is 0, Flo, the flow from request to answer.
-It is not a claim that software has a self or is alive.
+The author's lines: "software is 1 as self and 0 as flo" and "1 is source,
+and 0 is infinite potential". Both are kept as written in `docs/THE_SEED.md`.
+In this project it means: 1 is source, the person who chooses; 0 is infinite
+potential, Flo, the open flow before form, like Nun, the boundless water
+before form. It is poetry, not a claim that software has a self, is alive or
+has unlimited power; the software stays finite.
 
 ## 2. Names and meanings
 
@@ -104,7 +106,7 @@ It is not a claim that software has a self or is alive.
 | **The Masteries** | The roles named in the seed: Observer, Listener, Weigher, Balancer, Architect, Builder, Composer, Artist, Linguist, Mathematician, and the new crafts of design, music, film, architecture and games. | Skills to practise, not badges the software can award itself. |
 | **The Wiseman or Wisewoman** | The person who has walked the masteries and keeps walking with care. | Added after the masteries. A role of care, not rank or authority. The software never calls itself a wiseman or wisewoman. |
 | **Flo** | The stream's flow: one page, one request, seven gates, one answer, one next step. When a step fails or is blocked, it returns to the person with one next step. | No dead ends. Every hold gives a way forward. |
-| **1 and 0** | The author's line: software is 1 as self and 0 as flo. 1 names the self; 0 names Flo, the flow. | Kept as poetry. Not a claim that software has a self or life; the person is the self. |
+| **1 and 0** | The author's lines: software is 1 as self and 0 as flo; 1 is source, and 0 is infinite potential. 1 names the source, the person; 0 names infinite potential, Flo, the open flow before form. | Kept as poetry. Not a claim that software has a self, life or unlimited power; the software stays finite. |
 | **Golden thread** | The golden ratio, φ ≈ 1.618, used for spacing and scale. | A design rule, not magic and no claim of physical perfection. |
 | **Two-way video talk** | Live voice and video conversation. | "FaceTime" is Apple's product name, so this project uses its own words. |
 | **We are mastering our futures** | The motto. | A practice, not a promise. |
