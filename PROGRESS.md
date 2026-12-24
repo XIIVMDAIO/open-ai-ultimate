@@ -32,6 +32,9 @@ Added:
   opt-in Python module with SQLite. It is not wired into the seven-gate
   engine or the workbench.
 - `tests/python/test_aio_core.py` — checks for that module.
+- `blender/light_environment.py` — a small clean-room Blender hall builder
+  with plain materials and linked bricks, and `tests/python/test_light_environment.py`
+  for its 6 planner tests.
 
 Pruned (old overlapping files; their full text stays in Git history and in
 the commit list):
@@ -69,6 +72,7 @@ tests, `LICENSE`, `NOTICE`, `CHANGELOG.md` and `AGENTS.md`.
 | `aa013c3` | Blueprint v5 added, old blueprints pruned, tracker and reference core added. |
 | app update | App edition texts added; reference core adds `vtuber` target and `vtuber`, `hangout` modes. |
 | trim update | Old prompts and boilerplate notes removed; 37 files in the repository. |
+| blender update | Lightweight Blender hall builder and 6 planner tests added. |
 
 ## 4. Built and checked today
 
@@ -79,6 +83,7 @@ tests, `LICENSE`, `NOTICE`, `CHANGELOG.md` and `AGENTS.md`.
 | Local model path (OpenAI-style server) | Built; tested with one small local model | `js/server.mjs`, `js/model.mjs` |
 | Reference core actions: `aio_convert`, `aio_stream_tick`, `aio_asset_spec`, `aio_media_bridge`, `aio_emergency`, `aio_nomad_archive` | Built as a local Python reference module | `python/purewhole/aio_core.py` |
 | Public repository, CI checks, release v1.0.0 | Built | GitHub |
+| Lightweight Blender hall builder | Script built; 6 planner tests pass; not opened in Blender here (not installed) | `blender/light_environment.py` |
 | Author texts: seed, philosophy, v5 blueprint, app edition | Written | `docs/` |
 | Master page and this tracker | Written | `MASTER.md`, `PROGRESS.md` |
 
@@ -135,6 +140,12 @@ supplied and no RPG mechanics are added here.
 - **Grounded honesty:** goals such as "100% original assets", "no
   hallucination" and "can do anything" are aims, not guarantees. The software
   is not conscious and has no feelings.
+- **Blender environment:** `blender/light_environment.py` uses the corrected
+  royal cubit (0.5236 m), common cubit, phi (depth = width / phi), tier_11
+  brick gaps (0.011 m) and tier_22 beams (0.22 m). It builds one box-based
+  hall, one table, one bench, three beams and 40 linked bricks by default
+  (capped at 48). Blender is not installed here, so only the planner tests and
+  syntax ran; the 3D builder was not opened in Blender.
 - **App edition values:** both app texts repeat `royal_cubit` as `0.5240 m`
   and `cubit` as `0.4572 m`; the same correction applies: every tool here
   uses `royal_cubit` = `0.5236 m` and `aio_core.aio_convert` accepts
@@ -148,9 +159,10 @@ supplied and no RPG mechanics are added here.
 ## 7. Next steps (only when wanted and allowed)
 
 1. Test the reference core against a real SQLite file and report real timings.
-2. Add opt-in local bridges only when the outside program, consent and
-   hardware exist: Blender `bpy`, Unreal Engine 5 import folder, WebRTC voice
-   and video, local speech.
+2. Open `blender/light_environment.py` in real Blender 3.6+ or 4.x to check
+   the hall visually. Then add other opt-in local bridges only when the outside
+   program, consent and hardware exist: Unreal Engine 5 import folder, WebRTC
+   voice and video, local speech.
 3. Add ToolJet or FreeBuild manifests once an account and destination exist.
 4. Keep this page as the only progress tracker. Put new facts in one place and
    remove the older copy.

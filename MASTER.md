@@ -43,6 +43,12 @@ node js/cli.mjs --tool measure "11 royal_cubit"
 python3 python/purewhole/cli.py --tool measure "11 royal_cubit"
 ```
 
+- **Light Blender hall (inside Blender 3.6+ or 4.x):**
+
+```sh
+blender --background --python blender/light_environment.py -- --output light-hall.blend
+```
+
 - **Tests:**
 
 ```sh
@@ -148,7 +154,8 @@ The plain meanings are in section 5 above. The one progress tracker is
 | Giant page, Arabic and Chinese text, adaptive mobile layout | **Built**; desktop, phone width and large text checked in Chromium |
 | Public repository, CI checks, release v1.0.0 with seven files | **Built** |
 | Seed, foundation, blueprint and prompt texts | **Written** |
-| Blender and Unreal Engine bridges, 2D canvas export | **Plan only** |
+| Light Blender hall script (`blender/light_environment.py`): room from royal cubits and phi, plain materials, linked bricks with tier_11 gaps | **Built script**; planner tests pass; not opened in Blender here (Blender is not installed) |
+| Blender and Unreal Engine live bridges, UE5 import folder, 2D canvas export | **Plan only** |
 | Music, voice, TTS (Kokoro-82M or Piper), guitar partner, VTuber rig, two-way video hangout | **Plan only**; no microphone, camera or media session is active |
 | Game scaffolding and co-op companion | **Plan only** |
 | Archive log in the engine, accounts, rate limits | **Not built, by design**; SQLite lives only in opt-in `aio_core.py` |
@@ -171,6 +178,9 @@ engine says so and describes what is needed. The seed's aims, such as
 - Code: Apache License 2.0 (`LICENSE`). Philosophy and seed texts: CC BY 4.0
   (`NOTICE`). The attached New Era Seed document names MIT; that note does
   not change the repository licenses until the author decides.
+- The Blender script writes geometry only inside Blender. It was not opened in
+  Blender here because Blender is not installed. It uses no image textures and
+  no outside assets.
 - The author's texts belong to the author, XIIVMDAIO.
 
 ## 8. Where everything lives
@@ -186,11 +196,12 @@ engine says so and describes what is needed. The seed's aims, such as
 | `docs/aio-companion-creator-app-ultimate.md`, `docs/aio-ai-app-master.md` | The author's app edition texts, kept as written |
 | `PROGRESS.md` | The one progress tracker: lineage, pruned files, corrections, next |
 | `python/purewhole/aio_core.py` | Opt-in blueprint v5 reference actions (SQLite) |
+| `blender/light_environment.py` | Light clean-room Blender hall builder |
 | `CHANGELOG.md` | The history of every change |
 
 Tests seen on 24 December 2026: JavaScript 112 passed of 112 (88 shared cases
-plus 24 unit tests); Python 31 tests, 30 passed and 1 skipped (24 engine tests
-and 7 tests for `aio_core.py`; the optional schema check is skipped because
-`jsonschema` is not installed here).
+plus 24 unit tests); Python 37 tests, 36 passed and 1 skipped (24 engine tests,
+7 tests for `aio_core.py`, and 6 tests for the Blender hall planner; the
+optional schema check is skipped because `jsonschema` is not installed here).
 
 Motto: _We are mastering our futures._

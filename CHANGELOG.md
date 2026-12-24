@@ -7,6 +7,17 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Lightweight Blender hall:** added `blender/light_environment.py` with 6
+  planner tests in `tests/python/test_light_environment.py`. It builds one
+  clean-room box hall from royal cubits and phi (depth = width / phi), a table
+  and bench from common cubits, three tier_22 beams (0.22 m), and 40 linked
+  bricks with tier_11 gaps (0.011 m), capped at 48. Materials are plain colors;
+  no image textures or outside assets. The plan is `none`, `structure` or
+  `full`. Blender is not installed here, so the 3D builder was only
+  syntax-checked and not opened in Blender. Python tests are now 37 (were 31);
+  JavaScript stays at 112. `README.md`, `MASTER.md` and `PROGRESS.md` were
+  updated. Release v1.0.0 files were rebuilt from the whole repository on
+  24 December 2026.
 - **Documents trimmed:** removed `prompts/BUILDER-PROMPT.md`,
   `prompts/PROMPT-FOR-ANY-AI.md`, `docs/FOUNDATION.md`, `CONTRIBUTING.md`,
   `CODE_OF_CONDUCT.md` and `SECURITY.md`. Their text stays in Git history.
