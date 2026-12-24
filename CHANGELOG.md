@@ -10,7 +10,13 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 - **Workbench golden-ratio and Unicode pass:** spacing and radius now follow
   a short golden-ratio scale in `workbench/workbench.template.html`; a light φ
   mark sits beside "Six examples" and in the footer motto line. The single
-  HTML file was rebuilt from the template.
+  HTML file was rebuilt from the template. Checked in Chromium on the live
+  Pages copy on 24 December 2026: at 390 × 844 content and scroll width were
+  both 375 px, the φ mark and footer motto showed, radius was 13 px and card
+  padding 21 px, and Exact sum released `3750` with 7 gate rows; at
+  1280 × 900 there was no sideways scroll (1265 px) and Injection in material
+  held at gate 4 as `adversarial_injection`. JavaScript tests 74/74 passed;
+  Python ran 21 tests, OK with 1 skipped.
 - **Flagship additions:** `blueprints/NEW_ERA_SEED.md` now has part 1b (the
   Flagship, why it aims past benchmarks with humility) and part 8b (the five
   flagship rules). The capability map adds help in hard moments, emergency
