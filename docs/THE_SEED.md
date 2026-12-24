@@ -47,8 +47,18 @@ record of what is built today. Goals such as "non-hallucinating" and "100%
 original assets" are aims, not guarantees. It names the MIT license; the
 repository's current license terms are in `LICENSE` and `NOTICE` (Apache-2.0
 for code, CC BY 4.0 for the author's texts). A license change needs the
-author's clear decision. See `blueprints/NEW_ERA_SEED.md` for what is built
+author's clear decision. See `MASTER.md` and `PROGRESS.md` for what is built
 today.
+
+## The v5 blueprint
+
+The author attached the AIO Mastered Blueprint v5.0 on 24 December 2026. It
+is kept as written in `docs/aio-ultimate-mastered-blueprint-v5.md`. It keeps
+the 1 = Source / 0 = Flo rule and adds the ten ordered masteries, the Ankh
+Key interface, the measurement table, the living-world seed rules and the
+six ToolJet / FreeBuild actions. `PROGRESS.md` records what is built, what
+was corrected (the royal cubit stays 0.5236 m there; 0.5240 m is that value
+rounded), and what is still a plan.
 
 `docs/FOUNDATION.md` builds on these words. It says what each word means in
 the seed, what is known about its old roots, and how the software shows it

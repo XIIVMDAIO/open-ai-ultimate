@@ -52,7 +52,7 @@ python3 -m unittest discover -s tests/python
 
 - **Connect a local model:** set `PUREWHOLE_BASE_URL` and `PUREWHOLE_MODEL`
   (for example llama.cpp), then run `node js/server.mjs`. Details are in
-  `README.md` and `blueprints/DEPLOYMENT.md`.
+  `README.md` and `spec/SPEC.md`.
 
 ## 3. The seven gates
 
@@ -94,14 +94,22 @@ matched by the Python engine.
   `common_cubit`. It uses phi = 1.618033988749895 and names a master tier
   only for whole 11, 22 or 33. Its values are exact arithmetic on the stated
   constants, not proof about ancient buildings.
+- Blueprint v5 prints the royal cubit as 0.5240 m. That is 0.5236 m rounded
+  to four decimals. Every tool here keeps 0.5236 m, so all agree.
+- The blueprint v5 action table is in the opt-in Python module
+  `python/purewhole/aio_core.py`: `aio_convert`, `aio_stream_tick`,
+  `aio_asset_spec`, `aio_media_bridge`, `aio_emergency` and
+  `aio_nomad_archive`. It is separate from the tool registry above and is not
+  wired to the workbench.
 - Bad input is held at gate 5 as `adapter_failure` with one clear reason and
   one next step.
 
 ## 5. The seed words and principles
 
 The author's texts are quoted as written in `docs/THE_SEED.md`,
-`docs/PHILOSOPHY.md` and `docs/aio-new-era-seed.md`. The plain reading is in
-`docs/FOUNDATION.md`.
+`docs/PHILOSOPHY.md`, `docs/aio-new-era-seed.md` and
+`docs/aio-ultimate-mastered-blueprint-v5.md`. The plain reading is in
+`docs/FOUNDATION.md`. The one progress tracker is `PROGRESS.md`.
 
 | Word | Plain meaning |
 | --- | --- |
@@ -129,6 +137,7 @@ The author's texts are quoted as written in `docs/THE_SEED.md`,
 | --- | --- |
 | Seven gates, two engines, one-file workbench | **Built** |
 | Exact tools: `calculator`, `datediff`, `ratio`, `length`, `measure` | **Built** |
+| Blueprint v5 actions in `aio_core.py`: convert, stream tick, asset spec, media consent, emergency URI, archive row | **Built as opt-in Python reference**; no live host bridge, media session, dialer or GPS |
 | Workbench with no server and no model; six examples | **Built** |
 | Local model path through an OpenAI-style server | **Built**; tested with one small model |
 | Giant page, Arabic and Chinese text, adaptive mobile layout | **Built**; desktop, phone width and large text checked in Chromium |
@@ -137,9 +146,9 @@ The author's texts are quoted as written in `docs/THE_SEED.md`,
 | Blender and Unreal Engine bridges, 2D canvas export | **Plan only** |
 | Music, voice, two-way video talk | **Plan only** |
 | Game scaffolding and co-op companion | **Plan only** |
-| Archive log (storage), accounts, rate limits | **Not built, by design** |
-| Emergency dialer and GPS handoff | **Not built**; needs phone hardware and permission |
-| ToolJet and FreeBuild manifests | **Plan only**; no accounts or files here |
+| Archive log in the engine, accounts, rate limits | **Not built, by design**; SQLite lives only in opt-in `aio_core.py` |
+| Emergency dialer and GPS handoff | **URI only in `aio_core.py`**; real dialer and GPS need phone hardware and permission |
+| ToolJet and FreeBuild manifests, Blender and Unreal bridges, WebRTC and speech | **Plan only**; no accounts, live bridges or files here |
 
 "Can do anything" is not true of any software. When a tool is missing, the
 engine says so and describes what is needed. The seed's aims, such as
@@ -168,16 +177,16 @@ engine says so and describes what is needed. The seed's aims, such as
 | `spec/SPEC.md` | The full specification |
 | `tests/shared/cases.json`, `tests/shared/golden.json` | 88 shared cases and golden answers |
 | `docs/THE_SEED.md`, `docs/PHILOSOPHY.md`, `docs/aio-new-era-seed.md` | The author's texts, as written |
+| `docs/aio-ultimate-mastered-blueprint-v5.md` | The author's attached v5 blueprint, kept as written |
+| `PROGRESS.md` | The one progress tracker: lineage, pruned files, corrections, next |
+| `python/purewhole/aio_core.py` | Opt-in blueprint v5 reference actions (SQLite) |
 | `docs/FOUNDATION.md` | The plain reading built on the seed |
-| `blueprints/IN_PRACTICE.md` | Real checks, present gaps, next steps |
-| `blueprints/NEW_ERA_SEED.md` | Names, design rules, capability map |
-| `blueprints/DEPLOYMENT.md` | Run it, connect a model, publish it |
-| `blueprints/PRODUCTION.md` | What to do before serving others |
-| `prompts/` | Prompts for any assistant and the New Era voice |
+| `prompts/` | Prompts for any assistant and a builder |
 | `CHANGELOG.md` | The history of every change |
 
 Tests seen on 24 December 2026: JavaScript 112 passed of 112 (88 shared cases
-plus 24 unit tests); Python 24 tests, 23 passed and 1 skipped (the optional
-schema check because `jsonschema` is not installed here).
+plus 24 unit tests); Python 31 tests, 30 passed and 1 skipped (24 engine tests
+and 7 tests for `aio_core.py`; the optional schema check is skipped because
+`jsonschema` is not installed here).
 
 Motto: _We are mastering our futures._

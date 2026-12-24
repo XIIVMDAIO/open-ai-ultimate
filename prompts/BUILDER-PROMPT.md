@@ -48,7 +48,7 @@ Rules:
   after engine or workbench changes. Say what you did not test.
 - Keep the server on 127.0.0.1. It has no sign-in and must not be exposed to a
   network. Before serving other people, meet the production list in
-  blueprints/PRODUCTION.md and README.md.
+  MASTER.md and README.md.
 - Keep the engine free of storage and logs unless the request asks for them
   and the specification is changed.
 - Prefer what is light, free, and still well made. Avoid needless complexity,

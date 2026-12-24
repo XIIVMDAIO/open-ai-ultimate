@@ -7,6 +7,22 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Blueprint v5 update, cleanup and tracker:** the author's attached
+  `aio-ultimate-mastered-blueprint-v5.pdf` is kept as written in
+  `docs/aio-ultimate-mastered-blueprint-v5.md`. `PROGRESS.md` is now the one
+  progress tracker: the v1.0–v5.0 lineage, pruned files, milestones,
+  corrections and next steps. The blueprint's six actions are in the opt-in
+  Python module `python/purewhole/aio_core.py` with 7 tests in
+  `tests/python/test_aio_core.py`; the seven-gate engine is unchanged and
+  still stores nothing. Old overlapping docs were pruned:
+  `blueprints/DEPLOYMENT.md`, `blueprints/IN_PRACTICE.md`,
+  `blueprints/NEW_ERA_SEED.md`, `blueprints/PRODUCTION.md` and
+  `prompts/NEW-ERA-SEED.md`; they remain in Git history. Links in `README.md`,
+  `MASTER.md`, `AGENTS.md`, `docs/THE_SEED.md` and `prompts/BUILDER-PROMPT.md`
+  were updated. The royal cubit stays 0.5236 m in every tool; the blueprint's
+  0.5240 m is that value rounded. Python tests are now 31 (24 engine, 7
+  reference core); JavaScript tests stay 112. Release v1.0.0 files were
+  rebuilt from the whole repository on 24 December 2026.
 - **Master remaster:** `MASTER.md` gathers the method, seven gates, exact
   tools, seed words, built and planned parts, honest limits, licenses and
   file map in one page. `README.md` points to it from Start here and the

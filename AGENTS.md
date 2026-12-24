@@ -22,6 +22,12 @@ The workbench is one HTML file: `workbench/open-ai-ultimate-workbench.html`.
 It is built from `workbench/workbench.template.html` plus the JavaScript
 engine by `tools/build-workbench.mjs`.
 
+The opt-in blueprint v5 reference actions are in
+`python/purewhole/aio_core.py` with tests in `tests/python/test_aio_core.py`.
+They use SQLite only when called with your own connection and are not part of
+the seven-gate engine. `PROGRESS.md` is the one progress tracker; keep facts
+in one place and do not bring back pruned duplicate docs.
+
 The software is not conscious and does not claim to be. This project is not
 affiliated with OpenAI.
 
@@ -55,7 +61,7 @@ delete a test to make a check pass. Fix the cause.
   `tools/make-golden.mjs`.
 - **The server stays on `127.0.0.1`** and has no sign-in. Do not expose it to
   a network. If you add a feature that serves other people, follow
-  `blueprints/PRODUCTION.md` first.
+  `MASTER.md` and `spec/SPEC.md` first.
 - **The engine stores nothing and writes no log.** Do not add storage, accounts
   or logging without an explicit request and a change to the specification.
 - **SPDX headers.** Every source file starts with

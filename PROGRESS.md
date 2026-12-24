@@ -1,0 +1,138 @@
+# Progress Tracker — Nomad Inheritance
+
+One place to see what is built, what was pruned, what was corrected, and what
+comes next. History stays in Git and `CHANGELOG.md`; this page keeps the
+lineage short and clear.
+
+Version 1.0.0, blueprint v5.0 adopted 24 December 2026. The software is not
+conscious and claims no perfection. Every status below is what was seen in
+this repository.
+
+## 1. Blueprint v5 lineage (pruned)
+
+| Version | Retained mastery | Pruned bloat |
+| --- | --- | --- |
+| 1.0 | 1 = Source (Self), 0 = Flo (Infinite Potential), the `^_^=` marker, water-return fallback (`return_to_source`). | Duplicate draft prose. |
+| 2.0 | Masteries 1–9 in order with The Wiseman / Wisewoman at 10; cubits, phi, Master Numbers 11, 22, 33. | Redundant formatting variants. |
+| 3.0 | Pure-stream on/off-screen living-world rules and the ToolJet / FreeBuild action contract. | Pre-stream template blocks. |
+| 4.0 | Runnable Python + SQLite reference core; the blueprint reports all its checks passed in 1.859 ms. That timing was not remeasured here. | Unverified prose-only claims. |
+| 5.0 | One unified blueprint: `docs/aio-ultimate-mastered-blueprint-v5.md`, with this tracker. | Scattered multi-file overlap. |
+
+## 2. What changed on 24 December 2026 to keep it light
+
+Added:
+- `docs/aio-ultimate-mastered-blueprint-v5.md` — the author's attached v5
+  PDF, kept as written.
+- `PROGRESS.md` — this tracker.
+- `python/purewhole/aio_core.py` — the blueprint's six actions as a small,
+  opt-in Python module with SQLite. It is not wired into the seven-gate
+  engine or the workbench.
+- `tests/python/test_aio_core.py` — checks for that module.
+
+Pruned (old overlapping files; their full text stays in Git history and in
+the commit list):
+- `blueprints/DEPLOYMENT.md`
+- `blueprints/IN_PRACTICE.md`
+- `blueprints/NEW_ERA_SEED.md`
+- `blueprints/PRODUCTION.md`
+- `prompts/NEW-ERA-SEED.md`
+
+Local duplicate downloads, screenshots and caches were removed from the
+working folder; the release files on GitHub are the one copy to download.
+
+Kept on purpose: the author's seed and philosophy texts (`docs/THE_SEED.md`,
+`docs/PHILOSOPHY.md`, `docs/FOUNDATION.md`, `docs/aio-new-era-seed.md`),
+`README.md`, `MASTER.md`, `spec/SPEC.md`, the two engines, the workbench, the
+tests, `LICENSE`, `NOTICE`, `CHANGELOG.md`, and the standard project notes
+(`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `AGENTS.md`).
+
+## 3. Milestones (for lineage)
+
+| Commit | Milestone |
+| --- | --- |
+| `f6f1b26` | First import of project files. |
+| `ea7496d` | Open Ai Ultimate v1.0.0: seven-gate engine, workbench, docs, tests. |
+| `9d80339` | Seed-in-practice blueprint; model notes corrected. |
+| `d28d832` | `datediff` tool, CI workflow, first guide. |
+| `541a47a` | `measure` exact tool; `common_cubit` and `ue5_cm` units. |
+| `c01283c` | One-time workflow removed after the tool release. |
+| `edf79d3` | `MASTER.md` added; release rebuilt. |
+| `1e95351` | One-time master workflow removed; checks and Pages passed. |
+| `966d5b7` | Master posted as the GitHub profile README. |
+| this update | Blueprint v5 added, old blueprints pruned, tracker and reference core added. |
+
+## 4. Built and checked today
+
+| Part | State | Where |
+| --- | --- | --- |
+| Seven-gate method, two engines, one-file workbench | Built; 88 shared cases match | `js/engine.mjs`, `python/purewhole/engine.py`, `workbench/` |
+| Exact tools: `calculator`, `datediff`, `ratio`, `length`, `measure` | Built | Both engines, workbench menu |
+| Local model path (OpenAI-style server) | Built; tested with one small local model | `js/server.mjs`, `js/model.mjs` |
+| Reference core actions: `aio_convert`, `aio_stream_tick`, `aio_asset_spec`, `aio_media_bridge`, `aio_emergency`, `aio_nomad_archive` | Built as a local Python reference module | `python/purewhole/aio_core.py` |
+| Public repository, CI checks, release v1.0.0 | Built | GitHub |
+| Seed texts and v5 blueprint | Written | `docs/` |
+| Master page and this tracker | Written | `MASTER.md`, `PROGRESS.md` |
+
+## 5. Blueprint v5 actions: what the reference module does
+
+`python/purewhole/aio_core.py` uses only the Python standard library
+(`sqlite3`, `math`). You pass the SQLite connection; the seven-gate engine
+still stores nothing.
+
+- `aio_convert(value, from_unit, to_unit)` — pure conversion on the blueprint
+  table. Bad value or unit returns `return_to_source`.
+- `aio_stream_tick(conn, obs_x, obs_y, radius, world_tick)` — wakes only rows
+  inside the radius (state 1), leaves the rest dormant (state 0), and returns
+  active actors with a detail tier: 11 (<= 8 m), 22 (<= 22 m), 33 (> 22 m).
+- `aio_asset_spec(target, tier)` — returns a clean-room material and script
+  specification for `blender`, `ue5` or `2d` and tier `11`, `22` or `33`.
+  It writes no files and opens no program.
+- `aio_media_bridge(mode, consented)` — returns `ready` for `voice`, `video`,
+  `music` or `coop` only when `consented is True`; it starts no live media
+  session.
+- `aio_emergency(confirmed, coords=None)` — returns the `tel:911` URI and the
+  given location, or `not_shared`. It never dials and never reads location.
+  It is user-triggered only.
+- `aio_nomad_archive(conn, version, milestone, world_tick=0)` — keeps one
+  tracker row in the `archive` table.
+
+ToolJet, FreeBuild, Blender, Unreal Engine 5, WebRTC, speech, games and the
+operating-system dialer are **not connected**. The module is a local
+reference only. Those links need outside programs, accounts, consent or
+hardware.
+
+## 6. What is right (corrections and decisions)
+
+- **Royal cubit:** the blueprint table says `0.5240 m` (20.63 in) and its
+  reference code uses `0.524`. The modern standard used by the existing
+  `length` and `measure` tools is `0.5236 m` (523.6 mm; 28 digits of 18.7 mm,
+  7 palms). `0.5240` is that value rounded to four decimals. This repository
+  keeps `0.5236 m` everywhere, including `aio_core.aio_convert`, so all tools
+  agree. For example, `aio_convert(10, "royal_cubit", "m")` returns `5.236`,
+  not `5.24`.
+- **Cubit names:** in the blueprint, `cubit` is the common cubit (`0.4572 m`).
+  In the existing `length` and `measure` tools, `cubit` is the royal cubit and
+  `common_cubit` is `0.4572 m`. `aio_convert` follows the blueprint names
+  (`cubit` = `0.4572 m`) and also accepts `common_cubit` as an alias.
+  `royal_cubit` is `0.5236 m` in every tool.
+- **Timing:** the 1.859 ms figure is the blueprint's own report for its
+  reference core. It was not remeasured here and is not claimed.
+- **SQLite storage:** only `aio_core.py` uses SQLite, and only when you call
+  it with your own connection. The seven-gate engine still stores nothing
+  and writes no log.
+- **Grounded honesty:** goals such as "100% original assets", "no
+  hallucination" and "can do anything" are aims, not guarantees. The software
+  is not conscious and has no feelings.
+- **Licenses:** code stays Apache-2.0; the author's philosophy and seed texts
+  stay CC BY 4.0. The earlier seed document mentions MIT; that note does not
+  change the repository licenses without the author's clear decision.
+
+## 7. Next steps (only when wanted and allowed)
+
+1. Test the reference core against a real SQLite file and report real timings.
+2. Add opt-in local bridges only when the outside program, consent and
+   hardware exist: Blender `bpy`, Unreal Engine 5 import folder, WebRTC voice
+   and video, local speech.
+3. Add ToolJet or FreeBuild manifests once an account and destination exist.
+4. Keep this page as the only progress tracker. Put new facts in one place and
+   remove the older copy.
