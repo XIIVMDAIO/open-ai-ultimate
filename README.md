@@ -61,6 +61,10 @@ outside. They are native. What we do is bring them into clearer use.
 In software they become seven gates. The full quoted text is in
 `docs/PHILOSOPHY.md`.
 
+The author's seed text, _The Mirror and the Stream_, is in `docs/THE_SEED.md`.
+The foundation built on its seven words — Hu, In Human, Perspective, Ki,
+Embodiment, Tu, Sorting Chaos from Creation — is in `docs/FOUNDATION.md`.
+
 ## The seven gates
 
 | Gate | The skill | What the engine does | It stops when |
@@ -205,6 +209,8 @@ blueprints/IN_PRACTICE.md        real-world scenes, present gaps, next steps
 prompts/PROMPT-FOR-ANY-AI.md     a prompt for any AI assistant
 prompts/BUILDER-PROMPT.md        a prompt for an AI that builds on this
 docs/PHILOSOPHY.md               the author's philosophy text, quoted
+docs/THE_SEED.md                 the author's seed text, quoted as written
+docs/FOUNDATION.md               the foundation built on the seven seed words
 AGENTS.md                        instructions for coding agents
 CONTRIBUTING.md                  how to contribute
 CODE_OF_CONDUCT.md               contributor conduct
@@ -229,6 +235,10 @@ and Python 3.12.3. They describe this repository, not every machine.
 - **The datediff tool:** added on 24 December 2026. Shared cases and unit
   tests cover it in both engines. Both command line tools printed `8` for
   `2026-12-24 2027-01-01`.
+- **Phone width:** the live workbench was opened in Chromium at 390 × 844 on
+  24 December 2026. Content width and scroll width were both 375 px. All six
+  examples and the Send button were visible. Exact sum released `3750` with 7
+  gate rows.
 - **The workbench:** checked in a Chromium browser at desktop width, both in
   this page (no server) and through the local server without a model. The six
   examples behaved as labeled: one released at gate 7, and five held at gates
@@ -260,11 +270,12 @@ and Python 3.12.3. They describe this repository, not every machine.
   step to check the model server or shorten the request.
 
 **Not checked.** The workbench was not run with other models, with a hosted
-model, or at phone width. The rebuilt workbench with the `datediff` option was
-not reopened in a browser. The 60-second adapter time limit and a model that
-answers slowly were not tested. Node.js 22, Python 3.11 and 3.13, Windows,
-macOS, Firefox and Safari are untested here. There has been no screen-reader,
-load, automated accessibility or independent security review.
+model, on a real phone, or with a screen reader. The live workbench was not
+reopened at desktop width after the `datediff` option was added. The 60-second
+adapter time limit and a model that answers slowly were not tested. Node.js
+22, Python 3.11 and 3.13, Windows, macOS, Firefox and Safari are untested
+here. There has been no screen-reader, load, automated accessibility or
+independent security review.
 
 **Limits of the checks.** Gates 2, 4 and 6 use patterns written for English.
 They miss paraphrases and can flag innocent text. With the real model, a
