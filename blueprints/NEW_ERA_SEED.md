@@ -57,7 +57,7 @@ measured reason. Light as water is the rule.
 | **Maat and Isfet** | Ancient Egyptian: order, truth and balance, set apart from chaos and disorder. | "Sorting chaos from creation." |
 | **Nun** | Ancient Egyptian: the boundless water before form. | The quiet before the first word. |
 | **Ki and Ka** | Near sounds in old tongues: Japanese _ki_, breath; Sumerian _Ki_, earth; Ancient Egyptian _ka_, the vital double. | The author's word for the stream's current. Not one old word. |
-| **Tu** | The author's word, meaning kept open. Near _Atum_, "the complete one", and Māori _tū_, "to stand". | The one who stands and governs themselves. |
+| **Tu** | The author's word. Meaning given by the author: separating chaos from creation. The act that sets order apart from disorder. | The one who stands and governs themselves. Its fruit is Maat, set apart from Isfet; the gates sort before anything is made. |
 | **The Masteries** | The roles named in the seed: Observer, Listener, Weigher, Balancer, Architect, Builder, Composer, Artist, Linguist, Mathematician, and the new crafts of design, music, film, architecture and games. | Skills to practise, not badges the software can award itself. |
 | **The Wiseman or Wisewoman** | The person who has walked the masteries and keeps walking with care. | Added after the masteries. A role of care, not rank or authority. The software never calls itself a wiseman or wisewoman. |
 | **Flo** | The stream's flow: one page, one request, seven gates, one answer, one next step. | No dead ends. Every hold gives a way forward. |

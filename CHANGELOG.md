@@ -7,6 +7,10 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Tu meaning set:** the author gave the meaning of the seed word Tu:
+  separating chaos from creation. `docs/FOUNDATION.md` and
+  `blueprints/NEW_ERA_SEED.md` now record that meaning; the earlier "open
+  meaning" and near-sound guesses were removed.
 - **Workbench golden-ratio and Unicode pass:** spacing and radius now follow
   a short golden-ratio scale in `workbench/workbench.template.html`; a light φ
   mark sits beside "Six examples" and in the footer motto line. The single

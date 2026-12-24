@@ -18,7 +18,7 @@ so. Where a word is the author's own, it says so.
 | **Perspective** | _Sia_ in Ancient Egyptian: perception, understanding; the observer's side of the mirror. The word "perspective" comes from Latin _perspicere_, "to look through". | The Observer, the Listener. "The Stars ... Observe Back ... Like Creation Is Coherent." | Gates 1 to 3 receive and weigh before any form is made. The answer shows its measure, limits and evidence. The workbench shows the request, the gates and the answer in one view. |
 | **Ki** | The author's word for the living current of the stream. Close sounds in old tongues: Japanese _ki_ (気), breath or vital energy; Sumerian _Ki_, the earth; Ancient Egyptian _ka_ (kꜣ), the vital double. They are not the same word. | "The Stream Is The Pure Flo." "Light Weight, No Hot Laggy Bloated Forced Or Non Compatible Reaction." | The stream is drawn in the workbench. The workbench is one HTML file with no packages and no network calls. The engine exists twice and gives the same answers. "Light" is a design rule; no speed was measured and none is claimed. |
 | **Embodiment** | Giving form to what is perceived. In the philosophy this is gate 5, _Giving of Form_. | The Architect, the Artist: form made from the unseen. | The two engines and the single-file workbench are the body. A tool result is marked exact; a model draft is marked approximate. The body is software, not a life. |
-| **Tu** | The author's word. I could not confirm a standard Ancient Egyptian word "Tu". Close sounds: _Atum_ or _Tum_, "the complete one", who begins creation; Māori _tū_, "to stand". The meaning is kept open for the author to set. | Placed between embodiment and sorting chaos. "Know Thy Self." "Self Goverance." The one who stands. | The person stands first: the person sets the permission, the precision and the budget. The software holds no self and no authority over the person. |
+| **Tu** | The author's word. The author gave its meaning on 24 December 2026: _separating chaos from creation_. It names the act that sets order apart from disorder; its fruit is _Maat_, set apart from _Isfet_. | Placed between embodiment and the work of sorting chaos from creation. "Know Thy Self." "Self Goverance." The one who stands. | Gates 1 to 4 sort a request before anything is made. The gates separate what may pass from what must be held, and the person stands first: the person sets the permission, the precision and the budget. The software holds no self and no authority over the person. |
 | **Sorting Chaos from Creation** | Ancient Egyptian creation: _Nun_, the boundless water before form; _Atum_ and _Ptah_ bring order; _Maat_ (truth, balance, order) is set apart from _Isfet_ (chaos, disorder). | "The Weigher, The Balancer." "From Ancient ... To Know." | Seven gates sort a request before anything is made. The Third Door holds without drama and gives one next step. Shared cases and golden answers hold both engines to the same output. The patterns are English only: they miss paraphrases and can flag innocent text. |
 
 ## What is known, and what is kept as poetry
@@ -33,8 +33,10 @@ so. Where a word is the author's own, it says so.
   poetry, not as a fact claim.
 - **Ki** is kept as the author's word for the stream's living current. The
   old words near it in sound are noted above as near sounds, not as one word.
-- **Tu** is kept as the author's word, with its meaning open. If the author
-  sets the meaning, this page should change to match.
+- **Tu** is the author's word. The author set its meaning: separating chaos
+  from creation. The near sounds noted before (_Atum_, Māori _tū_) are set
+  aside. No standard Ancient Egyptian word "Tu" was confirmed here; the
+  meaning comes from the author.
 
 ## The line that does not move
 
