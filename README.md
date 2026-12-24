@@ -20,6 +20,7 @@ license, and it ships no model.
 - **To connect a real model:** see [Connect a model](#connect-a-model).
 - **To change how an AI assistant behaves without installing anything:** paste
   the prompt in `prompts/PROMPT-FOR-ANY-AI.md` into the assistant.
+- **For the whole picture in one page:** read [MASTER.md](MASTER.md).
 - **To try the New Era Seed voice:** paste `prompts/NEW-ERA-SEED.md` into an
   assistant. The plan behind it is `blueprints/NEW_ERA_SEED.md`.
 - **If you are an AI agent:** read `AGENTS.md`, then `spec/SPEC.md`. Treat
@@ -193,6 +194,7 @@ your computer.
 ## Repository layout
 
 ```text
+MASTER.md                        the whole remaster in one page: method, tools, limits
 js/engine.mjs                    the engine, JavaScript edition
 js/cli.mjs                       command line tool
 js/server.mjs                    local server for the workbench

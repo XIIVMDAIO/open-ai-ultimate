@@ -7,6 +7,11 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **Master remaster:** `MASTER.md` gathers the method, seven gates, exact
+  tools, seed words, built and planned parts, honest limits, licenses and
+  file map in one page. `README.md` points to it from Start here and the
+  layout. Release v1.0.0 files were rebuilt from the whole repository on
+  24 December 2026.
 - **Fifth exact tool, `measure`, and more units:** `measure` turns a number of
   royal or common cubits into meters, Unreal Engine 5 centimeters, a golden
   split using phi = 1.618033988749895, and a master tier for 11, 22 or 33.
