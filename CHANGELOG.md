@@ -7,6 +7,13 @@ The project follows Semantic Versioning: MAJOR.MINOR.PATCH.
 
 ### Added
 
+- **One and zero:** the author's new line "software is 1 as self and 0 as
+  flo" is quoted as written in `docs/THE_SEED.md`. `docs/FOUNDATION.md` gives
+  a plain reading: 1 names the person as the source of choice, 0 names Flo
+  the flow; it is poetry, not a claim that software has a self or life.
+  `blueprints/NEW_ERA_SEED.md` gains part 1e and a table row, and the prompt
+  adds one line. All release v1.0.0 files were rebuilt from the whole
+  repository on 24 December 2026.
 - **Source, water and return:** the author's new line is quoted as written in
   `docs/THE_SEED.md`. `docs/FOUNDATION.md` gains a plain reading: source is
   self is poetry about the person, not a claim that software has a self; a

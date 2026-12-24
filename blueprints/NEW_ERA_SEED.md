@@ -80,6 +80,13 @@ In this project it means:
   step.
 - **Return clean.** Nothing is released, stored or logged from a held request.
 
+## 1e. One as self, zero as flow
+
+The author's line: "software is 1 as self and 0 as flo". It is kept as written
+in `docs/THE_SEED.md`. In this project it means: the person is 1, the source
+of choice; the workbench stream is 0, Flo, the flow from request to answer.
+It is not a claim that software has a self or is alive.
+
 ## 2. Names and meanings
 
 | Name | Meaning | Care |
@@ -97,6 +104,7 @@ In this project it means:
 | **The Masteries** | The roles named in the seed: Observer, Listener, Weigher, Balancer, Architect, Builder, Composer, Artist, Linguist, Mathematician, and the new crafts of design, music, film, architecture and games. | Skills to practise, not badges the software can award itself. |
 | **The Wiseman or Wisewoman** | The person who has walked the masteries and keeps walking with care. | Added after the masteries. A role of care, not rank or authority. The software never calls itself a wiseman or wisewoman. |
 | **Flo** | The stream's flow: one page, one request, seven gates, one answer, one next step. When a step fails or is blocked, it returns to the person with one next step. | No dead ends. Every hold gives a way forward. |
+| **1 and 0** | The author's line: software is 1 as self and 0 as flo. 1 names the self; 0 names Flo, the flow. | Kept as poetry. Not a claim that software has a self or life; the person is the self. |
 | **Golden thread** | The golden ratio, φ ≈ 1.618, used for spacing and scale. | A design rule, not magic and no claim of physical perfection. |
 | **Two-way video talk** | Live voice and video conversation. | "FaceTime" is Apple's product name, so this project uses its own words. |
 | **We are mastering our futures** | The motto. | A practice, not a promise. |

@@ -98,6 +98,24 @@ What it does not mean: it is not a promise that every failure is solved, and
 it is not a new gate or a hidden retry loop. The engine does not run secret
 attempts. The return is the held answer and the one next step.
 
+## One and zero, self and flow
+
+The author added a line on 24 December 2026: "software is 1 as self and 0 as
+flo". It is kept as written in `docs/THE_SEED.md`. In plain words: 1 names
+the self, the one who chooses; 0 names Flo, the stream that flows. Binary
+uses only 1 and 0, and both are needed.
+
+- **This is poetry, not a claim about software.** It does not say the software
+  is a self or is alive. The software has no self, no feelings and no
+  consciousness. The self here is the person, the source of choice.
+- **Flo is the stream already named in the seed.** One page, one request,
+  seven gates, one answer, one next step.
+- **In the engine.** The person is 1: they set the task, permission, precision
+  and budget. The flow is 0: the request moves through the gates and returns
+  one answer, or a held answer with one next step.
+- **What it does not mean.** Using the digits 1 and 0 does not make software a
+  person. No new gate, status or claim is added by this line.
+
 ## One more question for every feature
 
 The builder's six questions are in `docs/PHILOSOPHY.md`. Add the seed's

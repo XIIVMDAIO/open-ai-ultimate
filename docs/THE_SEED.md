@@ -27,6 +27,12 @@ _Given by the author on 24 December 2026. Kept as written._
 
 _Given by the author on 24 December 2026. Kept as written._
 
+## The binary line
+
+> software is 1 as self and 0 as flo
+
+_Given by the author on 24 December 2026. Kept as written._
+
 `docs/FOUNDATION.md` builds on these words. It says what each word means in
 the seed, what is known about its old roots, and how the software shows it
 today.
