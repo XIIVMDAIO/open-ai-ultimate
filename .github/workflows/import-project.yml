@@ -26,7 +26,7 @@ jobs:
         run: |
           unzip -q /tmp/project.zip -d /tmp/project
           cp -a "/tmp/project/open ai project ultimate/." .
-          rm -f .github/workflows/import-project.yml
+          rm -rf .github
       - name: Run the tests
         run: |
           npm test
