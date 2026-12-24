@@ -1,0 +1,32 @@
+name: add-formats
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build archive formats
+        run: |
+          command -v zstd || (sudo apt-get update -qq && sudo apt-get install -y -qq zstd)
+          mkdir -p "/tmp/pkg/open ai project ultimate"
+          git archive HEAD | tar -x -C "/tmp/pkg/open ai project ultimate"
+          rm -f "/tmp/pkg/open ai project ultimate/.github/workflows/add-formats.yml"
+          tar -czf /tmp/open-ai-project-ultimate.tar.gz -C /tmp/pkg "open ai project ultimate"
+          tar -cJf /tmp/open-ai-project-ultimate.tar.xz -C /tmp/pkg "open ai project ultimate"
+          tar -cjf /tmp/open-ai-project-ultimate.tar.bz2 -C /tmp/pkg "open ai project ultimate"
+          tar -I 'zstd -19 -T0 -q' -cf /tmp/open-ai-project-ultimate.tar.zst -C /tmp/pkg "open ai project ultimate"
+          cp workbench/open-ai-ultimate-workbench.html /tmp/open-ai-ultimate-workbench.html
+          for f in /tmp/open-ai-project-ultimate.tar.*; do echo "$f bytes=$(stat -c%s "$f") files=$(tar -tf "$f" | grep -vc '/$') sha256=$(sha256sum "$f" | cut -d' ' -f1)"; done
+          echo "html bytes=$(stat -c%s /tmp/open-ai-ultimate-workbench.html) sha256=$(sha256sum /tmp/open-ai-ultimate-workbench.html | cut -d' ' -f1)"
+      - name: Upload to release v1.0.0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload v1.0.0 /tmp/open-ai-project-ultimate.tar.gz /tmp/open-ai-project-ultimate.tar.xz /tmp/open-ai-project-ultimate.tar.bz2 /tmp/open-ai-project-ultimate.tar.zst /tmp/open-ai-ultimate-workbench.html --repo "$GITHUB_REPOSITORY" --clobber
