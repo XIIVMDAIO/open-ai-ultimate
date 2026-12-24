@@ -44,6 +44,25 @@ by never faking a power it does not have. Every new power stays off by
 default, asks first, and adds no package or tracker to the base without a
 measured reason. Light as water is the rule.
 
+## 1c. Adaptive and evolve: inheritance, not loss
+
+The author's line: "Adaptive And Evolve, Inheritance Not Losing Our History,
+Always Be As A Nomad Know And Evolve The Old Is Gone The New Is Adjusted,
+Meaning We Learned!" It is kept as written in `docs/THE_SEED.md`.
+
+In this project it means:
+
+- **Inheritance.** History stays in the Git commits, the changelog, the seed
+  text and the shared golden cases. Nothing is quietly erased.
+- **Adapt.** The old is not kept out of habit. When a check shows a better
+  way, the new way replaces it and the reason is written down.
+- **Nomad.** Carry only what is needed. One light HTML file, no packages, no
+  trackers; leave what is heavy behind.
+- **Learn.** Every fault gets a cause, a fix and a test that guards it. The
+  record of the fault stays as teaching.
+- **Not this:** erasing history, hiding a failure, or calling a change an
+  improvement before a check shows it.
+
 ## 2. Names and meanings
 
 | Name | Meaning | Care |

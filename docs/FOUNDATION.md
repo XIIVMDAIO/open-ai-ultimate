@@ -47,6 +47,30 @@ material, and "Osmosis" names how a person and an assistant grow more careful
 by working together. None of these words means the software has a self,
 feelings or a life.
 
+## Adaptive and evolve: inheritance without loss
+
+The author gave a new line on 24 December 2026: "Adaptive And Evolve,
+Inheritance Not Losing Our History,Always Be As A Nomad Know And Evolve The
+Old Is Gone The New Is Adjusted, Meaning We Learned!" It is kept as written in
+`docs/THE_SEED.md`. In plain words: learn, adapt, keep the history, and let
+the new form grow from what was learned.
+
+- **Inheritance.** The old is not deleted or hidden. Every change is a public
+  commit. Earlier texts stay in `docs/THE_SEED.md` and `docs/PHILOSOPHY.md`.
+  Shared cases and golden answers keep the old behavior visible beside the
+  new.
+- **The old is gone, the new is adjusted.** A rule is not kept because it is
+  old. When a check shows a better way, the new way replaces it, and the
+  reason is written in `CHANGELOG.md`.
+- **The nomad.** A nomad carries what is needed and leaves the rest. The
+  workbench stays one light HTML file. The base adds no package without a
+  measured reason.
+- **Meaning we learned.** A mistake is not a shame. It is written down, the
+  cause is fixed, and the test that guards it stays.
+
+What it does not mean: it does not mean erasing the record, rewriting old
+results, or calling every change an improvement before a check shows it.
+
 ## One more question for every feature
 
 The builder's six questions are in `docs/PHILOSOPHY.md`. Add the seed's

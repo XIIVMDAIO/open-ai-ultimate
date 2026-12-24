@@ -15,6 +15,12 @@ Spellings, capitals and punctuation are kept as written._
 The seven words, in plain spelling: **Hu**, **In Human**, **Perspective**,
 **Ki**, **Embodiment**, **Tu**, **Sorting Chaos from Creation**.
 
+## The nomad line
+
+> Adaptive And Evolve, Inheritance Not Losing Our History,Always Be As A Nomad Know And Evolve The Old Is Gone The New Is Adjusted, Meaning We Learned!
+
+_Given by the author on 24 December 2026. Kept as written._
+
 `docs/FOUNDATION.md` builds on these words. It says what each word means in
 the seed, what is known about its old roots, and how the software shows it
 today.
